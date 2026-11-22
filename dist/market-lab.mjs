@@ -2,7 +2,8 @@ import {getLanguage,saveLanguage,translate} from './i18n.mjs';
 import {financialRows} from './market-financials.mjs';
 const $=s=>document.querySelector(s), lab=$('.market-lab'), controls=$('#lab-controls'), view=$('#lab-view');
 const home=lab.dataset.market==='yurt-ici';
-let lang=getLanguage(), section='bist', ticker='', reportId='', range='12M', compare=true, debt='government', cb='repo', year='all', isin='all';
+const requestedTicker=new URLSearchParams(location.search).get('ticker')?.toUpperCase()||'';
+let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare=true, debt='government', cb='repo', year='all', isin='all';
 const t=(tr,en)=>lang==='en'?en:tr;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=x=>Number.isFinite(x)?new Intl.NumberFormat(lang==='en'?'en-US':'tr-TR',{maximumFractionDigits:2}).format(x):'—';
@@ -103,6 +104,7 @@ function financialView(all,data){
   ${field('to',dc?t('Son rapor tarihi','Last report date'):t('Son mali yıl','Last fiscal year'),optperiod(years,to))}
   <button class="lab-btn" type="button" data-reset-chart="${p.id}">${t('Grafiği sıfırla','Reset chart')}</button></div>
   ${dc?note(t('Her nokta ayrı bir raporun DCF değeridir; gerçekleşen fiyat veya 12 aylık hedef değildir.','Each mark is a DCF estimate from a separate report, not a market price or 12-month target.')):''}
+  ${metric==='gross_margin_proxy'?note(t('Brüt fark vekili: (gelir − açıklanan satış maliyeti) / gelir. Sözleşme maliyetlerinin bir bölümü Ar-Ge’de yer aldığından açıklanmış brüt marj değildir.','Gross profit proxy margin: (revenue − disclosed cost of sales) / revenue. Some contract costs sit in R&D; this is not a reported gross margin.')):''}
   ${!metrics.size?note(t('Bu hissede kaynakla eşleştirilmiş grafik serisi yok. Kartın hisse seçicisinden başka şirket seçebilirsiniz.','This ticker has no source-matched chart series. Choose another ticker in this card.')):rows.blocked?note(t('Seçilen ölçek bu seri için uygulanamaz. Pozitif gözlemlerle bir aralık seçin veya kaynak birimine dönün.','This scale cannot be used for the selected series. Choose a positive range or source units.')):plot(rows.display,unit,dc?'bar':'line')}
   ${values.length?`<details><summary>${t('Grafiğin verisini ve kaynaklarını göster','Show chart data and sources')}</summary>${tabular(headings,values,[],String(p.id))}</details>`:''}</section>`;
  }).join('');

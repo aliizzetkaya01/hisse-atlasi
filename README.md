@@ -90,6 +90,10 @@ AOSL'nin 12 aylık hedefi kurulamadığından eksik bırakılmış; koşullu str
 DCF ayrı alanda tutulmuştur. 11 şirketin eşleşen yıllık finansal serilerinde
 545 gözlem vardır. Bu sayısallaştırma yeni bir finansal denetim değildir.
 
+22 Kasım 2026: INDI raporuyla 99 belge, 88 şirket ve 2.729 sayfa.
+INDI'nin 2021–2025 yıllık 64 gözlemi raporun 18. sayfasına bağlıdır.
+Raporun belirlemediği 12 aylık hedef ve nokta DCF arşivde sayı olarak gösterilmez.
+
 Yayın öncesi kontroller:
 
     node scripts/test-bilingual-addition.mjs

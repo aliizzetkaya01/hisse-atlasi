@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-11-19",
+  "catalogDate": "2026-11-22",
   "reports": [
+    {
+      "id": "a1462f713c2843ad",
+      "ticker": "INDI",
+      "company": "indie Semiconductor, Inc.",
+      "date": "2026-11-22",
+      "sector": "Yarı İletken",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "INDI_Gunluk_Hisse_Analizi_2026-11-22.pdf",
+      "bytes": 1137247,
+      "sha256": "a1462f713c2843adac1ac32c4e5577c83ae859dcd73cfca1e1e5cbf87de71294",
+      "file": "reports/a1462f713c2843ad.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "1619f9e308d3547f",
       "ticker": "AOSL",

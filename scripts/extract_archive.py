@@ -55,7 +55,7 @@ def cover_kpis(pages):
         low = line.casefold().replace('\u0307','')
         kind = None
         if re.match(r'^(spot\b|referans fiyat|son normal seans)',low) and not re.search(r'potans|getiri|oran',low): kind='spot'
-        elif re.match(r'^12\s*a\s*(?:koşullu\s*)?baz\s*hedef\b|^12\s*aylık\s*(?:koşullu\s*)?(?:baz|kesin)?\s*hedef\b',low): kind='target'
+        elif re.match(r'^12\s*a\s*(?:koşullu\s*)?baz\s*hedef\b|^12\s*ay(?:lık)?\s*(?:koşullu\s*)?(?:baz|kesin)?\s*hedef\b',low): kind='target'
         elif re.match(r'^(?:(?:stratejik|uzun\s*vadeli)\s*)?dcf\b',low): kind='dcf'
         if not kind or kind in fields: continue
         following = lines[i+1] if i+1 < len(lines) else ''
