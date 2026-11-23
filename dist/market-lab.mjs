@@ -61,7 +61,8 @@ function stockView(all){
  const prev=view.querySelector('iframe');
  const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]).map(k=>{
   const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
-  const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'');
+  const conditional=k==='dcf'&&d.status?.startsWith('koşullu');
+  const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):'');
   return [label,fmt,r.date,'../'+r.file+(d.page?'#page='+d.page:''),d.value,d.currency||'',d.status||''];
  });
  const headers=[t('Gösterge','Metric'),t('Rapor değeri','Report value'),dateLabel(),sourceLabel()];
@@ -104,6 +105,7 @@ function financialView(all,data){
   ${field('to',dc?t('Son rapor tarihi','Last report date'):t('Son mali yıl','Last fiscal year'),optperiod(years,to))}
   <button class="lab-btn" type="button" data-reset-chart="${p.id}">${t('Grafiği sıfırla','Reset chart')}</button></div>
   ${dc?note(t('Her nokta ayrı bir raporun DCF değeridir; gerçekleşen fiyat veya 12 aylık hedef değildir.','Each mark is a DCF estimate from a separate report, not a market price or 12-month target.')):''}
+  ${dc&&rows.rows.some(r=>r.status?.startsWith('koşullu'))?note(t('Bu serideki koşullu DCF, raporun model varsayımlarına bağlı bir uzun vadeli sınamadır.','Conditional DCF in this series is a long-term test under the report’s model assumptions.')):''}
   ${metric==='gross_margin_proxy'?note(t('Brüt fark vekili: (gelir − açıklanan satış maliyeti) / gelir. Sözleşme maliyetlerinin bir bölümü Ar-Ge’de yer aldığından açıklanmış brüt marj değildir.','Gross profit proxy margin: (revenue − disclosed cost of sales) / revenue. Some contract costs sit in R&D; this is not a reported gross margin.')):''}
   ${!metrics.size?note(t('Bu hissede kaynakla eşleştirilmiş grafik serisi yok. Kartın hisse seçicisinden başka şirket seçebilirsiniz.','This ticker has no source-matched chart series. Choose another ticker in this card.')):rows.blocked?note(t('Seçilen ölçek bu seri için uygulanamaz. Pozitif gözlemlerle bir aralık seçin veya kaynak birimine dönün.','This scale cannot be used for the selected series. Choose a positive range or source units.')):plot(rows.display,unit,dc?'bar':'line')}
   ${values.length?`<details><summary>${t('Grafiğin verisini ve kaynaklarını göster','Show chart data and sources')}</summary>${tabular(headings,values,[],String(p.id))}</details>`:''}</section>`;

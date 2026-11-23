@@ -88,6 +88,13 @@ def cover_kpis(pages):
         fields['target']={'value':None,'currency':None,'status':'kurulamadı','page':1,'quote':m[0]}
         m=re.search(r'Koşullu stratejik DCF baz\s+([\d.,]+)\s+USD',text)
         if m:fields['dcf']={'value':number(m[1]),'currency':'USD','status':'koşullu stratejik DCF; 12A hedef değil','page':1,'quote':m[0]}
+    # Keep an explicitly conditional, standalone DCF card separate from
+    # both the unavailable target and the conditional sales-multiple range.
+    conditional_dcf = re.search(r'^Stratejik baz DCF\n([\d.,]+) USD / koşullu$',text,re.M)
+    if conditional_dcf and fields.get('target',{}).get('status') == 'kurulamadı':
+        value=number(conditional_dcf[1])
+        if value is not None:
+            fields['dcf']={'value':value,'currency':'USD','status':'koşullu stratejik DCF; 12A hedef değil','page':1,'quote':conditional_dcf[0]}
     return fields
 
 def table_lines(layout):

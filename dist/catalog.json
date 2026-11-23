@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-11-22",
+  "catalogDate": "2026-11-23",
   "reports": [
+    {
+      "id": "29818a44f557aeaf",
+      "ticker": "NVTS",
+      "company": "Navitas Semiconductor",
+      "date": "2026-11-23",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "NVTS_Gunluk_Hisse_Analizi_2026-11-23.pdf",
+      "bytes": 1250256,
+      "sha256": "29818a44f557aeaf893d3e9cad61f7026881b0cf54248db4697508769fb7d0f4",
+      "file": "reports/29818a44f557aeaf.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "a1462f713c2843ad",
       "ticker": "INDI",

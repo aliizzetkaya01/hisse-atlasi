@@ -94,6 +94,10 @@ DCF ayrı alanda tutulmuştur. 11 şirketin eşleşen yıllık finansal serileri
 INDI'nin 2021–2025 yıllık 64 gözlemi raporun 18. sayfasına bağlıdır.
 Raporun belirlemediği 12 aylık hedef ve nokta DCF arşivde sayı olarak gösterilmez.
 
+23 Kasım 2026: NVTS raporuyla 100 belge, 89 şirket ve 2.751 sayfa.
+NVTS için 2021–2025 yıllık 90 kayıt (4 N/M dahil) raporun 17. sayfasına bağlıdır.
+Koşullu stratejik DCF, 12 aylık hedef ve spot potansiyelinden ayrı tutulur.
+
 Yayın öncesi kontroller:
 
     node scripts/test-bilingual-addition.mjs
