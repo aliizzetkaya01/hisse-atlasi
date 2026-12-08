@@ -54,9 +54,9 @@ def cover_kpis(pages):
     for i, line in enumerate(lines):
         low = line.casefold().replace('\u0307','')
         kind = None
-        if re.match(r'^(spot\b|referans fiyat|son normal seans)',low) and not re.search(r'potans|getiri|oran',low): kind='spot'
-        elif re.match(r'^12\s*a\s*(?:koşullu\s*)?baz\s*hedef\b|^12\s*ay(?:lık)?\s*(?:koşullu\s*)?(?:baz|kesin)?\s*hedef\b',low): kind='target'
-        elif re.match(r'^(?:(?:stratejik|uzun\s*vadeli)\s*)?dcf\b',low): kind='dcf'
+        if re.match(r'^(spot\b|referans fiyat|son normal seans|son düzenli kapanış$)',low) and not re.search(r'potans|getiri|oran',low): kind='spot'
+        elif re.match(r'^12\s*(?:aylık|a)\s+(?:baz\s*(?:hedef|nokta)\b|nokta\s+hedef\b|baz\s*·\s*bağımsız$)|^12\s*ay(?:lık)?\s*(?:koşullu\s*)?(?:baz|kesin)?\s*hedef\b',low): kind='target'
+        elif re.match(r'^(?:(?:stratejik|uzun\s*vadeli)\s*(?:baz\s*)?)?dcf\b',low): kind='dcf'
         if not kind or kind in fields: continue
         following = lines[i+1] if i+1 < len(lines) else ''
         previous = lines[i-1] if i else ''
@@ -73,7 +73,8 @@ def cover_kpis(pages):
         currency = 'USD' if m[1] else {'TL':'TRY','TRY':'TRY','USD':'USD','KRW':'KRW','EUR':'EUR'}.get((m[3] or '').upper())
         value=number(m[2])
         if value is None or currency is None: continue
-        fields[kind]={'value':value,'currency':currency,'status':'rapor değeri','page':1,'quote':previous+'\n'+line if reverse else line+'\n'+following}
+        status='bağımsız 12A hedef; anlaşma bedeli/PW değil' if kind=='target' and 'bağımsız' in low else 'rapor değeri'
+        fields[kind]={'value':value,'currency':currency,'status':status,'page':1,'quote':previous+'\n'+line if reverse else line+'\n'+following}
     outlook=re.search(r'(?:görüş\s*[:·/]|araştırma görüşü\s*\n)\s*(Olumlu|Nötr|Temkinli)',text,re.I)
     if not outlook:
         for i,line in enumerate(lines):

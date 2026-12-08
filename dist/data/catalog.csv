@@ -1,4 +1,19 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+963f7a0ead9dcfac,SNDK,Sandisk Corporation,2026-12-08,Yarı iletken · NAND depolama,NASDAQ / ABD,Tam rapor,20,20,90,963f7a0ead9dcfacdd0606fa380727e12ecbab1a5e34f6ba66f8bfa28d8085e2,reports/963f7a0ead9dcfac.pdf
+62786698cbb83b62,SYNA,Synaptics Incorporated,2026-12-07,Yarı iletken · bağlantı ve arayüz,NASDAQ / ABD,Tam rapor,20,20,78,62786698cbb83b62b9e56afdaca39afdf9024256db8f52400e22750c8c83b3f3,reports/62786698cbb83b62.pdf
+275e53d244cf442d,IPGP,IPG Photonics,2026-12-06,Fotonik · fiber lazer,NASDAQ / ABD,Tam rapor,20,20,108,275e53d244cf442dc3d7ca659c8f3a71bd6d2f09fc18c388c1879dcea3f0a3b4,reports/275e53d244cf442d.pdf
+b6eba7c31b77ee75,VICR,Vicor Corporation,2026-12-05,Yarı iletken · güç modülleri,NASDAQ / ABD,Tam rapor,20,20,89,b6eba7c31b77ee75693e86281d70163e61d8faf6da114176d5316f478fac5862,reports/b6eba7c31b77ee75.pdf
+e2b26e7a58ca74fd,AAOI,Applied Optoelectronics,2026-12-04,Optik ağ · yarı iletken,NASDAQ / ABD,Tam rapor,22,22,121,e2b26e7a58ca74fd4a48c6068ccace18165397704728956b15a9556e69488b22,reports/e2b26e7a58ca74fd.pdf
+a0e58f10253474ff,PI,Impinj,2026-12-03,Yarı iletken · RAIN RFID,NASDAQ / ABD,Tam rapor,22,22,123,a0e58f10253474ff48bf40d763ee357df6ca047f720d0b36031abe68e4e3f69f,reports/a0e58f10253474ff.pdf
+b5fb424f95e55bd5,AEHR,Aehr Test Systems,2026-12-02,Yarı iletken test ekipmanı,NASDAQ / ABD,Tam rapor,20,20,85,b5fb424f95e55bd5d7d84d8da7a6481ac90e5bf262835bf5b635972807931331,reports/b5fb424f95e55bd5.pdf
+0d2fa9b76e618bed,IMOS,ChipMOS Technologies,2026-12-01,Yarı iletken · test ve paketleme,NASDAQ / ABD,Tam rapor,20,20,77,0d2fa9b76e618bede00482a6af3908aa1fb596dc28ea39d53b1e9ba7e3285925,reports/0d2fa9b76e618bed.pdf
+3ca4c9b6cfffa11e,PDFS,PDF Solutions,2026-11-30,Yarı iletken · üretim yazılımı,NASDAQ / ABD,Tam rapor,20,20,92,3ca4c9b6cfffa11ee76f3ef6dc1c02d3aed63420deb0a934dba112ce5f7e8660,reports/3ca4c9b6cfffa11e.pdf
+af8bf90926caf1eb,LFUS,Littelfuse,2026-11-29,Elektronik · devre koruma,NASDAQ / ABD,Tam rapor,20,20,113,af8bf90926caf1ebb759abb428b6ba11d219c8f98956276dd30f59d16c41f849,reports/af8bf90926caf1eb.pdf
+b818cc110192d6a9,VECO,Veeco Instruments,2026-11-28,Yarı iletken ekipmanı,NASDAQ / ABD,Tam rapor,21,21,111,b818cc110192d6a9a42df090daeedd1301451ec2fdb114bd8d5f9790a2ad68a0,reports/b818cc110192d6a9.pdf
+eb0cedb592cf2b44,NVEC,NVE Corporation,2026-11-27,Yarı iletken · spintronik,NASDAQ / ABD,Tam rapor,18,18,97,eb0cedb592cf2b44080e42389e8620daf9fddd34db07ec6e33bf1112e2095b20,reports/eb0cedb592cf2b44.pdf
+d0c4584e5a947f4c,ACMR,ACM Research,2026-11-26,Yarı iletken ekipmanı,NASDAQ / ABD,Tam rapor,20,20,110,d0c4584e5a947f4cf6807893d72ef9e0711ad407d27ae612008e958d4b849608,reports/d0c4584e5a947f4c.pdf
+ab0e4ad22df0c606,AXTI,"AXT, Inc.",2026-11-25,Yarı iletken · bileşik altlık,NASDAQ / ABD,Tam rapor,20,20,85,ab0e4ad22df0c6064d65287761542a1144abb6a0740a27f8276d26e5028936f9,reports/ab0e4ad22df0c606.pdf
+33b4e9df065b5870,MRAM,Everspin Technologies,2026-11-24,Yarı iletken · MRAM,NASDAQ / ABD,Tam rapor,21,21,92,33b4e9df065b5870d32b268d5a85bf96b4f23dc3e321f88797c244a1c0f36779,reports/33b4e9df065b5870.pdf
 29818a44f557aeaf,NVTS,Navitas Semiconductor,2026-11-23,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,22,22,103,29818a44f557aeaf893d3e9cad61f7026881b0cf54248db4697508769fb7d0f4,reports/29818a44f557aeaf.pdf
 a1462f713c2843ad,INDI,"indie Semiconductor, Inc.",2026-11-22,Yarı İletken,NASDAQ,Tam rapor,22,22,111,a1462f713c2843adac1ac32c4e5577c83ae859dcd73cfca1e1e5cbf87de71294,reports/a1462f713c2843ad.pdf
 1619f9e308d3547f,AOSL,Alpha and Omega Semiconductor,2026-11-19,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,47,47,158,1619f9e308d3547fbb6454d3a3e8b66a75b9817887662ccbfe6f781b5127fe72,reports/1619f9e308d3547f.pdf
