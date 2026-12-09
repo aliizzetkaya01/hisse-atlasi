@@ -96,6 +96,15 @@ def cover_kpis(pages):
         value=number(conditional_dcf[1])
         if value is not None:
             fields['dcf']={'value':value,'currency':'USD','status':'koşullu stratejik DCF; 12A hedef değil','page':1,'quote':conditional_dcf[0]}
+    # One-anchor B-stage report: keep the range separate from unavailable point targets.
+    band = re.search(r'^Koşullu baz bant\n([\d.,]+)–([\d.,]+) USD$',text,re.M)
+    strategic = re.search(r'^Stratejik DCF\n([\d.,]+) USD$',text,re.M)
+    if band and fields.get('target',{}).get('status') == 'kurulamadı':
+        lo,hi=number(band[1]),number(band[2])
+        if lo is not None and hi is not None and 0 < lo < hi:
+            fields['target'].update({'conditionalLow':lo,'conditionalHigh':hi,'conditionalCurrency':'USD','conditionalQuote':band[0]})
+            if strategic and number(strategic[1]) is not None:
+                fields['dcf']={'value':number(strategic[1]),'currency':'USD','status':'koşullu stratejik DCF; 12A hedef değil','page':1,'quote':strategic[0]}
     return fields
 
 def table_lines(layout):

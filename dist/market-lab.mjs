@@ -65,8 +65,14 @@ function stockView(all){
   const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):'');
   return [label,fmt,r.date,'../'+r.file+(d.page?'#page='+d.page:''),d.value,d.currency||'',d.status||''];
  });
+ const band=r.kpis?.target;
+ if(Number.isFinite(band?.conditionalLow)&&Number.isFinite(band?.conditionalHigh)&&band.conditionalCurrency){
+  const bounds=n(band.conditionalLow)+'–'+n(band.conditionalHigh);
+  selected.splice(2,0,[t('Koşullu 12 aylık baz aralık','Conditional 12-month base range'),bounds+' '+band.conditionalCurrency,
+   r.date,'../'+r.file+'#page='+band.page,bounds,band.conditionalCurrency,t('Nokta hedef değil','Not a point target')]);
+ }
  const headers=[t('Gösterge','Metric'),t('Rapor değeri','Report value'),dateLabel(),sourceLabel()];
- const links=href('../'+r.file,'PDF')+' · '+href('../explore/?report='+r.id,t('Ayrıntılı rapor ve veri','Report and detailed data'));
+ const links=href('../'+r.file,'PDF')+' · '+href('../explore/?report='+r.id,t('Ayrıntılı rapor ve veri','Report and detailed data'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
  const local=home?'':
  `<div id="market-frame"></div>`+note(t('Piyasa grafiği TradingView tarafından sağlanır; gecikme ve kapsam sağlayıcıya bağlıdır.','Market chart from TradingView; coverage and delays depend on the provider.'))+href('https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol),t('Grafiği TradingView’da aç','Open on TradingView'));
  view.innerHTML=card(esc(ticker+' · '+r.company),`<div class="lab-links">${links}</div>`+local)+card(t('Raporda yayımlanan göstergeler','Metrics published in the report'),note(t('Tarihli rapor değerleridir; canlı kotasyon veya gerçekleşmiş getiri değildir.','Dated report values, not live quotes or realised returns.'))+tabular(headers,selected.map(([a,b,c,d])=>[esc(a),esc(b),esc(c),href(d,'PDF')]),selected));

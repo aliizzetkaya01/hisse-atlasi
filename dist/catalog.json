@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-08",
+  "catalogDate": "2026-12-09",
   "reports": [
+    {
+      "id": "929af07463660e02",
+      "ticker": "AIP",
+      "company": "Arteris, Inc.",
+      "date": "2026-12-09",
+      "sector": "Yarı iletken · tasarım IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "AIP_Gunluk_Hisse_Analizi_2026-12-09.pdf",
+      "bytes": 1757825,
+      "sha256": "929af07463660e02f410cf5d8210789fb0138a10ca5d1a742bb6725f48c08667",
+      "file": "reports/929af07463660e02.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "963f7a0ead9dcfac",
       "ticker": "SNDK",

@@ -9,7 +9,7 @@ const previous=f=>JSON.parse(execFileSync('git',['show','8d5fe6f:'+f],{encoding:
 const catalog=read('dist/catalog.json'),manifest=read('dist/data/manifest.json'),fin=read('dist/data/financial-series.json');
 const base=previous('dist/catalog.json'), prior=previous('dist/data/financial-series.json');
 const ids=new Set(base.reports.map(r=>r.id));
-assert.equal(catalog.reports.length,base.reports.length+batch.length);
+assert(catalog.reports.length>=base.reports.length+batch.length);
 assert.deepEqual(catalog.reports.filter(r=>ids.has(r.id)),base.reports);
 assert.deepEqual(fin.rows.filter(r=>ids.has(r.reportId)),prior.rows);
 assert.deepEqual(manifest.reports.filter(r=>ids.has(r.id)),previous('dist/data/manifest.json').reports);

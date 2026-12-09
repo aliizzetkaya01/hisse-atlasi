@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+929af07463660e02,AIP,"Arteris, Inc.",2026-12-09,Yarı iletken · tasarım IP,NASDAQ / ABD,Tam rapor,20,20,78,929af07463660e02f410cf5d8210789fb0138a10ca5d1a742bb6725f48c08667,reports/929af07463660e02.pdf
 963f7a0ead9dcfac,SNDK,Sandisk Corporation,2026-12-08,Yarı iletken · NAND depolama,NASDAQ / ABD,Tam rapor,20,20,90,963f7a0ead9dcfacdd0606fa380727e12ecbab1a5e34f6ba66f8bfa28d8085e2,reports/963f7a0ead9dcfac.pdf
 62786698cbb83b62,SYNA,Synaptics Incorporated,2026-12-07,Yarı iletken · bağlantı ve arayüz,NASDAQ / ABD,Tam rapor,20,20,78,62786698cbb83b62b9e56afdaca39afdf9024256db8f52400e22750c8c83b3f3,reports/62786698cbb83b62.pdf
 275e53d244cf442d,IPGP,IPG Photonics,2026-12-06,Fotonik · fiber lazer,NASDAQ / ABD,Tam rapor,20,20,108,275e53d244cf442dc3d7ca659c8f3a71bd6d2f09fc18c388c1879dcea3f0a3b4,reports/275e53d244cf442d.pdf
