@@ -1,7 +1,52 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-09",
+  "catalogDate": "2026-12-13",
   "reports": [
+    {
+      "id": "ba04dfd52d1c8dfb",
+      "ticker": "PENG",
+      "company": "Penguin Solutions, Inc.",
+      "date": "2026-12-13",
+      "sector": "Yarı iletken · bellek ve veri merkezi sistemleri",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "PENG_Gunluk_Hisse_Analizi_2026-12-13.pdf",
+      "bytes": 1285945,
+      "sha256": "ba04dfd52d1c8dfb6673d4161e7f28853b3eeacf0528d97220bbcbb6ac4ab105",
+      "file": "reports/ba04dfd52d1c8dfb.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "0f079a96a1c5a4a8",
+      "ticker": "LITE",
+      "company": "Lumentum Holdings Inc.",
+      "date": "2026-12-12",
+      "sector": "Yarı iletken · optik iletişim",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "LITE_Gunluk_Hisse_Analizi_2026-12-12.pdf",
+      "bytes": 1268676,
+      "sha256": "0f079a96a1c5a4a8deba55083e94c1d13e4feabc1ae5056dac3eb9edee801e65",
+      "file": "reports/0f079a96a1c5a4a8.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "5affac6983b6ccf5",
+      "ticker": "MBLY",
+      "company": "Mobileye Global Inc.",
+      "date": "2026-12-10",
+      "sector": "Yarı iletken · otomotiv ve sürüş sistemleri",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "MBLY_Gunluk_Hisse_Analizi_2026-12-10.pdf",
+      "bytes": 1903565,
+      "sha256": "5affac6983b6ccf536a967afc7965ed6ce5d8b8bc5263fb6d67dbb51e8976b29",
+      "file": "reports/5affac6983b6ccf5.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "929af07463660e02",
       "ticker": "AIP",

@@ -54,6 +54,9 @@ def cover_kpis(pages):
     for i, line in enumerate(lines):
         low = line.casefold().replace('\u0307','')
         kind = None
+        # Transaction and operating-perimeter cases are targets, not probability-weighted prices.
+        if low in ('12a baz · işlem', '12a baz · piyasa'):
+            kind='target'
         if re.match(r'^(spot\b|referans fiyat|son normal seans|son düzenli kapanış$)',low) and not re.search(r'potans|getiri|oran',low): kind='spot'
         elif re.match(r'^12\s*(?:aylık|a)\s+(?:baz\s*(?:hedef|nokta)\b|nokta\s+hedef\b|baz\s*·\s*bağımsız$)|^12\s*ay(?:lık)?\s*(?:koşullu\s*)?(?:baz|kesin)?\s*hedef\b',low): kind='target'
         elif re.match(r'^(?:(?:stratejik|uzun\s*vadeli)\s*(?:baz\s*)?)?dcf\b',low): kind='dcf'
@@ -74,6 +77,10 @@ def cover_kpis(pages):
         value=number(m[2])
         if value is None or currency is None: continue
         status='bağımsız 12A hedef; anlaşma bedeli/PW değil' if kind=='target' and 'bağımsız' in low else 'rapor değeri'
+        if kind=='target' and low=='12a baz · işlem':
+            status='koşullu işlem senaryosu; sabit anlaşma bedeli değil'
+        if kind=='target' and low=='12a baz · piyasa':
+            status='piyasa çarpanları; işlem öncesi eşdeğer kapsam'
         fields[kind]={'value':value,'currency':currency,'status':status,'page':1,'quote':previous+'\n'+line if reverse else line+'\n'+following}
     outlook=re.search(r'(?:görüş\s*[:·/]|araştırma görüşü\s*\n)\s*(Olumlu|Nötr|Temkinli)',text,re.I)
     if not outlook:
