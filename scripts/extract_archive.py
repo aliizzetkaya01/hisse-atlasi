@@ -114,6 +114,14 @@ def cover_kpis(pages):
             fields['target'].update({'conditionalLow':lo,'conditionalHigh':hi,'conditionalCurrency':'USD','conditionalQuote':band[0]})
             if strategic and number(strategic[1]) is not None:
                 fields['dcf']={'value':number(strategic[1]),'currency':'USD','status':'koşullu stratejik DCF; 12A hedef değil','page':1,'quote':strategic[0]}
+    if 'THYAO' in text and 'Yok • K3' in text:
+        for key,tag in [('spot','14 Aralık • son'),('dcf','Bugünkü DCF')]:
+            quote=lines[lines.index(tag)+1]
+            assert quote.endswith(' TL')
+            fields[key]=dict(value=number(quote[:-3]),currency='TRY',status='rapor değeri',page=1,quote=tag+'\n'+quote)
+        price_range=lines[lines.index('12 ay • koşullu')+1]
+        lo,hi=map(int,re.fullmatch(r'(\d+)–(\d+) TL',price_range).groups())
+        fields['target']=dict(value=None,currency=None,status='kurulamadı',page=1,quote='Yok • K3',conditionalLow=lo,conditionalHigh=hi,conditionalCurrency='TRY',conditionalQuote=price_range)
     return fields
 
 def table_lines(layout):

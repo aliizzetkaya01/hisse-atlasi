@@ -18,6 +18,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "5e8dcf590c8ce25f",
+      "ticker": "THYAO",
+      "company": "Türk Hava Yolları A.O.",
+      "date": "2026-12-14",
+      "sector": "Ulaştırma · havayolu",
+      "market": "BIST",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "THYAO_BIST_Hisse_Analizi_2026-12-14.pdf",
+      "bytes": 1063083,
+      "sha256": "5e8dcf590c8ce25f4068e5d24c7e39c1b5449ca68b8a45b70862aa5dfc47a134",
+      "file": "reports/5e8dcf590c8ce25f.pdf",
+      "origin": "BIST araştırması"
+    },
+    {
       "id": "ba04dfd52d1c8dfb",
       "ticker": "PENG",
       "company": "Penguin Solutions, Inc.",

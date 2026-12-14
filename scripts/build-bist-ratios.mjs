@@ -4,6 +4,11 @@ const read=p=>JSON.parse(fs.readFileSync('dist/'+p,'utf8'));
 const reports=read('data/manifest.json').reports;
 // Source labels and physical PDF pages, not inferred financial table matches.
 const definitions=[
+ ['THYAO',17,['FY2023','FY2024','FY2025'],[
+  ['Brüt marj','gross_margin','Brüt marj'],['Faaliyet marjı','operating_margin','Faaliyet marjı'],
+  ['FCF marjı','fcf_margin','FCF marjı (kira anaparası öncesi)'],['CFO/satış','cfo_revenue','CFO / gelir'],
+  ['CFO/net kâr','cfo_ni','CFO / konsolide net kâr'],['CFO/faaliyet FAVÖK','cfo_op_ebitda','CFO / faaliyet FAVÖK'],
+  ['FCF/faaliyet FAVÖK','fcf_op_ebitda','FCF / faaliyet FAVÖK']]],
  ['ASELS',25,['FY2023','FY2024','FY2025'],[
   ['Brüt marj','gross_margin','Brüt marj'],['IFRS OP marjı','operating_margin','Faaliyet marjı'],
   ['Çekirdek OP marjı','core_op_margin','Çekirdek faaliyet marjı'],['Geniş FCF marjı','broad_fcf_margin','Geniş FCF marjı'],
@@ -15,7 +20,7 @@ const definitions=[
   ['CFO / core FAVÖK','cfo_core_ebitda','CFO / core FAVÖK'],['FCF / core FAVÖK','fcf_core_ebitda','FCF / core FAVÖK']]]
 ];
 const rows=definitions.flatMap(([ticker,sourcePage,periods,metrics])=>{
- const r=reports.find(r=>r.market==='BIST'&&r.ticker===ticker&&r.id===({ASELS:'075b2a2d6c68830c',MPARK:'585169d64f15189b'})[ticker]);
+ const r=reports.find(r=>r.market==='BIST'&&r.ticker===ticker&&r.id===({THYAO:'5e8dcf590c8ce25f',ASELS:'075b2a2d6c68830c',MPARK:'585169d64f15189b'})[ticker]);
  assert(r);
  const lines=read('data/reports/'+r.id+'.json').pages.find(p=>p.page===sourcePage).text.split(/\r?\n/).map(s=>s.trim());
  return metrics.flatMap(([sourceLabel,metric,label])=>{
@@ -26,5 +31,6 @@ const rows=definitions.flatMap(([ticker,sourcePage,periods,metrics])=>{
   });
  });
 });
-assert.equal(rows.length,46);
+assert.equal(rows.filter(r=>r.ticker!=='THYAO').length,46);
+assert.equal(rows.filter(r=>r.ticker==='THYAO').length,21);
 fs.writeFileSync('dist/data/bist-ratios.json',JSON.stringify({rows})+'\n');

@@ -17,7 +17,7 @@ const explicit=arg('--company')&&arg('--sector')&&arg('--market')?{company:arg('
 const issuer=catalog.reports.find(r=>r.ticker===ticker)||explicit;
 if(!date||!issuer)throw Error('Date or existing issuer metadata missing; review before adding');
 const id=sha256.slice(0,16), file='reports/'+id+'.pdf';
-const report={id,ticker,company:issuer.company,date,sector:issuer.sector,market:issuer.market,type:'Tam rapor',revision:false,filename,bytes:raw.length,sha256,file,origin:issuer.origin};
+const report={id,ticker,company:issuer.company,date,sector:issuer.sector,market:issuer.market,type:'Tam rapor',revision:false,filename,bytes:raw.length,sha256,file,origin:issuer.market==='BIST'?'BIST araştırması':issuer.origin};
 fs.copyFileSync(source,path.join('dist',file));
 catalog.reports.push(report);
 catalog.reports.sort((a,b)=>b.date.localeCompare(a.date)||a.company.localeCompare(b.company,'tr'));
