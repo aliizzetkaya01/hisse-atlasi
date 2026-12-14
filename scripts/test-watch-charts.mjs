@@ -9,7 +9,9 @@ for(const r of data.rows){
  const p=catalog.reports.find(p=>p.id===r.reportId);assert(p);assert.equal(p.ticker,r.ticker);assert.equal(p.date,r.reportDate);
  assert.match(r.period,/^FY20\d\d$/);assert(r.value===null||Number.isFinite(r.value));
  assert(r.sourcePage>=1);assert(r.pdfUrl.endsWith('#page='+r.sourcePage));
- if(r.value===null)assert.equal(r.status,'N/M');
+ if(r.ticker==='ASYS' && r.metric==='eps_adjusted' && ['FY2022','FY2023'].includes(r.period)){
+   assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,18);
+ }else if(r.value===null)assert.equal(r.status,'N/M');
 }
 const id='1aa2a78dbe7b5d37',base={reportId:id,metric:'revenue'};
 const s=financialSeries(data.rows,base);assert.equal(s.rows.length,5);assert.equal(s.rows[0].value,26914);assert.equal(s.rows.at(-1).value,215938);

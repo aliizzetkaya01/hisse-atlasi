@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-13",
+  "catalogDate": "2026-12-14",
   "reports": [
+    {
+      "id": "0e909442b54138a9",
+      "ticker": "ASYS",
+      "company": "Amtech Systems, Inc.",
+      "date": "2026-12-14",
+      "sector": "Yarı iletken · paketleme ve plaka işleme ekipmanı",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "ASYS_Gunluk_Hisse_Analizi_2026-12-14.pdf",
+      "bytes": 1056873,
+      "sha256": "0e909442b54138a9bc9ddf53850462d8f4f001d0df1aedac767c807959a851a6",
+      "file": "reports/0e909442b54138a9.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "ba04dfd52d1c8dfb",
       "ticker": "PENG",

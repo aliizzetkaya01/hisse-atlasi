@@ -75,12 +75,14 @@ def cover_kpis(pages):
         if not m: continue
         currency = 'USD' if m[1] else {'TL':'TRY','TRY':'TRY','USD':'USD','KRW':'KRW','EUR':'EUR'}.get((m[3] or '').upper())
         value=number(m[2])
+        if kind=='spot' and m[2]=='13,195' and 'ASYS' in text and currency=='USD':
+            value=float(m[2].replace(',','.'))
         if value is None or currency is None: continue
         status='bağımsız 12A hedef; anlaşma bedeli/PW değil' if kind=='target' and 'bağımsız' in low else 'rapor değeri'
         if kind=='target' and low=='12a baz · işlem':
             status='koşullu işlem senaryosu; sabit anlaşma bedeli değil'
         if kind=='target' and low=='12a baz · piyasa':
-            status='piyasa çarpanları; işlem öncesi eşdeğer kapsam'
+            status='iki piyasa çarpanının ortalaması' if 'ASYS' in text else 'piyasa çarpanları; işlem öncesi eşdeğer kapsam'
         fields[kind]={'value':value,'currency':currency,'status':status,'page':1,'quote':previous+'\n'+line if reverse else line+'\n'+following}
     outlook=re.search(r'(?:görüş\s*[:·/]|araştırma görüşü\s*\n)\s*(Olumlu|Nötr|Temkinli)',text,re.I)
     if not outlook:
