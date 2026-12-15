@@ -11,6 +11,8 @@ for(const r of data.rows){
  assert(r.sourcePage>=1);assert(r.pdfUrl.endsWith('#page='+r.sourcePage));
  if(r.ticker==='ASYS' && r.metric==='eps_adjusted' && ['FY2022','FY2023'].includes(r.period)){
    assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,18);
+ }else if(r.ticker==='GSIT' && r.metric==='eps_adjusted'){
+   assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,15);
  }else if(r.value===null)assert.equal(r.status,'N/M');
 }
 const id='1aa2a78dbe7b5d37',base={reportId:id,metric:'revenue'};

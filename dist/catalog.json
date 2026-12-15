@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-14",
+  "catalogDate": "2026-12-15",
   "reports": [
+    {
+      "id": "38344c63b45bbc55",
+      "ticker": "GSIT",
+      "company": "GSI Technology, Inc.",
+      "date": "2026-12-15",
+      "sector": "Yarı iletken · bellek ve işlemci",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "GSIT_Gunluk_Hisse_Analizi_2026-12-15.pdf",
+      "bytes": 943242,
+      "sha256": "38344c63b45bbc55962cfbddf072f9ec8cfe51ff11d8ee1155a006e9674930b0",
+      "file": "reports/38344c63b45bbc55.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "0e909442b54138a9",
       "ticker": "ASYS",
