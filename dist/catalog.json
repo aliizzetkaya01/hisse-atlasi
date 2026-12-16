@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-15",
+  "catalogDate": "2026-12-16",
   "reports": [
+    {
+      "id": "0fca91bd07f94298",
+      "ticker": "QUIK",
+      "company": "QuickLogic Corporation",
+      "date": "2026-12-16",
+      "sector": "Yarı iletken · programlanabilir mantık",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "QUIK_Gunluk_Hisse_Analizi_2026-12-16.pdf",
+      "bytes": 927065,
+      "sha256": "0fca91bd07f94298d9348bd75f74e1c61a26853daf11d06af439ded7e25a4dfa",
+      "file": "reports/0fca91bd07f94298.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "38344c63b45bbc55",
       "ticker": "GSIT",

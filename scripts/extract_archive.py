@@ -108,6 +108,8 @@ def cover_kpis(pages):
     # One-anchor B-stage report: keep the range separate from unavailable point targets.
     band = re.search(r'^Koşullu baz bant\n([\d.,]+)–([\d.,]+) USD$',text,re.M)
     strategic = re.search(r'^Stratejik DCF\n([\d.,]+) USD$',text,re.M)
+    if not strategic:
+        strategic = re.search(r'Stratejik DCF ([\d.,]+) USD \(s\.11\)\.',text)
     if band and fields.get('target',{}).get('status') == 'kurulamadı':
         lo,hi=number(band[1]),number(band[2])
         if lo is not None and hi is not None and 0 < lo < hi:

@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+0fca91bd07f94298,QUIK,QuickLogic Corporation,2026-12-16,Yarı iletken · programlanabilir mantık,NASDAQ / ABD,Tam rapor,21,21,86,0fca91bd07f94298d9348bd75f74e1c61a26853daf11d06af439ded7e25a4dfa,reports/0fca91bd07f94298.pdf
 38344c63b45bbc55,GSIT,"GSI Technology, Inc.",2026-12-15,Yarı iletken · bellek ve işlemci,NASDAQ / ABD,Tam rapor,21,21,108,38344c63b45bbc55962cfbddf072f9ec8cfe51ff11d8ee1155a006e9674930b0,reports/38344c63b45bbc55.pdf
 0e909442b54138a9,ASYS,"Amtech Systems, Inc.",2026-12-14,Yarı iletken · paketleme ve plaka işleme ekipmanı,NASDAQ / ABD,Tam rapor,23,23,114,0e909442b54138a9bc9ddf53850462d8f4f001d0df1aedac767c807959a851a6,reports/0e909442b54138a9.pdf
 5e8dcf590c8ce25f,THYAO,Türk Hava Yolları A.O.,2026-12-14,Ulaştırma · havayolu,BIST,Tam rapor,23,23,76,5e8dcf590c8ce25f4068e5d24c7e39c1b5449ca68b8a45b70862aa5dfc47a134,reports/5e8dcf590c8ce25f.pdf
