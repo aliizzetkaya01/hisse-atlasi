@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-16",
+  "catalogDate": "2026-12-17",
   "reports": [
+    {
+      "id": "a7d70e0f9413f5c3",
+      "ticker": "ATOM",
+      "company": "Atomera Incorporated",
+      "date": "2026-12-17",
+      "sector": "Yarı iletken · malzeme ve lisanslama",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "ATOM_Gunluk_Hisse_Analizi_2026-12-17.pdf",
+      "bytes": 915779,
+      "sha256": "a7d70e0f9413f5c32f98e23427f99a2fc718530570ab1e76654b0b780c4baa6f",
+      "file": "reports/a7d70e0f9413f5c3.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "0fca91bd07f94298",
       "ticker": "QUIK",
