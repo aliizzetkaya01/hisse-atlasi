@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-17",
+  "catalogDate": "2026-12-18",
   "reports": [
+    {
+      "id": "7d771d41ee1d2e4e",
+      "ticker": "LWLG",
+      "company": "Lightwave Logic, Inc.",
+      "date": "2026-12-18",
+      "sector": "Yarı iletken · silisyum fotonik ve optik malzemeler",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "LWLG_Gunluk_Hisse_Analizi_2026-12-18.pdf",
+      "bytes": 913057,
+      "sha256": "7d771d41ee1d2e4ec15262bf7172e70c173b14f8815dd9814bad36113a4ed76f",
+      "file": "reports/7d771d41ee1d2e4e.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "a7d70e0f9413f5c3",
       "ticker": "ATOM",
