@@ -11,7 +11,9 @@ for(const r of data.rows){
  assert(r.sourcePage>=1);assert(r.pdfUrl.endsWith('#page='+r.sourcePage));
  if(r.ticker==='ASYS' && r.metric==='eps_adjusted' && ['FY2022','FY2023'].includes(r.period)){
    assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,18);
- }else if(['GSIT','ATOM','LWLG'].includes(r.ticker) && r.metric==='eps_adjusted'){
+ }else if(r.ticker==='POET' && ['gross_profit','gross_margin'].includes(r.metric)){
+   assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,14);
+ }else if(['GSIT','ATOM','LWLG','POET'].includes(r.ticker) && r.metric==='eps_adjusted'){
    assert.equal(r.value,null);assert.equal(r.status,'N/A');assert.equal(r.sourceValue,'N/A');assert.equal(r.sourcePage,15);
  }else if(r.value===null)assert.equal(r.status,'N/M');
 }

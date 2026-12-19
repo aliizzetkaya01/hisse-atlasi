@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-18",
+  "catalogDate": "2026-12-19",
   "reports": [
+    {
+      "id": "0e06a54d64fe0615",
+      "ticker": "POET",
+      "company": "POET Technologies Inc.",
+      "date": "2026-12-19",
+      "sector": "Yarı iletken · optik motor ve fotonik entegrasyon",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "POET_Gunluk_Hisse_Analizi_2026-12-19.pdf",
+      "bytes": 915217,
+      "sha256": "0e06a54d64fe0615f0d6649bf7f02d9caff4b0b50f9504e0530fa3ba1f1bcffa",
+      "file": "reports/0e06a54d64fe0615.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "7d771d41ee1d2e4e",
       "ticker": "LWLG",
