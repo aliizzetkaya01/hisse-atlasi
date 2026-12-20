@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 const {reports}=JSON.parse(fs.readFileSync('dist/data/manifest.json','utf8'));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const dataset=reports.map(({id,ticker,company,market,date,file,kpis})=>({id,ticker,company,market,date,file,kpis}));
+const dataset=reports.map(({id,ticker,company,market,date,file,kpis,interactive})=>({id,ticker,company,market,date,file,kpis,interactive}));
 fs.writeFileSync('dist/data/market-reports.json',JSON.stringify(dataset));
 const bi=(tr,en)=>`<span class="tr" lang="tr">${tr}</span><span class="en" lang="en">${en}</span>`;
 const tabs=`<nav class="market-tabs" aria-label="Piyasa / Market"><a href="../yurt-disi/">${bi('Yurt Dışı','International')}</a><a href="../yurt-ici/">${bi('Yurt İçi','Türkiye')}</a></nav>`;

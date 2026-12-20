@@ -33,4 +33,21 @@ const rows=definitions.flatMap(([ticker,sourcePage,periods,metrics])=>{
 });
 assert.equal(rows.filter(r=>r.ticker!=='THYAO').length,46);
 assert.equal(rows.filter(r=>r.ticker==='THYAO').length,21);
+// Nine-month observations must remain distinct from full-year series.
+const r=reports.find(r=>r.market==='BIST'&&r.ticker==='RGYAS'&&r.date==='2026-12-19');
+if(r){
+ const metrics=[['Brüt marj','gross_margin'],['Faaliyet marjı','operating_margin'],['CFO/satış','cfo_revenue'],['CFO/net kâr','cfo_ni']];
+ const pages=read(r.dataFile).pages.map(p=>({page:p.page,lines:p.text.split(/\r?\n/).map(s=>s.trim()).filter(Boolean)}));
+ const matches=pages.filter(p=>metrics.every(([name])=>p.lines.includes(name)));
+ assert.equal(matches.length,1,'RGYAS ratio appendix');
+ const [{page:sourcePage,lines}]=matches;
+ for(const [label,metric] of metrics){
+  const i=lines.indexOf(label);
+  for(const [j,period] of ['9A25','9A26'].entries()){
+   const raw=lines[i+1+j];
+   assert.match(raw,/^(?:-?%-?\d+(?:,\d+)?|N\/M)$/);
+   rows.push({ticker:r.ticker,reportId:r.id,reportDate:r.date,period,metric,label:label+' · 9 ay',unit:'%',value:raw==='N/M'?null:Number(raw.replace('%','').replace(',','.')),sourcePage,pdfUrl:'../'+r.file+'#page='+sourcePage,status:'Yayımlanmış rapor · 9 ay · '+(raw==='N/M'?'N/M':'gerçekleşen')});
+  }
+ }
+}
 fs.writeFileSync('dist/data/bist-ratios.json',JSON.stringify({rows})+'\n');

@@ -1,6 +1,6 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-19",
+  "catalogDate": "2026-12-20",
   "reports": [
     {
       "id": "0e06a54d64fe0615",
@@ -16,6 +16,22 @@
       "sha256": "0e06a54d64fe0615f0d6649bf7f02d9caff4b0b50f9504e0530fa3ba1f1bcffa",
       "file": "reports/0e06a54d64fe0615.pdf",
       "origin": "Şirket araştırması"
+    },
+    {
+      "id": "11ba8bf95e836bd2",
+      "ticker": "RGYAS",
+      "company": "Rönesans Gayrimenkul Yatırım A.Ş.",
+      "date": "2026-12-19",
+      "sector": "Gayrimenkul yatırımı",
+      "market": "BIST",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "RGYAS_BIST_Hisse_Analizi_2026-12-19.pdf",
+      "bytes": 2104026,
+      "sha256": "11ba8bf95e836bd2351d0b0b35624a31fcdcced4d5a43140d03906870bb77f45",
+      "file": "reports/11ba8bf95e836bd2.pdf",
+      "origin": "BIST araştırması",
+      "interactive": "reports/11ba8bf95e836bd2.html"
     },
     {
       "id": "7d771d41ee1d2e4e",

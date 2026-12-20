@@ -59,7 +59,7 @@ function stockView(all){
  const cfg={symbol,range,interval:'D',theme:'light',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:false,withdateranges:true,percentage:compare,compareSymbols:compare?[{symbol:benchmark,position:'SameScale'}]:[]};
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
- const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]).map(k=>{
+ const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.conditionalCurrency&&r.interactive)).map(k=>{
   const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
   const conditional=k==='dcf'&&d.status?.startsWith('koşullu');
   const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):'');
@@ -72,7 +72,7 @@ function stockView(all){
    r.date,'../'+r.file+'#page='+band.page,bounds,band.conditionalCurrency,t('Nokta hedef değil','Not a point target')]);
  }
  const headers=[t('Gösterge','Metric'),t('Rapor değeri','Report value'),dateLabel(),sourceLabel()];
- const links=href('../'+r.file,'PDF')+' · '+href('../explore/?report='+r.id,t('Ayrıntılı rapor ve veri','Report and detailed data'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
+ const links=href('../'+r.file,'PDF')+(r.interactive?' · '+href('../'+r.interactive,t('İnteraktif analiz','Interactive analysis')):'')+' · '+href('../explore/?report='+r.id,t('Ayrıntılı rapor ve veri','Report and detailed data'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
  const local=home?'':
  `<div id="market-frame"></div>`+note(t('Piyasa grafiği TradingView tarafından sağlanır; gecikme ve kapsam sağlayıcıya bağlıdır.','Market chart from TradingView; coverage and delays depend on the provider.'))+href('https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol),t('Grafiği TradingView’da aç','Open on TradingView'));
  view.innerHTML=card(esc(ticker+' · '+r.company),`<div class="lab-links">${links}</div>`+local)+card(t('Raporda yayımlanan göstergeler','Metrics published in the report'),note(t('Tarihli rapor değerleridir; canlı kotasyon veya gerçekleşmiş getiri değildir.','Dated report values, not live quotes or realised returns.'))+tabular(headers,selected.map(([a,b,c,d])=>[esc(a),esc(b),esc(c),href(d,'PDF')]),selected));
@@ -107,8 +107,8 @@ function financialView(all,data){
   ${!dc&&choices.length?field('reportId',t('Kaynak rapor','Source report'),choices.map(id=>opt(id,byId.get(id).date,report)).join('')):''}
   ${metrics.size?field('metric',t('Gösterge','Metric'),[...metrics].map(([v,l])=>opt(v,translate(l,lang),metric)).join('')):''}
   ${!dc&&metrics.size?field('scale',t('Ölçek','Scale'),[['absolute',t('Kaynak birimi','Source unit')],['index',t('Başlangıç = 100','Start = 100')],['change',t('İlk döneme göre değişim (%)','Change from first period (%)')]].map(([v,l])=>opt(v,l,p.scale)).join('')):''}
-  ${field('from',dc?t('İlk rapor tarihi','First report date'):t('İlk mali yıl','First fiscal year'),optperiod(years,from))}
-  ${field('to',dc?t('Son rapor tarihi','Last report date'):t('Son mali yıl','Last fiscal year'),optperiod(years,to))}
+  ${field('from',dc?t('İlk rapor tarihi','First report date'):t('İlk dönem','First period'),optperiod(years,from))}
+  ${field('to',dc?t('Son rapor tarihi','Last report date'):t('Son dönem','Last period'),optperiod(years,to))}
   <button class="lab-btn" type="button" data-reset-chart="${p.id}">${t('Grafiği sıfırla','Reset chart')}</button></div>
   ${dc?note(t('Her nokta ayrı bir raporun DCF değeridir; gerçekleşen fiyat veya 12 aylık hedef değildir.','Each mark is a DCF estimate from a separate report, not a market price or 12-month target.')):''}
   ${dc&&rows.rows.some(r=>r.status?.startsWith('koşullu'))?note(t('Bu serideki koşullu DCF, raporun model varsayımlarına bağlı bir uzun vadeli sınamadır.','Conditional DCF in this series is a long-term test under the report’s model assumptions.')):''}
