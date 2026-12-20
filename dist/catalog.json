@@ -3,6 +3,21 @@
   "catalogDate": "2026-12-20",
   "reports": [
     {
+      "id": "e1a308d307fd3615",
+      "ticker": "KOPN",
+      "company": "Kopin Corporation",
+      "date": "2026-12-20",
+      "sector": "Mikroekran ve optik sistemler",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "KOPN_Gunluk_Hisse_Analizi_2026-12-20.pdf",
+      "bytes": 1702853,
+      "sha256": "e1a308d307fd36158ab6364a1ce928ee9a514a897ad6c0f45d6ffdafcac048ad",
+      "file": "reports/e1a308d307fd3615.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "0e06a54d64fe0615",
       "ticker": "POET",
       "company": "POET Technologies Inc.",

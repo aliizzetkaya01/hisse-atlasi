@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+e1a308d307fd3615,KOPN,Kopin Corporation,2026-12-20,Mikroekran ve optik sistemler,NASDAQ,Tam rapor,15,15,60,e1a308d307fd36158ab6364a1ce928ee9a514a897ad6c0f45d6ffdafcac048ad,reports/e1a308d307fd3615.pdf
 0e06a54d64fe0615,POET,POET Technologies Inc.,2026-12-19,Yarı iletken · optik motor ve fotonik entegrasyon,NASDAQ / ABD,Tam rapor,21,21,51,0e06a54d64fe0615f0d6649bf7f02d9caff4b0b50f9504e0530fa3ba1f1bcffa,reports/0e06a54d64fe0615.pdf
 11ba8bf95e836bd2,RGYAS,Rönesans Gayrimenkul Yatırım A.Ş.,2026-12-19,Gayrimenkul yatırımı,BIST,Tam rapor,14,14,35,11ba8bf95e836bd2351d0b0b35624a31fcdcced4d5a43140d03906870bb77f45,reports/11ba8bf95e836bd2.pdf
 7d771d41ee1d2e4e,LWLG,"Lightwave Logic, Inc.",2026-12-18,Yarı iletken · silisyum fotonik ve optik malzemeler,NASDAQ / ABD,Tam rapor,21,21,73,7d771d41ee1d2e4ec15262bf7172e70c173b14f8815dd9814bad36113a4ed76f,reports/7d771d41ee1d2e4e.pdf
