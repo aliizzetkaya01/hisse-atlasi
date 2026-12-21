@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-20",
+  "catalogDate": "2026-12-21",
   "reports": [
+    {
+      "id": "b85d8174968ce1f2",
+      "ticker": "LASR",
+      "company": "nLIGHT, Inc.",
+      "date": "2026-12-21",
+      "sector": "Yarı iletken ve fiber lazerler",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "LASR_Gunluk_Hisse_Analizi_2026-12-21.pdf",
+      "bytes": 1762422,
+      "sha256": "b85d8174968ce1f2cba6f7e5c64ab762362a8d00d70b5c80cdebb6b3763d03ec",
+      "file": "reports/b85d8174968ce1f2.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "e1a308d307fd3615",
       "ticker": "KOPN",
