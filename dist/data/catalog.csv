@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+9b1a45a981f3b3c9,QUBT,Quantum Computing Inc.,2026-12-22,Fotonik çipler ve ileri paketleme,NASDAQ,Tam rapor,17,17,65,9b1a45a981f3b3c90ce8c1eedacdb9dd8ddf548c60a670ffdfd2e2a9992192db,reports/9b1a45a981f3b3c9.pdf
 b85d8174968ce1f2,LASR,"nLIGHT, Inc.",2026-12-21,Yarı iletken ve fiber lazerler,NASDAQ,Tam rapor,17,17,91,b85d8174968ce1f2cba6f7e5c64ab762362a8d00d70b5c80cdebb6b3763d03ec,reports/b85d8174968ce1f2.pdf
 e1a308d307fd3615,KOPN,Kopin Corporation,2026-12-20,Mikroekran ve optik sistemler,NASDAQ,Tam rapor,15,15,60,e1a308d307fd36158ab6364a1ce928ee9a514a897ad6c0f45d6ffdafcac048ad,reports/e1a308d307fd3615.pdf
 0e06a54d64fe0615,POET,POET Technologies Inc.,2026-12-19,Yarı iletken · optik motor ve fotonik entegrasyon,NASDAQ / ABD,Tam rapor,21,21,51,0e06a54d64fe0615f0d6649bf7f02d9caff4b0b50f9504e0530fa3ba1f1bcffa,reports/0e06a54d64fe0615.pdf
