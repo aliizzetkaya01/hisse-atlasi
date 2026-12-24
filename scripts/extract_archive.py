@@ -124,7 +124,7 @@ def cover_kpis(pages):
         price_range=lines[lines.index('12 ay • koşullu')+1]
         lo,hi=map(int,re.fullmatch(r'(\d+)–(\d+) TL',price_range).groups())
         fields['target']=dict(value=None,currency=None,status='kurulamadı',page=1,quote='Yok • K3',conditionalLow=lo,conditionalHigh=hi,conditionalCurrency='TRY',conditionalQuote=price_range)
-    if any(symbol in text for symbol in ('KOPN','LASR','QUBT','RGTI')) and 'Koşullu aralık' in lines:
+    if any(symbol in text for symbol in ('KOPN','LASR','QUBT','RGTI','ALMU')) and 'Koşullu aralık' in lines:
         price_range=lines[lines.index('Koşullu aralık')+1]
         lo,hi=map(number,re.fullmatch(r'([\d.,]+)\s*[–-]\s*([\d.,]+) USD',price_range).groups())
         assert 0 < lo < hi and fields['spot']['currency']=='USD'

@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-23",
+  "catalogDate": "2026-12-24",
   "reports": [
+    {
+      "id": "076bb905ae7363e8",
+      "ticker": "ALMU",
+      "company": "Aeluma, Inc.",
+      "date": "2026-12-24",
+      "sector": "Fotonik yarı iletkenler",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "ALMU_Gunluk_Hisse_Analizi_2026-12-24.pdf",
+      "bytes": 1734411,
+      "sha256": "076bb905ae7363e8f565f6444432c672754e1afc1b1ce0cb5b61b7bd9dacec43",
+      "file": "reports/076bb905ae7363e8.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "543971289574e806",
       "ticker": "RGTI",

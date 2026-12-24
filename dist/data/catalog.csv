@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+076bb905ae7363e8,ALMU,"Aeluma, Inc.",2026-12-24,Fotonik yarı iletkenler,NASDAQ,Tam rapor,17,17,64,076bb905ae7363e8f565f6444432c672754e1afc1b1ce0cb5b61b7bd9dacec43,reports/076bb905ae7363e8.pdf
 543971289574e806,RGTI,"Rigetti Computing, Inc.",2026-12-23,Süperiletken kuantum işlemcileri,NASDAQ,Tam rapor,17,17,69,543971289574e80671fa751f9a482dcdf1087f2124b5ee587af6b76a59fc5756,reports/543971289574e806.pdf
 9b1a45a981f3b3c9,QUBT,Quantum Computing Inc.,2026-12-22,Fotonik çipler ve ileri paketleme,NASDAQ,Tam rapor,17,17,65,9b1a45a981f3b3c90ce8c1eedacdb9dd8ddf548c60a670ffdfd2e2a9992192db,reports/9b1a45a981f3b3c9.pdf
 b85d8174968ce1f2,LASR,"nLIGHT, Inc.",2026-12-21,Yarı iletken ve fiber lazerler,NASDAQ,Tam rapor,17,17,91,b85d8174968ce1f2cba6f7e5c64ab762362a8d00d70b5c80cdebb6b3763d03ec,reports/b85d8174968ce1f2.pdf
