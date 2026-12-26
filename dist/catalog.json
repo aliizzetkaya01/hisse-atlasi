@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-24",
+  "catalogDate": "2026-12-26",
   "reports": [
+    {
+      "id": "16f543a1cec505da",
+      "ticker": "AEVA",
+      "company": "Aeva Technologies, Inc.",
+      "date": "2026-12-26",
+      "sector": "Fotonik yarı iletkenler",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "AEVA_Gunluk_Hisse_Analizi_2026-12-26.pdf",
+      "bytes": 1670829,
+      "sha256": "16f543a1cec505da68059ecf4328fecff02777596a4948aca0600d5486af17d3",
+      "file": "reports/16f543a1cec505da.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "076bb905ae7363e8",
       "ticker": "ALMU",

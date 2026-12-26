@@ -59,7 +59,7 @@ function stockView(all){
  const cfg={symbol,range,interval:'D',theme:'light',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:false,withdateranges:true,percentage:compare,compareSymbols:compare?[{symbol:benchmark,position:'SameScale'}]:[]};
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
- const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.conditionalCurrency&&(r.interactive||['KOPN','LASR','QUBT','RGTI','ALMU'].includes(r.ticker)))).map(k=>{
+ const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.conditionalCurrency&&(r.interactive||['KOPN','LASR','QUBT','RGTI','ALMU','AEVA'].includes(r.ticker)))).map(k=>{
   const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
   const conditional=k==='dcf'&&d.status?.startsWith('koşullu');
   const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):'');
