@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-26",
+  "catalogDate": "2026-12-28",
   "reports": [
+    {
+      "id": "4d84b66e4c77b6ae",
+      "ticker": "MVIS",
+      "company": "MicroVision, Inc.",
+      "date": "2026-12-27",
+      "sector": "Fotonik ve lidar",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "MVIS_Gunluk_Hisse_Analizi_2026-12-27.pdf",
+      "bytes": 1685086,
+      "sha256": "4d84b66e4c77b6aedd4e69c1bcbab5a8d41fd7c84f007954df97a0b2d1f64ae6",
+      "file": "reports/4d84b66e4c77b6ae.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "16f543a1cec505da",
       "ticker": "AEVA",
