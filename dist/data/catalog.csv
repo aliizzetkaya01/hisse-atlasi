@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+6281411a6a11b5a2,INVZ,Innoviz Technologies Ltd.,2026-12-28,Lidar sensörleri,NASDAQ,Tam rapor,17,17,65,6281411a6a11b5a2266b02bd7f4b32d27ccf39de31f2f20c5a953a487c1ea4af,reports/6281411a6a11b5a2.pdf
 4d84b66e4c77b6ae,MVIS,"MicroVision, Inc.",2026-12-27,Fotonik ve lidar,NASDAQ,Tam rapor,17,17,72,4d84b66e4c77b6aedd4e69c1bcbab5a8d41fd7c84f007954df97a0b2d1f64ae6,reports/4d84b66e4c77b6ae.pdf
 16f543a1cec505da,AEVA,"Aeva Technologies, Inc.",2026-12-26,Fotonik yarı iletkenler,NASDAQ,Tam rapor,17,17,69,16f543a1cec505da68059ecf4328fecff02777596a4948aca0600d5486af17d3,reports/16f543a1cec505da.pdf
 076bb905ae7363e8,ALMU,"Aeluma, Inc.",2026-12-24,Fotonik yarı iletkenler,NASDAQ,Tam rapor,17,17,64,076bb905ae7363e8f565f6444432c672754e1afc1b1ce0cb5b61b7bd9dacec43,reports/076bb905ae7363e8.pdf

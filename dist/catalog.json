@@ -3,6 +3,21 @@
   "catalogDate": "2026-12-28",
   "reports": [
     {
+      "id": "6281411a6a11b5a2",
+      "ticker": "INVZ",
+      "company": "Innoviz Technologies Ltd.",
+      "date": "2026-12-28",
+      "sector": "Lidar sensörleri",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "INVZ_Gunluk_Hisse_Analizi_2026-12-28.pdf",
+      "bytes": 1690486,
+      "sha256": "6281411a6a11b5a2266b02bd7f4b32d27ccf39de31f2f20c5a953a487c1ea4af",
+      "file": "reports/6281411a6a11b5a2.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "4d84b66e4c77b6ae",
       "ticker": "MVIS",
       "company": "MicroVision, Inc.",
