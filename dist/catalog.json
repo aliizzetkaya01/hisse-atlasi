@@ -18,6 +18,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "4a63f1c8880ab439",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "date": "2026-12-29",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MU_Gunluk_Hisse_Analizi_2026-12-29_rev1.pdf",
+      "bytes": 8393631,
+      "sha256": "4a63f1c8880ab439c038de8208a1e3bb39a2ddf853c88dce5091dd5ce50f727b",
+      "file": "reports/4a63f1c8880ab439.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "64f89fd496252f57",
       "ticker": "QSI",
       "company": "Quantum-Si Incorporated",
@@ -30,6 +45,21 @@
       "bytes": 1634643,
       "sha256": "64f89fd496252f574ebae3cc5908212adb191e53abfbe5e3e21a1f7b08f5f82d",
       "file": "reports/64f89fd496252f57.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "9bd33545ad12687a",
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "date": "2026-12-29",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "SMCI_Gunluk_Hisse_Analizi_2026-12-29.pdf",
+      "bytes": 7954191,
+      "sha256": "9bd33545ad12687a01998dd72b8c864fff4a268a684c7aeb69c0719f1b08c578",
+      "file": "reports/9bd33545ad12687a.pdf",
       "origin": "Şirket araştırması"
     },
     {

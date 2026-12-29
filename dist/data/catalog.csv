@@ -1,6 +1,8 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
 4fd42a8f102d4a18,MU,Micron Technology,2026-12-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,9,9,35,4fd42a8f102d4a183a4e41b94593ccdbef79dab1698cc39fa430f9c9e426b51a,reports/4fd42a8f102d4a18.pdf
+4a63f1c8880ab439,MU,Micron Technology,2026-12-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,9,9,35,4a63f1c8880ab439c038de8208a1e3bb39a2ddf853c88dce5091dd5ce50f727b,reports/4a63f1c8880ab439.pdf
 64f89fd496252f57,QSI,Quantum-Si Incorporated,2026-12-29,Çip tabanlı laboratuvar cihazları,NASDAQ,Tam rapor,17,17,67,64f89fd496252f574ebae3cc5908212adb191e53abfbe5e3e21a1f7b08f5f82d,reports/64f89fd496252f57.pdf
+9bd33545ad12687a,SMCI,Super Micro Computer,2026-12-29,Donanım & otomotiv,NASDAQ / ABD,Tam rapor,9,9,9,9bd33545ad12687a01998dd72b8c864fff4a268a684c7aeb69c0719f1b08c578,reports/9bd33545ad12687a.pdf
 6281411a6a11b5a2,INVZ,Innoviz Technologies Ltd.,2026-12-28,Lidar sensörleri,NASDAQ,Tam rapor,17,17,65,6281411a6a11b5a2266b02bd7f4b32d27ccf39de31f2f20c5a953a487c1ea4af,reports/6281411a6a11b5a2.pdf
 4d84b66e4c77b6ae,MVIS,"MicroVision, Inc.",2026-12-27,Fotonik ve lidar,NASDAQ,Tam rapor,17,17,72,4d84b66e4c77b6aedd4e69c1bcbab5a8d41fd7c84f007954df97a0b2d1f64ae6,reports/4d84b66e4c77b6ae.pdf
 16f543a1cec505da,AEVA,"Aeva Technologies, Inc.",2026-12-26,Fotonik yarı iletkenler,NASDAQ,Tam rapor,17,17,69,16f543a1cec505da68059ecf4328fecff02777596a4948aca0600d5486af17d3,reports/16f543a1cec505da.pdf
