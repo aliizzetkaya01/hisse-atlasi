@@ -8,10 +8,10 @@ Araştırma arşivi sahibi: **Ali İzzet KAYA**.
 
 Veri laboratuvarı: https://aliizzetkaya01.github.io/hisse-atlasi/explore/
 
-139 PDF'nin 3.489 sayfası aranabilir metin ve sayfa/bölüm dizinine çevrilmiştir.
+140 PDF'nin 3.498 sayfası aranabilir metin ve sayfa/bölüm dizinine çevrilmiştir.
 Şirket, sektör ve tarih filtreleri; rapor içi arama, kaynak sayfası bağlantısı,
 JSON/CSV indirme ve en fazla beş raporun kapak göstergelerini karşılaştırma vardır.
-13.937 otomatik tablo-adayı satır, denetlenmiş/normalize edilmiş mali seri değildir.
+13.972 otomatik tablo-adayı satır, denetlenmiş/normalize edilmiş mali seri değildir.
 Resim grafikler sayısallaştırılmamıştır. Eksik veya kurulamadı alanlar null tutulur.
 Fiyat ve hedefler tarihlidir; hedef/spot farkı gerçekleşmiş getiri değildir.
 

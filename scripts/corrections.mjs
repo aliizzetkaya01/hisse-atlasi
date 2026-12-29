@@ -11,5 +11,6 @@ export const correctSeries=r=>{
  if(set.sourcePage)next.pdfUrl=r.pdfUrl.replace(/#page=\d+$/,'#page='+set.sourcePage);
  return next;
 };
-// Aynı gün yayımlanan revizyon, yerini aldığı rapordan önce gelir.
-export const catalogOrder=(a,b)=>b.date.localeCompare(a.date)||a.company.localeCompare(b.company,'tr')||Number(b.revision)-Number(a.revision);
+// Aynı gün yayımlananlarda en yeni revizyon önce gelir (rev2, rev1, ilk rapor).
+export const revisionNo=r=>Number(r.filename.match(/_rev(\d+)\.pdf$/i)?.[1]??(r.revision?1:0));
+export const catalogOrder=(a,b)=>b.date.localeCompare(a.date)||a.company.localeCompare(b.company,'tr')||revisionNo(b)-revisionNo(a);

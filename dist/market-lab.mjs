@@ -45,7 +45,7 @@ function plot(rows,unit,mode){
  return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="13">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#91aaa3"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="12">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="12">${esc(tick(max))}</text>${drawing}</svg></div>`;
 }
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
-const reportLabel=r=>r.date+(r.revision?t(' · revizyon',' · revision'):r.type==='Karar özeti'?t(' · özet',' · summary'):'');
+const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.revisionNo:r.type==='Karar özeti'?t(' · özet',' · summary'):'');
 let selectedFrame='';
 const marketSymbols={MCD:'NYSE:MCD',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
 function stockView(all){

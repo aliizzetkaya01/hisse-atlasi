@@ -3,6 +3,21 @@
   "catalogDate": "2026-12-29",
   "reports": [
     {
+      "id": "f22f3282c6e1046a",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "date": "2026-12-29",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MU_Gunluk_Hisse_Analizi_2026-12-29_rev2.pdf",
+      "bytes": 10582081,
+      "sha256": "f22f3282c6e1046a8ef74c38111193ee67a054717510ae8bdd27e855ea0b8f0d",
+      "file": "reports/f22f3282c6e1046a.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "4a63f1c8880ab439",
       "ticker": "MU",
       "company": "Micron Technology",
