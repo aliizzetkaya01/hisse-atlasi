@@ -3,21 +3,6 @@
   "catalogDate": "2026-12-29",
   "reports": [
     {
-      "id": "4fd42a8f102d4a18",
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "date": "2026-12-29",
-      "sector": "Yarı iletken & IP",
-      "market": "NASDAQ / ABD",
-      "type": "Tam rapor",
-      "revision": false,
-      "filename": "MU_Gunluk_Hisse_Analizi_2026-12-29.pdf",
-      "bytes": 7993082,
-      "sha256": "4fd42a8f102d4a183a4e41b94593ccdbef79dab1698cc39fa430f9c9e426b51a",
-      "file": "reports/4fd42a8f102d4a18.pdf",
-      "origin": "Şirket araştırması"
-    },
-    {
       "id": "4a63f1c8880ab439",
       "ticker": "MU",
       "company": "Micron Technology",
@@ -33,19 +18,35 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "4fd42a8f102d4a18",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "date": "2026-12-29",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "MU_Gunluk_Hisse_Analizi_2026-12-29.pdf",
+      "bytes": 7993082,
+      "sha256": "4fd42a8f102d4a183a4e41b94593ccdbef79dab1698cc39fa430f9c9e426b51a",
+      "file": "reports/4fd42a8f102d4a18.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "64f89fd496252f57",
       "ticker": "QSI",
       "company": "Quantum-Si Incorporated",
       "date": "2026-12-29",
-      "sector": "Çip tabanlı laboratuvar cihazları",
-      "market": "NASDAQ",
+      "sector": "Sağlık",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "QSI_Gunluk_Hisse_Analizi_2026-12-29.pdf",
       "bytes": 1634643,
       "sha256": "64f89fd496252f574ebae3cc5908212adb191e53abfbe5e3e21a1f7b08f5f82d",
       "file": "reports/64f89fd496252f57.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Çip tabanlı laboratuvar cihazları"
     },
     {
       "id": "9bd33545ad12687a",
@@ -67,127 +68,135 @@
       "ticker": "INVZ",
       "company": "Innoviz Technologies Ltd.",
       "date": "2026-12-28",
-      "sector": "Lidar sensörleri",
-      "market": "NASDAQ",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "INVZ_Gunluk_Hisse_Analizi_2026-12-28.pdf",
       "bytes": 1690486,
       "sha256": "6281411a6a11b5a2266b02bd7f4b32d27ccf39de31f2f20c5a953a487c1ea4af",
       "file": "reports/6281411a6a11b5a2.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Lidar sensörleri"
     },
     {
       "id": "4d84b66e4c77b6ae",
       "ticker": "MVIS",
       "company": "MicroVision, Inc.",
       "date": "2026-12-27",
-      "sector": "Fotonik ve lidar",
-      "market": "NASDAQ",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "MVIS_Gunluk_Hisse_Analizi_2026-12-27.pdf",
       "bytes": 1685086,
       "sha256": "4d84b66e4c77b6aedd4e69c1bcbab5a8d41fd7c84f007954df97a0b2d1f64ae6",
       "file": "reports/4d84b66e4c77b6ae.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Fotonik ve lidar"
     },
     {
       "id": "16f543a1cec505da",
       "ticker": "AEVA",
       "company": "Aeva Technologies, Inc.",
       "date": "2026-12-26",
-      "sector": "Fotonik yarı iletkenler",
-      "market": "NASDAQ",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "AEVA_Gunluk_Hisse_Analizi_2026-12-26.pdf",
       "bytes": 1670829,
       "sha256": "16f543a1cec505da68059ecf4328fecff02777596a4948aca0600d5486af17d3",
       "file": "reports/16f543a1cec505da.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Fotonik yarı iletkenler"
     },
     {
       "id": "076bb905ae7363e8",
       "ticker": "ALMU",
       "company": "Aeluma, Inc.",
       "date": "2026-12-24",
-      "sector": "Fotonik yarı iletkenler",
-      "market": "NASDAQ",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "ALMU_Gunluk_Hisse_Analizi_2026-12-24.pdf",
       "bytes": 1734411,
       "sha256": "076bb905ae7363e8f565f6444432c672754e1afc1b1ce0cb5b61b7bd9dacec43",
       "file": "reports/076bb905ae7363e8.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Fotonik yarı iletkenler"
     },
     {
       "id": "543971289574e806",
       "ticker": "RGTI",
       "company": "Rigetti Computing, Inc.",
       "date": "2026-12-23",
-      "sector": "Süperiletken kuantum işlemcileri",
-      "market": "NASDAQ",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "RGTI_Gunluk_Hisse_Analizi_2026-12-23.pdf",
       "bytes": 1822321,
       "sha256": "543971289574e80671fa751f9a482dcdf1087f2124b5ee587af6b76a59fc5756",
       "file": "reports/543971289574e806.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Süperiletken kuantum işlemcileri"
     },
     {
       "id": "9b1a45a981f3b3c9",
       "ticker": "QUBT",
       "company": "Quantum Computing Inc.",
       "date": "2026-12-22",
-      "sector": "Fotonik çipler ve ileri paketleme",
-      "market": "NASDAQ",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "QUBT_Gunluk_Hisse_Analizi_2026-12-22.pdf",
       "bytes": 1640745,
       "sha256": "9b1a45a981f3b3c90ce8c1eedacdb9dd8ddf548c60a670ffdfd2e2a9992192db",
       "file": "reports/9b1a45a981f3b3c9.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Fotonik çipler ve ileri paketleme"
     },
     {
       "id": "b85d8174968ce1f2",
       "ticker": "LASR",
       "company": "nLIGHT, Inc.",
       "date": "2026-12-21",
-      "sector": "Yarı iletken ve fiber lazerler",
-      "market": "NASDAQ",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "LASR_Gunluk_Hisse_Analizi_2026-12-21.pdf",
       "bytes": 1762422,
       "sha256": "b85d8174968ce1f2cba6f7e5c64ab762362a8d00d70b5c80cdebb6b3763d03ec",
       "file": "reports/b85d8174968ce1f2.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken ve fiber lazerler"
     },
     {
       "id": "e1a308d307fd3615",
       "ticker": "KOPN",
       "company": "Kopin Corporation",
       "date": "2026-12-20",
-      "sector": "Mikroekran ve optik sistemler",
-      "market": "NASDAQ",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "KOPN_Gunluk_Hisse_Analizi_2026-12-20.pdf",
       "bytes": 1702853,
       "sha256": "e1a308d307fd36158ab6364a1ce928ee9a514a897ad6c0f45d6ffdafcac048ad",
       "file": "reports/e1a308d307fd3615.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Mikroekran ve optik sistemler"
     },
     {
       "id": "0e06a54d64fe0615",
       "ticker": "POET",
       "company": "POET Technologies Inc.",
       "date": "2026-12-19",
-      "sector": "Yarı iletken · optik motor ve fotonik entegrasyon",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -195,14 +204,15 @@
       "bytes": 915217,
       "sha256": "0e06a54d64fe0615f0d6649bf7f02d9caff4b0b50f9504e0530fa3ba1f1bcffa",
       "file": "reports/0e06a54d64fe0615.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · optik motor ve fotonik entegrasyon"
     },
     {
       "id": "11ba8bf95e836bd2",
       "ticker": "RGYAS",
       "company": "Rönesans Gayrimenkul Yatırım A.Ş.",
       "date": "2026-12-19",
-      "sector": "Gayrimenkul yatırımı",
+      "sector": "Gayrimenkul",
       "market": "BIST",
       "type": "Tam rapor",
       "revision": false,
@@ -211,14 +221,15 @@
       "sha256": "11ba8bf95e836bd2351d0b0b35624a31fcdcced4d5a43140d03906870bb77f45",
       "file": "reports/11ba8bf95e836bd2.pdf",
       "origin": "BIST araştırması",
-      "interactive": "reports/11ba8bf95e836bd2.html"
+      "interactive": "reports/11ba8bf95e836bd2.html",
+      "sectorDetail": "Gayrimenkul yatırımı"
     },
     {
       "id": "7d771d41ee1d2e4e",
       "ticker": "LWLG",
       "company": "Lightwave Logic, Inc.",
       "date": "2026-12-18",
-      "sector": "Yarı iletken · silisyum fotonik ve optik malzemeler",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -226,14 +237,15 @@
       "bytes": 913057,
       "sha256": "7d771d41ee1d2e4ec15262bf7172e70c173b14f8815dd9814bad36113a4ed76f",
       "file": "reports/7d771d41ee1d2e4e.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · silisyum fotonik ve optik malzemeler"
     },
     {
       "id": "a7d70e0f9413f5c3",
       "ticker": "ATOM",
       "company": "Atomera Incorporated",
       "date": "2026-12-17",
-      "sector": "Yarı iletken · malzeme ve lisanslama",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -241,14 +253,15 @@
       "bytes": 915779,
       "sha256": "a7d70e0f9413f5c32f98e23427f99a2fc718530570ab1e76654b0b780c4baa6f",
       "file": "reports/a7d70e0f9413f5c3.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · malzeme ve lisanslama"
     },
     {
       "id": "0fca91bd07f94298",
       "ticker": "QUIK",
       "company": "QuickLogic Corporation",
       "date": "2026-12-16",
-      "sector": "Yarı iletken · programlanabilir mantık",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -256,14 +269,15 @@
       "bytes": 927065,
       "sha256": "0fca91bd07f94298d9348bd75f74e1c61a26853daf11d06af439ded7e25a4dfa",
       "file": "reports/0fca91bd07f94298.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · programlanabilir mantık"
     },
     {
       "id": "38344c63b45bbc55",
       "ticker": "GSIT",
       "company": "GSI Technology, Inc.",
       "date": "2026-12-15",
-      "sector": "Yarı iletken · bellek ve işlemci",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -271,14 +285,15 @@
       "bytes": 943242,
       "sha256": "38344c63b45bbc55962cfbddf072f9ec8cfe51ff11d8ee1155a006e9674930b0",
       "file": "reports/38344c63b45bbc55.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · bellek ve işlemci"
     },
     {
       "id": "0e909442b54138a9",
       "ticker": "ASYS",
       "company": "Amtech Systems, Inc.",
       "date": "2026-12-14",
-      "sector": "Yarı iletken · paketleme ve plaka işleme ekipmanı",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -286,14 +301,15 @@
       "bytes": 1056873,
       "sha256": "0e909442b54138a9bc9ddf53850462d8f4f001d0df1aedac767c807959a851a6",
       "file": "reports/0e909442b54138a9.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · paketleme ve plaka işleme ekipmanı"
     },
     {
       "id": "5e8dcf590c8ce25f",
       "ticker": "THYAO",
       "company": "Türk Hava Yolları A.O.",
       "date": "2026-12-14",
-      "sector": "Ulaştırma · havayolu",
+      "sector": "Ulaştırma",
       "market": "BIST",
       "type": "Tam rapor",
       "revision": false,
@@ -301,14 +317,15 @@
       "bytes": 1063083,
       "sha256": "5e8dcf590c8ce25f4068e5d24c7e39c1b5449ca68b8a45b70862aa5dfc47a134",
       "file": "reports/5e8dcf590c8ce25f.pdf",
-      "origin": "BIST araştırması"
+      "origin": "BIST araştırması",
+      "sectorDetail": "Ulaştırma · havayolu"
     },
     {
       "id": "ba04dfd52d1c8dfb",
       "ticker": "PENG",
       "company": "Penguin Solutions, Inc.",
       "date": "2026-12-13",
-      "sector": "Yarı iletken · bellek ve veri merkezi sistemleri",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -316,14 +333,15 @@
       "bytes": 1285945,
       "sha256": "ba04dfd52d1c8dfb6673d4161e7f28853b3eeacf0528d97220bbcbb6ac4ab105",
       "file": "reports/ba04dfd52d1c8dfb.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · bellek ve veri merkezi sistemleri"
     },
     {
       "id": "0f079a96a1c5a4a8",
       "ticker": "LITE",
       "company": "Lumentum Holdings Inc.",
       "date": "2026-12-12",
-      "sector": "Yarı iletken · optik iletişim",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -331,14 +349,15 @@
       "bytes": 1268676,
       "sha256": "0f079a96a1c5a4a8deba55083e94c1d13e4feabc1ae5056dac3eb9edee801e65",
       "file": "reports/0f079a96a1c5a4a8.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · optik iletişim"
     },
     {
       "id": "5affac6983b6ccf5",
       "ticker": "MBLY",
       "company": "Mobileye Global Inc.",
       "date": "2026-12-10",
-      "sector": "Yarı iletken · otomotiv ve sürüş sistemleri",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -346,14 +365,15 @@
       "bytes": 1903565,
       "sha256": "5affac6983b6ccf536a967afc7965ed6ce5d8b8bc5263fb6d67dbb51e8976b29",
       "file": "reports/5affac6983b6ccf5.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · otomotiv ve sürüş sistemleri"
     },
     {
       "id": "929af07463660e02",
       "ticker": "AIP",
       "company": "Arteris, Inc.",
       "date": "2026-12-09",
-      "sector": "Yarı iletken · tasarım IP",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -361,14 +381,15 @@
       "bytes": 1757825,
       "sha256": "929af07463660e02f410cf5d8210789fb0138a10ca5d1a742bb6725f48c08667",
       "file": "reports/929af07463660e02.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · tasarım IP"
     },
     {
       "id": "963f7a0ead9dcfac",
       "ticker": "SNDK",
       "company": "Sandisk Corporation",
       "date": "2026-12-08",
-      "sector": "Yarı iletken · NAND depolama",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -376,14 +397,15 @@
       "bytes": 1722663,
       "sha256": "963f7a0ead9dcfacdd0606fa380727e12ecbab1a5e34f6ba66f8bfa28d8085e2",
       "file": "reports/963f7a0ead9dcfac.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · NAND depolama"
     },
     {
       "id": "62786698cbb83b62",
       "ticker": "SYNA",
       "company": "Synaptics Incorporated",
       "date": "2026-12-07",
-      "sector": "Yarı iletken · bağlantı ve arayüz",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -391,14 +413,15 @@
       "bytes": 1862267,
       "sha256": "62786698cbb83b62b9e56afdaca39afdf9024256db8f52400e22750c8c83b3f3",
       "file": "reports/62786698cbb83b62.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · bağlantı ve arayüz"
     },
     {
       "id": "275e53d244cf442d",
       "ticker": "IPGP",
       "company": "IPG Photonics",
       "date": "2026-12-06",
-      "sector": "Fotonik · fiber lazer",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -406,14 +429,15 @@
       "bytes": 1790587,
       "sha256": "275e53d244cf442dc3d7ca659c8f3a71bd6d2f09fc18c388c1879dcea3f0a3b4",
       "file": "reports/275e53d244cf442d.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Fotonik · fiber lazer"
     },
     {
       "id": "b6eba7c31b77ee75",
       "ticker": "VICR",
       "company": "Vicor Corporation",
       "date": "2026-12-05",
-      "sector": "Yarı iletken · güç modülleri",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -421,14 +445,15 @@
       "bytes": 1800497,
       "sha256": "b6eba7c31b77ee75693e86281d70163e61d8faf6da114176d5316f478fac5862",
       "file": "reports/b6eba7c31b77ee75.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · güç modülleri"
     },
     {
       "id": "e2b26e7a58ca74fd",
       "ticker": "AAOI",
       "company": "Applied Optoelectronics",
       "date": "2026-12-04",
-      "sector": "Optik ağ · yarı iletken",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -436,14 +461,15 @@
       "bytes": 1953253,
       "sha256": "e2b26e7a58ca74fd4a48c6068ccace18165397704728956b15a9556e69488b22",
       "file": "reports/e2b26e7a58ca74fd.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Optik ağ · yarı iletken"
     },
     {
       "id": "a0e58f10253474ff",
       "ticker": "PI",
       "company": "Impinj",
       "date": "2026-12-03",
-      "sector": "Yarı iletken · RAIN RFID",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -451,14 +477,15 @@
       "bytes": 1827899,
       "sha256": "a0e58f10253474ff48bf40d763ee357df6ca047f720d0b36031abe68e4e3f69f",
       "file": "reports/a0e58f10253474ff.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · RAIN RFID"
     },
     {
       "id": "b5fb424f95e55bd5",
       "ticker": "AEHR",
       "company": "Aehr Test Systems",
       "date": "2026-12-02",
-      "sector": "Yarı iletken test ekipmanı",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -466,14 +493,15 @@
       "bytes": 1708568,
       "sha256": "b5fb424f95e55bd5d7d84d8da7a6481ac90e5bf262835bf5b635972807931331",
       "file": "reports/b5fb424f95e55bd5.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken test ekipmanı"
     },
     {
       "id": "0d2fa9b76e618bed",
       "ticker": "IMOS",
       "company": "ChipMOS Technologies",
       "date": "2026-12-01",
-      "sector": "Yarı iletken · test ve paketleme",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -481,14 +509,15 @@
       "bytes": 1807454,
       "sha256": "0d2fa9b76e618bede00482a6af3908aa1fb596dc28ea39d53b1e9ba7e3285925",
       "file": "reports/0d2fa9b76e618bed.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · test ve paketleme"
     },
     {
       "id": "3ca4c9b6cfffa11e",
       "ticker": "PDFS",
       "company": "PDF Solutions",
       "date": "2026-11-30",
-      "sector": "Yarı iletken · üretim yazılımı",
+      "sector": "Yazılım & güvenlik",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -496,14 +525,15 @@
       "bytes": 1694050,
       "sha256": "3ca4c9b6cfffa11ee76f3ef6dc1c02d3aed63420deb0a934dba112ce5f7e8660",
       "file": "reports/3ca4c9b6cfffa11e.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · üretim yazılımı"
     },
     {
       "id": "af8bf90926caf1eb",
       "ticker": "LFUS",
       "company": "Littelfuse",
       "date": "2026-11-29",
-      "sector": "Elektronik · devre koruma",
+      "sector": "Güç & altyapı",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -511,14 +541,15 @@
       "bytes": 1743321,
       "sha256": "af8bf90926caf1ebb759abb428b6ba11d219c8f98956276dd30f59d16c41f849",
       "file": "reports/af8bf90926caf1eb.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Elektronik · devre koruma"
     },
     {
       "id": "b818cc110192d6a9",
       "ticker": "VECO",
       "company": "Veeco Instruments",
       "date": "2026-11-28",
-      "sector": "Yarı iletken ekipmanı",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -526,14 +557,15 @@
       "bytes": 1822842,
       "sha256": "b818cc110192d6a9a42df090daeedd1301451ec2fdb114bd8d5f9790a2ad68a0",
       "file": "reports/b818cc110192d6a9.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken ekipmanı"
     },
     {
       "id": "eb0cedb592cf2b44",
       "ticker": "NVEC",
       "company": "NVE Corporation",
       "date": "2026-11-27",
-      "sector": "Yarı iletken · spintronik",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -541,14 +573,15 @@
       "bytes": 1487149,
       "sha256": "eb0cedb592cf2b44080e42389e8620daf9fddd34db07ec6e33bf1112e2095b20",
       "file": "reports/eb0cedb592cf2b44.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · spintronik"
     },
     {
       "id": "d0c4584e5a947f4c",
       "ticker": "ACMR",
       "company": "ACM Research",
       "date": "2026-11-26",
-      "sector": "Yarı iletken ekipmanı",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -556,14 +589,15 @@
       "bytes": 1723727,
       "sha256": "d0c4584e5a947f4cf6807893d72ef9e0711ad407d27ae612008e958d4b849608",
       "file": "reports/d0c4584e5a947f4c.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken ekipmanı"
     },
     {
       "id": "ab0e4ad22df0c606",
       "ticker": "AXTI",
       "company": "AXT, Inc.",
       "date": "2026-11-25",
-      "sector": "Yarı iletken · bileşik altlık",
+      "sector": "Ekipman & malzeme",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -571,14 +605,15 @@
       "bytes": 1202562,
       "sha256": "ab0e4ad22df0c6064d65287761542a1144abb6a0740a27f8276d26e5028936f9",
       "file": "reports/ab0e4ad22df0c606.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · bileşik altlık"
     },
     {
       "id": "33b4e9df065b5870",
       "ticker": "MRAM",
       "company": "Everspin Technologies",
       "date": "2026-11-24",
-      "sector": "Yarı iletken · MRAM",
+      "sector": "Yarı iletken & IP",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -586,7 +621,8 @@
       "bytes": 1191484,
       "sha256": "33b4e9df065b5870d32b268d5a85bf96b4f23dc3e321f88797c244a1c0f36779",
       "file": "reports/33b4e9df065b5870.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Yarı iletken · MRAM"
     },
     {
       "id": "29818a44f557aeaf",
@@ -608,8 +644,8 @@
       "ticker": "INDI",
       "company": "indie Semiconductor, Inc.",
       "date": "2026-11-22",
-      "sector": "Yarı İletken",
-      "market": "NASDAQ",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "INDI_Gunluk_Hisse_Analizi_2026-11-22.pdf",
@@ -789,7 +825,7 @@
       "company": "SK hynix",
       "date": "2026-10-28",
       "sector": "Yarı iletken & IP",
-      "market": "Diğer borsa",
+      "market": "NASDAQ / ABD",
       "type": "Bilanço sonrası",
       "revision": false,
       "filename": "SKHY_Bilanco_Sonrasi_Analiz_2026-10-28.pdf",
@@ -954,7 +990,7 @@
       "company": "McDonald’s",
       "date": "2026-10-14",
       "sector": "Tüketim & diğer",
-      "market": "NASDAQ / ABD",
+      "market": "NYSE / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "MCD_Gunluk_Hisse_Analizi_2026-10-14.pdf",
@@ -1219,21 +1255,6 @@
       "origin": "Şirket araştırması"
     },
     {
-      "id": "575867e4e621b243",
-      "ticker": "RMBS",
-      "company": "Rambus",
-      "date": "2026-09-24",
-      "sector": "Yarı iletken & IP",
-      "market": "NASDAQ / ABD",
-      "type": "Tam rapor",
-      "revision": false,
-      "filename": "RMBS_Gunluk_Hisse_Analizi_2026-09-24.pdf",
-      "bytes": 465254,
-      "sha256": "575867e4e621b24396c4781823a3f8b84c4c005c81751a67587059acc6a625ea",
-      "file": "reports/575867e4e621b243.pdf",
-      "origin": "Şirket araştırması"
-    },
-    {
       "id": "7e05369d87e7c1c2",
       "ticker": "RMBS",
       "company": "Rambus",
@@ -1246,6 +1267,21 @@
       "bytes": 373559,
       "sha256": "7e05369d87e7c1c2b9e375d7c979a99c47f1150c4936ac2f66a3f954d7bebffd",
       "file": "reports/7e05369d87e7c1c2.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "575867e4e621b243",
+      "ticker": "RMBS",
+      "company": "Rambus",
+      "date": "2026-09-24",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "RMBS_Gunluk_Hisse_Analizi_2026-09-24.pdf",
+      "bytes": 465254,
+      "sha256": "575867e4e621b24396c4781823a3f8b84c4c005c81751a67587059acc6a625ea",
+      "file": "reports/575867e4e621b243.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1414,21 +1450,6 @@
       "origin": "Şirket araştırması"
     },
     {
-      "id": "f024ad656c432514",
-      "ticker": "ASML",
-      "company": "ASML Holding",
-      "date": "2026-09-10",
-      "sector": "Ekipman & malzeme",
-      "market": "NASDAQ / ABD",
-      "type": "Tam rapor",
-      "revision": false,
-      "filename": "ASML_Gunluk_Hisse_Analizi_2026-09-10.pdf",
-      "bytes": 766583,
-      "sha256": "f024ad656c432514a72a1cbf169dc16c6625c07c2e6c47e3f08e6b862a9d4f8d",
-      "file": "reports/f024ad656c432514.pdf",
-      "origin": "Şirket araştırması"
-    },
-    {
       "id": "c8fce3492c258a0c",
       "ticker": "ASML",
       "company": "ASML Holding",
@@ -1441,6 +1462,21 @@
       "bytes": 653813,
       "sha256": "c8fce3492c258a0ccee3b6a46e73627248cec6b584bd35bad1699e6663e45372",
       "file": "reports/c8fce3492c258a0c.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "f024ad656c432514",
+      "ticker": "ASML",
+      "company": "ASML Holding",
+      "date": "2026-09-10",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "ASML_Gunluk_Hisse_Analizi_2026-09-10.pdf",
+      "bytes": 766583,
+      "sha256": "f024ad656c432514a72a1cbf169dc16c6625c07c2e6c47e3f08e6b862a9d4f8d",
+      "file": "reports/f024ad656c432514.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1749,7 +1785,7 @@
       "company": "SK hynix",
       "date": "2026-08-19",
       "sector": "Yarı iletken & IP",
-      "market": "Diğer borsa",
+      "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
       "filename": "SKHY_Gunluk_Hisse_Analizi_2026-08-19.pdf",
@@ -1898,7 +1934,7 @@
       "ticker": "CSCO",
       "company": "Cisco Systems",
       "date": "2026-08-09",
-      "sector": "Yarı iletken & IP",
+      "sector": "Donanım & otomotiv",
       "market": "NASDAQ / ABD",
       "type": "Tam rapor",
       "revision": false,
@@ -1906,7 +1942,8 @@
       "bytes": 134411,
       "sha256": "63c069c514b3543aeb51472f23cbd36cdcc287000d8c24b588a6b09667f8758e",
       "file": "reports/63c069c514b3543a.pdf",
-      "origin": "Şirket araştırması"
+      "origin": "Şirket araştırması",
+      "sectorDetail": "Ağ donanımı ve yazılımı"
     },
     {
       "id": "22dffec3335690bf",

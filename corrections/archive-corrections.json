@@ -1,0 +1,3036 @@
+{
+ "note": "Yayımlanmış PDF’ler değişmez. Bu dosya yalnız site dizinindeki okuma/etiket hatalarını düzeltir; her kapak değeri PDF alıntısıyla doğrulanır.",
+ "reviewedAt": "2026-12-29",
+ "kpis": {
+  "70240e85077b7823": {
+   "target": {
+    "value": null,
+    "currency": null,
+    "status": "kurulamadı",
+    "page": 1,
+    "quote": "12 A kesin hedef Kurulamadı"
+   }
+  },
+  "ca35425554afc9e4": {
+   "target": {
+    "value": 230,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 A baz · iki piyasa çapası 230 USD"
+   }
+  },
+  "821e805e0bd059f7": {
+   "target": {
+    "value": 42,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz · iki çapa 42 USD"
+   }
+  },
+  "129ad31b8127b146": {
+   "spot": {
+    "value": 10.87,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot / USD-ADS 10,87"
+   }
+  },
+  "82acbd20cbd1d97c": {
+   "spot": {
+    "value": 245.0,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Gecikmeli referans spot 245,00 USD"
+   }
+  },
+  "a8a8bd90d236749e": {
+   "spot": {
+    "value": 156.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "SKHY - ön piyasa 156,40 USD"
+   },
+   "target": {
+    "value": 195,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A koşullu baz 195 USD"
+   },
+   "dcf": {
+    "value": 150.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "uzun vadeli DCF 150,4 USD"
+   }
+  },
+  "267d762627fa6170": {
+   "spot": {
+    "value": 75.96,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Dondurulmuş spot 75,96 USD"
+   },
+   "target": {
+    "value": 115,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A piyasa baz hedef 115 USD"
+   },
+   "dcf": {
+    "value": 70.9,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 70,9 USD"
+   }
+  },
+  "cc12e5e5bba911cf": {
+   "target": {
+    "value": 34,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz · koşullu 34 USD"
+   },
+   "dcf": {
+    "value": 45.8,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 45,8 USD"
+   }
+  },
+  "4efa8caad8ad0303": {
+   "spot": {
+    "value": 44.46,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "22 Ekim normal kapanış 44,46 USD"
+   }
+  },
+  "a821bf54ecbb7129": {
+   "spot": {
+    "value": 42.23,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Son tam normal seans 42,23 USD"
+   }
+  },
+  "075b2a2d6c68830c": {
+   "target": {
+    "value": null,
+    "currency": null,
+    "status": "kurulamadı",
+    "page": 1,
+    "quote": "12A kesin hedef Kurulamadı"
+   },
+   "dcf": {
+    "value": 150,
+    "currency": "TRY",
+    "status": "koşullu baz DCF; 12A hedef değil",
+    "page": 1,
+    "quote": "Koşullu baz DCF 150 TL"
+   }
+  },
+  "52ce36032b9b0459": {
+   "spot": {
+    "value": 44.78,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Son normal kapanış 44,78 USD"
+   },
+   "dcf": {
+    "value": 26.3,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "uzun vadeli DCF 26,3 USD"
+   }
+  },
+  "ae0daccdce5bb60d": {
+   "spot": {
+    "value": 235.81,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Son normal kapanış 235,81 USD"
+   },
+   "target": {
+    "value": 270,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A koşullu baz 270 USD"
+   },
+   "dcf": {
+    "value": 354,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF çapası 354 USD"
+   }
+  },
+  "aa51f2de2c23d58a": {
+   "target": {
+    "value": 135,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 ay baz hedef 135 USD"
+   },
+   "dcf": {
+    "value": 72.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli bağımsız DCF 72,4 USD"
+   }
+  },
+  "bba07a82cb8f8f3b": {
+   "target": {
+    "value": 130,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz · bağımsız ACLS 130 USD"
+   }
+  },
+  "c79be5c08a26eb3e": {
+   "spot": {
+    "value": 139.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Son normal kapanış 139,67"
+   },
+   "target": {
+    "value": 125,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 aylık baz hedef 125"
+   },
+   "dcf": {
+    "value": 47.0,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "uzun vadeli DCF 47,0 USD"
+   }
+  },
+  "228969bff56035b6": {
+   "target": {
+    "value": 360,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz 360 USD"
+   }
+  },
+  "8a61eea541cd1c47": {
+   "target": {
+    "value": 165,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz · analist 165 USD"
+   }
+  },
+  "955ff1440495ab19": {
+   "target": {
+    "value": 155,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A baz · analist 155 USD"
+   },
+   "dcf": {
+    "value": 120.1,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "bağımsız DCF 120,1 USD"
+   }
+  },
+  "dd75878f23ffea06": {
+   "spot": {
+    "value": 284.82,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Son normal kapanış 284,82 USD"
+   },
+   "dcf": {
+    "value": 91.0,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 91,0 USD"
+   }
+  },
+  "85bd6a00254e7fbf": {
+   "target": {
+    "value": null,
+    "currency": null,
+    "status": "kurulamadı",
+    "page": 1,
+    "quote": "12A baz hedef Yayımlanmadı"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   }
+  },
+  "fb0fdcde7109cd4b": {
+   "target": {
+    "value": 60,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AYLIK BAZ HEDEF 60 USD"
+   },
+   "dcf": {
+    "value": 74.5,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF stratejik çapa: 74,5 USD"
+   }
+  },
+  "8526b704c57b19e4": {
+   "target": {
+    "value": 70,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AYLIK BAZ 70 USD"
+   },
+   "dcf": {
+    "value": 97.2,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF stratejik çapa: 97,2 USD"
+   }
+  },
+  "24bda6545f69f9f6": {
+   "spot": {
+    "value": 131.24,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "SPOT / KAPANIŞ 131,24 $"
+   },
+   "target": {
+    "value": 140,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AY BAZ HEDEF 140 $"
+   },
+   "dcf": {
+    "value": 151,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "UZUN VADELİ DCF 151 $"
+   }
+  },
+  "b065ee3043bfe6e3": {
+   "dcf": {
+    "value": 150.9,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF 150,9 USD"
+   }
+  },
+  "d65efda54d1719d2": {
+   "spot": {
+    "value": 178.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "24 EYLÜL KAPANIŞ 178,67 USD/hisse"
+   },
+   "target": {
+    "value": 155,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AYLIK BAZ HEDEF 155 USD/hisse"
+   },
+   "dcf": {
+    "value": 73.0,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "UZUN VADELİ DCF 73,0 USD/hisse"
+   }
+  },
+  "575867e4e621b243": {
+   "dcf": {
+    "value": 49,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "49 USD DCF"
+   }
+  },
+  "7e05369d87e7c1c2": {
+   "dcf": {
+    "value": 49,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "49 USD DCF"
+   }
+  },
+  "644d20c12e2fa280": {
+   "dcf": {
+    "value": 53.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF — WACC %10,1 53.4 USD"
+   }
+  },
+  "8689952042b78fc4": {
+   "dcf": {
+    "value": 104.9,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Standalone DCF 104.9 USD"
+   }
+  },
+  "22c72ab821ae64b2": {
+   "dcf": {
+    "value": 51.1,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 51.1 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\nTEMKİNLİ"
+   }
+  },
+  "7800e9f9d1a40ca0": {
+   "dcf": {
+    "value": 38.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 38.4 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\nTEMKİNLİ"
+   }
+  },
+  "6cf11a8ddc48b9d4": {
+   "dcf": {
+    "value": 69.7,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 69.7 USD"
+   }
+  },
+  "c801598c02d63e11": {
+   "dcf": {
+    "value": 286.25,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 286.25 USD"
+   }
+  },
+  "07674d80cc7d5c57": {
+   "spot": {
+    "value": 241.83,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "KARAR SPOTU 241,83 USD"
+   },
+   "target": {
+    "value": 210,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ HEDEF 210 USD"
+   },
+   "dcf": {
+    "value": 101,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "101 USD DCF"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\nTEMKİNLİ"
+   }
+  },
+  "f036311b9ef46065": {
+   "spot": {
+    "value": 346.14,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "SPOT 346,14 USD"
+   },
+   "target": {
+    "value": 445,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ HEDEF 445 USD"
+   },
+   "dcf": {
+    "value": 444,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "444 USD baz DCF"
+   }
+  },
+  "e6fae1bca82be84a": {
+   "spot": {
+    "value": 361.99,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "SPOT 361,99 USD"
+   },
+   "target": {
+    "value": 445,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ HEDEF 445 USD"
+   },
+   "dcf": {
+    "value": 444,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "444 USD baz DCF"
+   }
+  },
+  "c8fce3492c258a0c": {
+   "target": {
+    "value": 2200,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ HEDEF 2.200 USD"
+   }
+  },
+  "f024ad656c432514": {
+   "target": {
+    "value": 2200,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ HEDEF 2.200 USD"
+   }
+  },
+  "42636cfe95b6de7f": {
+   "dcf": {
+    "value": 34,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Baz DCF 34 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "TEMKİNLİ"
+   }
+  },
+  "5fae24ce986202d2": {
+   "dcf": {
+    "value": 156,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Baz DCF 156 USD"
+   }
+  },
+  "a3d255ed85759c72": {
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "NÖTR / POZİTİF"
+   }
+  },
+  "62324c4f90097c2e": {
+   "spot": {
+    "value": 1214,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "SPOT 1,214 USD"
+   },
+   "target": {
+    "value": 1365,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A BAZ 1,365 USD"
+   }
+  },
+  "23a1063ae1f0519b": {
+   "dcf": {
+    "value": 215,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 215 USD"
+   }
+  },
+  "ba44fefcdfd84663": {
+   "spot": {
+    "value": 205.03,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot* 205.03 USD"
+   },
+   "dcf": {
+    "value": 92,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF 92 USD"
+   }
+  },
+  "b01db4974eb3a44e": {
+   "spot": {
+    "value": 294.75,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 294.75 USD 310 USD %5.2 131 USD"
+   },
+   "target": {
+    "value": 310,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 294.75 USD 310 USD %5.2 131 USD"
+   },
+   "dcf": {
+    "value": 131,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 294.75 USD 310 USD %5.2 131 USD"
+   }
+  },
+  "a767de8f2b83d96e": {
+   "spot": {
+    "value": 176.06,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 176.06 USD 190 USD %7.9 112 USD"
+   },
+   "target": {
+    "value": 190,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 176.06 USD 190 USD %7.9 112 USD"
+   },
+   "dcf": {
+    "value": 112,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Premarket spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 176.06 USD 190 USD %7.9 112 USD"
+   }
+  },
+  "acfb5fe081853ea5": {
+   "spot": {
+    "value": 461.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 461.67 USD 555 USD %20.2 228 USD"
+   },
+   "target": {
+    "value": 555,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 461.67 USD 555 USD %20.2 228 USD"
+   },
+   "dcf": {
+    "value": 228,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 461.67 USD 555 USD %20.2 228 USD"
+   }
+  },
+  "9b1037b4b9e445ec": {
+   "spot": {
+    "value": 361.78,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 361.78 USD 370 USD %2.3 297 USD"
+   },
+   "target": {
+    "value": 370,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 361.78 USD 370 USD %2.3 297 USD"
+   },
+   "dcf": {
+    "value": 297,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz hedef Baz potansiyel Uzun vadeli DCF 361.78 USD 370 USD %2.3 297 USD"
+   }
+  },
+  "85d8a9b0ac0e56d3": {
+   "spot": {
+    "value": 932.86,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz Olasılık ağırlıklı Uzun vadeli DCF $932.86 28 Ağu. kapanış $1,130 %21.1 potansiyel $1,140 %22.2 potansiyel $894"
+   },
+   "target": {
+    "value": 1130,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz Olasılık ağırlıklı Uzun vadeli DCF $932.86 28 Ağu. kapanış $1,130 %21.1 potansiyel $1,140 %22.2 potansiyel $894"
+   },
+   "dcf": {
+    "value": 894,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz Olasılık ağırlıklı Uzun vadeli DCF $932.86 28 Ağu. kapanış $1,130 %21.1 potansiyel $1,140 %22.2 potansiyel $894"
+   }
+  },
+  "fe888a1cf0033ce8": {
+   "spot": {
+    "value": 228.17,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "27 Ağu kapanış Stratejik DCF 12A baz hedef Baz potansiyel 228.17 USD ~146 USD 220 USD %-3.6"
+   },
+   "target": {
+    "value": 220,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "27 Ağu kapanış Stratejik DCF 12A baz hedef Baz potansiyel 228.17 USD ~146 USD 220 USD %-3.6"
+   },
+   "dcf": {
+    "value": 146,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "27 Ağu kapanış Stratejik DCF 12A baz hedef Baz potansiyel 228.17 USD ~146 USD 220 USD %-3.6"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\n TEMKİNLİ"
+   }
+  },
+  "e69d06077a31b15f": {
+   "spot": {
+    "value": 219.53,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzatılmış seans spot Saf baz DCF 12A baz hedef Baz potansiyel 219.53 USD 197.41 USD 218.14 USD %-0.6"
+   },
+   "target": {
+    "value": 218.14,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzatılmış seans spot Saf baz DCF 12A baz hedef Baz potansiyel 219.53 USD 197.41 USD 218.14 USD %-0.6"
+   },
+   "dcf": {
+    "value": 197.41,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzatılmış seans spot Saf baz DCF 12A baz hedef Baz potansiyel 219.53 USD 197.41 USD 218.14 USD %-0.6"
+   }
+  },
+  "b28aec31448b198b": {
+   "spot": {
+    "value": 282.11,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 282,11 USD 326.33 USD 319.51 USD %13.3"
+   },
+   "target": {
+    "value": 319.51,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 282,11 USD 326.33 USD 319.51 USD %13.3"
+   },
+   "dcf": {
+    "value": 326.33,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 282,11 USD 326.33 USD 319.51 USD %13.3"
+   }
+  },
+  "482ab148a56f22fe": {
+   "spot": {
+    "value": 371.95,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 371,95 USD 376.57 USD 410.46 USD %10.4"
+   },
+   "target": {
+    "value": 410.46,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 371,95 USD 376.57 USD 410.46 USD %10.4"
+   },
+   "dcf": {
+    "value": 376.57,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 371,95 USD 376.57 USD 410.46 USD %10.4"
+   }
+  },
+  "1ce0f5973dd5495d": {
+   "spot": {
+    "value": 146.25,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 146,25 USD 171.57 USD 183.58 USD %25.5"
+   },
+   "target": {
+    "value": 183.58,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 146,25 USD 171.57 USD 183.58 USD %25.5"
+   },
+   "dcf": {
+    "value": 171.57,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz hedef Baz potansiyel 146,25 USD 171.57 USD 183.58 USD %25.5"
+   }
+  },
+  "3e828e01f83f9061": {
+   "spot": {
+    "value": 26.85,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf DCF 12A baz hedef Potansiyel 26,85 USD 43.66 USD 46.94 USD %74.8"
+   },
+   "target": {
+    "value": 46.94,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf DCF 12A baz hedef Potansiyel 26,85 USD 43.66 USD 46.94 USD %74.8"
+   },
+   "dcf": {
+    "value": 43.66,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf DCF 12A baz hedef Potansiyel 26,85 USD 43.66 USD 46.94 USD %74.8"
+   }
+  },
+  "6dfdf1d6b753e247": {
+   "spot": {
+    "value": 357.87,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz 12A olasılık ağırlıklı 357,87 USD 140,85 USD 153,67 USD 209,00 USD"
+   },
+   "target": {
+    "value": 153.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz 12A olasılık ağırlıklı 357,87 USD 140,85 USD 153,67 USD 209,00 USD"
+   },
+   "dcf": {
+    "value": 140.85,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A baz 12A olasılık ağırlıklı 357,87 USD 140,85 USD 153,67 USD 209,00 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\n TEMKİNLİ"
+   }
+  },
+  "c58ec32673ab14f5": {
+   "target": {
+    "value": 205,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12A araştırma hedefi $205"
+   },
+   "dcf": {
+    "value": 131,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Saf baz DCF $131"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Araştırma görüşü\nTEMKİNLİ"
+   }
+  },
+  "2c96f48847e82881": {
+   "spot": {
+    "value": 157.78,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "$157,78 Spot · piyasa açık $211,82 12A baz DCF"
+   },
+   "target": {
+    "value": 211.82,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "$157,78 Spot · piyasa açık $211,82 12A baz DCF"
+   }
+  },
+  "ee9cd1f3be47b98c": {
+   "spot": {
+    "value": 939.99,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A hibrit baz Olasılık ağırlıklı $939,99 $709,60 $1.035 $957"
+   },
+   "target": {
+    "value": 1035,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A hibrit baz Olasılık ağırlıklı $939,99 $709,60 $1.035 $957"
+   },
+   "dcf": {
+    "value": 709.6,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Saf baz DCF 12A hibrit baz Olasılık ağırlıklı $939,99 $709,60 $1.035 $957"
+   }
+  },
+  "9f1aed230d81b51b": {
+   "spot": {
+    "value": 60.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Baz DCF Ağırlıklı hedef Baz potansiyel $60,40 $96,80 $89,40"
+   },
+   "target": {
+    "value": 89.4,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "Spot Baz DCF Ağırlıklı hedef Baz potansiyel $60,40 $96,80 $89,40"
+   },
+   "dcf": {
+    "value": 96.8,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot Baz DCF Ağırlıklı hedef Baz potansiyel $60,40 $96,80 $89,40"
+   }
+  },
+  "8d9d8ca8e04de539": {
+   "spot": {
+    "value": 345.66,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz DCF Olasılık ağırlıklı Baz potansiyel $345,66 $479,86 $460 +%38,8"
+   },
+   "target": {
+    "value": 479.86,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "Spot 12A baz DCF Olasılık ağırlıklı Baz potansiyel $345,66 $479,86 $460 +%38,8"
+   }
+  },
+  "3c953d4ab5078002": {
+   "spot": {
+    "value": 107.69,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot 12A baz DCF Olasılık ağırlıklı Baz potansiyel $107,69 $96,15 $97,10 -%10,7"
+   },
+   "target": {
+    "value": 96.15,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "Spot 12A baz DCF Olasılık ağırlıklı Baz potansiyel $107,69 $96,15 $97,10 -%10,7"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "ARAŞTIRMA GÖRÜŞÜ\n TEMKİNLİ"
+   }
+  },
+  "cffd97b66d9b8f3e": {
+   "target": {
+    "value": 225.23,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "12A HEDEF $225,23"
+   },
+   "dcf": {
+    "value": 221.14,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Base DCF $221,14"
+   }
+  },
+  "61d2f8862fc8b704": {
+   "target": {
+    "value": 158.33,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "12A HEDEF $158,33"
+   },
+   "dcf": {
+    "value": 157.07,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Base DCF $157,07"
+   }
+  },
+  "a3d55c7fb8097911": {
+   "target": {
+    "value": 71.98,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "12A HEDEF $71,98"
+   },
+   "dcf": {
+    "value": 60.96,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Base DCF bugünkü $60,96"
+   }
+  },
+  "e11e9bd0b99d5b06": {
+   "target": {
+    "value": 368,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "12A HEDEF $368"
+   },
+   "dcf": {
+    "value": 390.93,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "baz FCFF DCF $390,93"
+   }
+  },
+  "63c069c514b3543a": {
+   "spot": {
+    "value": 121.43,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "NORMAL KAPANIŞ $121,43"
+   },
+   "dcf": {
+    "value": 86.91,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Saf baz DCF $86,91"
+   }
+  },
+  "22dffec3335690bf": {
+   "dcf": {
+    "value": 200,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "BAZ DCF $200"
+   }
+  },
+  "ed8a902650aad1b3": {
+   "target": {
+    "value": 431,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "12A BAZ DCF $431"
+   }
+  },
+  "e666e8b753d39e31": {
+   "target": {
+    "value": 2097,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "12A BAZ DCF $2.097"
+   }
+  },
+  "eebc1b0dbf1e726a": {
+   "target": {
+    "value": 327,
+    "currency": "USD",
+    "status": "olasılık ağırlıklı hedef",
+    "page": 1,
+    "quote": "12A MERKEZ HEDEF $327"
+   },
+   "dcf": {
+    "value": 308,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF baz değeri $308"
+   }
+  },
+  "d10ea715a3cbf283": {
+   "dcf": {
+    "value": 296,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "baz DCF $296"
+   }
+  },
+  "e3abe3e1327831ac": {
+   "dcf": {
+    "value": 233,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF $233"
+   }
+  },
+  "3c15efeb85a8d420": {
+   "dcf": {
+    "value": 181,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF $181"
+   }
+  },
+  "ee3c8e942be72729": {
+   "target": {
+    "value": 590,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AY BAZ HEDEF $590"
+   }
+  },
+  "6c5348f18ae4fbae": {
+   "target": {
+    "value": 302,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AY BAZ HEDEF $302"
+   }
+  },
+  "24b8f8ea877cdb34": {
+   "target": {
+    "value": 468,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 AYLIK BAZ HEDEF $468"
+   }
+  },
+  "88221b6a5f0ca8d9": {
+   "dcf": {
+    "value": 66,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vade DCF 66 USD"
+   }
+  },
+  "3b76bf5a4a1befe0": {
+   "dcf": {
+    "value": 139,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "bağımsız DCF 139 USD"
+   }
+  },
+  "eb0cedb592cf2b44": {
+   "dcf": {
+    "value": 38.53,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF 38,53 USD"
+   }
+  },
+  "1e23d177b63362a7": {
+   "dcf": {
+    "value": 24.7,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF ayrı uzun vadeli çapa: 24,7 USD"
+   }
+  },
+  "a9ac7420c1edca6c": {
+   "dcf": {
+    "value": 105.1,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "DCF 105,1 USD"
+   }
+  },
+  "647ec8d47384f6a5": {
+   "dcf": {
+    "value": 21.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF · bugün 21,4 USD"
+   }
+  },
+  "402b3df5953a1ebf": {
+   "dcf": {
+    "value": 199,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vade DCF 199 USD"
+   }
+  },
+  "c0d0f6e5a3ff815a": {
+   "dcf": {
+    "value": 205.6,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vade DCF 205,6 USD"
+   }
+  },
+  "32aedf900f40ad64": {
+   "dcf": {
+    "value": 64.7,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vade DCF 64,7 USD"
+   }
+  },
+  "4fd42a8f102d4a18": {
+   "outlook": {
+    "value": "Sabit tut",
+    "page": 1,
+    "quote": "Görüş Sabit tut"
+   }
+  },
+  "4a63f1c8880ab439": {
+   "outlook": {
+    "value": "Sabit tut",
+    "page": 1,
+    "quote": "Görüş Sabit tut"
+   }
+  },
+  "9bd33545ad12687a": {
+   "outlook": {
+    "value": "Sabit tut",
+    "page": 1,
+    "quote": "Görüş Sabit tut"
+   }
+  }
+ },
+ "catalog": {
+  "64f89fd496252f57": {
+   "sector": "Sağlık",
+   "sectorDetail": "Çip tabanlı laboratuvar cihazları",
+   "market": "NASDAQ / ABD"
+  },
+  "6281411a6a11b5a2": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Lidar sensörleri",
+   "market": "NASDAQ / ABD"
+  },
+  "4d84b66e4c77b6ae": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Fotonik ve lidar",
+   "market": "NASDAQ / ABD"
+  },
+  "16f543a1cec505da": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Fotonik yarı iletkenler",
+   "market": "NASDAQ / ABD"
+  },
+  "076bb905ae7363e8": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Fotonik yarı iletkenler",
+   "market": "NASDAQ / ABD"
+  },
+  "543971289574e806": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Süperiletken kuantum işlemcileri",
+   "market": "NASDAQ / ABD"
+  },
+  "9b1a45a981f3b3c9": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Fotonik çipler ve ileri paketleme",
+   "market": "NASDAQ / ABD"
+  },
+  "b85d8174968ce1f2": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken ve fiber lazerler",
+   "market": "NASDAQ / ABD"
+  },
+  "e1a308d307fd3615": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Mikroekran ve optik sistemler",
+   "market": "NASDAQ / ABD"
+  },
+  "0e06a54d64fe0615": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · optik motor ve fotonik entegrasyon"
+  },
+  "11ba8bf95e836bd2": {
+   "sector": "Gayrimenkul",
+   "sectorDetail": "Gayrimenkul yatırımı"
+  },
+  "7d771d41ee1d2e4e": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · silisyum fotonik ve optik malzemeler"
+  },
+  "a7d70e0f9413f5c3": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · malzeme ve lisanslama"
+  },
+  "0fca91bd07f94298": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · programlanabilir mantık"
+  },
+  "38344c63b45bbc55": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · bellek ve işlemci"
+  },
+  "0e909442b54138a9": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken · paketleme ve plaka işleme ekipmanı"
+  },
+  "5e8dcf590c8ce25f": {
+   "sector": "Ulaştırma",
+   "sectorDetail": "Ulaştırma · havayolu"
+  },
+  "ba04dfd52d1c8dfb": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · bellek ve veri merkezi sistemleri"
+  },
+  "0f079a96a1c5a4a8": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · optik iletişim"
+  },
+  "5affac6983b6ccf5": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · otomotiv ve sürüş sistemleri"
+  },
+  "929af07463660e02": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · tasarım IP"
+  },
+  "963f7a0ead9dcfac": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · NAND depolama"
+  },
+  "62786698cbb83b62": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · bağlantı ve arayüz"
+  },
+  "275e53d244cf442d": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Fotonik · fiber lazer"
+  },
+  "b6eba7c31b77ee75": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · güç modülleri"
+  },
+  "e2b26e7a58ca74fd": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Optik ağ · yarı iletken"
+  },
+  "a0e58f10253474ff": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · RAIN RFID"
+  },
+  "b5fb424f95e55bd5": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken test ekipmanı"
+  },
+  "0d2fa9b76e618bed": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken · test ve paketleme"
+  },
+  "3ca4c9b6cfffa11e": {
+   "sector": "Yazılım & güvenlik",
+   "sectorDetail": "Yarı iletken · üretim yazılımı"
+  },
+  "af8bf90926caf1eb": {
+   "sector": "Güç & altyapı",
+   "sectorDetail": "Elektronik · devre koruma"
+  },
+  "b818cc110192d6a9": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken ekipmanı"
+  },
+  "eb0cedb592cf2b44": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · spintronik"
+  },
+  "d0c4584e5a947f4c": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken ekipmanı"
+  },
+  "ab0e4ad22df0c606": {
+   "sector": "Ekipman & malzeme",
+   "sectorDetail": "Yarı iletken · bileşik altlık"
+  },
+  "33b4e9df065b5870": {
+   "sector": "Yarı iletken & IP",
+   "sectorDetail": "Yarı iletken · MRAM"
+  },
+  "a1462f713c2843ad": {
+   "sector": "Yarı iletken & IP",
+   "market": "NASDAQ / ABD"
+  },
+  "a8a8bd90d236749e": {
+   "market": "NASDAQ / ABD"
+  },
+  "ae0daccdce5bb60d": {
+   "market": "NYSE / ABD"
+  },
+  "2c96f48847e82881": {
+   "market": "NASDAQ / ABD"
+  },
+  "63c069c514b3543a": {
+   "sector": "Donanım & otomotiv",
+   "sectorDetail": "Ağ donanımı ve yazılımı"
+  }
+ },
+ "series": [
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2023",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 21,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2024",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 20,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2024",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 21,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2026",
+   "metric": "gross_margin",
+   "set": {
+    "sourcePage": 20,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2026",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 20,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1619f9e308d3547f",
+   "period": "FY2026",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2022",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2022",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2023",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2024",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2025",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2026",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2026",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1aa2a78dbe7b5d37",
+   "period": "FY2026",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2021",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2021",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 35,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 28,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2022",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 35,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2023",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 28,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2023",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 56,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2024",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 35,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2025",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 28,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "3b76bf5a4a1befe0",
+   "period": "FY2025",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 21,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2023",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 22,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 21,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "88221b6a5f0ca8d9",
+   "period": "FY2025",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2022",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2023",
+   "metric": "fcf_ppe",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2024",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2024",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 27,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "fcf_ppe",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 27,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "70240e85077b7823",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2021",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2021",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2021",
+   "metric": "net_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2021",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2021",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2022",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2022",
+   "metric": "gross_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2023",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2023",
+   "metric": "gross_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 45,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "net_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "gross_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2025",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2025",
+   "metric": "net_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2025",
+   "metric": "gross_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "412d4bfb4868436a",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2021",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 40,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "a9ac7420c1edca6c",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2022",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2023",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2023",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2024",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2024",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2024",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2026",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2026",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2026",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2026",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 29,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "647ec8d47384f6a5",
+   "period": "FY2026",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 30,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2021",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 25,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2021",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2021",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 25,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2021",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2021",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 25,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2024",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2024",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 25,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 25,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "267d762627fa6170",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 26,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2021",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2021",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2021",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2021",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2021",
+   "metric": "cfo_ni",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2022",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2023",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2024",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2024",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2025",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2025",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2025",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 23,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "1e23d177b63362a7",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 24,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2021",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 31,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2021",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2021",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2021",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2022",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 31,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2022",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2022",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2023",
+   "metric": "operating_income",
+   "set": {
+    "sourcePage": 31,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2023",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 31,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2023",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2023",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2024",
+   "metric": "eps_gaap",
+   "set": {
+    "sourcePage": 31,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2024",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2024",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2024",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2024",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2025",
+   "metric": "cfo",
+   "set": {
+    "sourcePage": 32,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2025",
+   "metric": "fcf_ppe",
+   "set": {
+    "sourcePage": 32,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2025",
+   "metric": "gross_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2025",
+   "metric": "operating_margin",
+   "set": {
+    "valueTextFound": false
+   }
+  },
+  {
+   "reportId": "4efa8caad8ad0303",
+   "period": "FY2025",
+   "metric": "cfo_sales",
+   "set": {
+    "sourcePage": 36,
+    "valueTextFound": true
+   }
+  },
+  {
+   "reportId": "4a63f1c8880ab439",
+   "period": "FY2022",
+   "metric": "operating_margin",
+   "set": {
+    "value": 31.54,
+    "sourceValue": "31.54",
+    "valueTextFound": false,
+    "status": "SEC ile düzeltildi",
+    "correctionSource": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm",
+    "definition": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): 9.702 / 30.758 mn USD. Yayımlanan PDF s.3 %31,6 gösterir (Stock Analysis tanımı).",
+    "formula": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): 9.702 / 30.758 mn USD. Yayımlanan PDF s.3 %31,6 gösterir (Stock Analysis tanımı)."
+   }
+  },
+  {
+   "reportId": "4a63f1c8880ab439",
+   "period": "FY2023",
+   "metric": "operating_margin",
+   "set": {
+    "value": -36.97,
+    "sourceValue": "-36.97",
+    "valueTextFound": false,
+    "status": "SEC ile düzeltildi",
+    "correctionSource": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm",
+    "definition": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): −5.745 / 15.540 mn USD. Yayımlanan PDF s.3 −%23,0 gösterir (Stock Analysis tanımı).",
+    "formula": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): −5.745 / 15.540 mn USD. Yayımlanan PDF s.3 −%23,0 gösterir (Stock Analysis tanımı)."
+   }
+  }
+ ]
+}

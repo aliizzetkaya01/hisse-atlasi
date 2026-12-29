@@ -8,10 +8,10 @@ Araştırma arşivi sahibi: **Ali İzzet KAYA**.
 
 Veri laboratuvarı: https://aliizzetkaya01.github.io/hisse-atlasi/explore/
 
-97 PDF'nin 2.660 sayfası aranabilir metin ve sayfa/bölüm dizinine çevrilmiştir.
+139 PDF'nin 3.489 sayfası aranabilir metin ve sayfa/bölüm dizinine çevrilmiştir.
 Şirket, sektör ve tarih filtreleri; rapor içi arama, kaynak sayfası bağlantısı,
 JSON/CSV indirme ve en fazla beş raporun kapak göstergelerini karşılaştırma vardır.
-10.323 otomatik tablo-adayı satır, denetlenmiş/normalize edilmiş mali seri değildir.
+13.937 otomatik tablo-adayı satır, denetlenmiş/normalize edilmiş mali seri değildir.
 Resim grafikler sayısallaştırılmamıştır. Eksik veya kurulamadı alanlar null tutulur.
 Fiyat ve hedefler tarihlidir; hedef/spot farkı gerçekleşmiş getiri değildir.
 
@@ -76,6 +76,18 @@ Node.js 22 veya üstüyle:
 Parametre verilmezse yerel kullanıcının masaüstündeki `Nasdaq Hisse Analizi`
 klasörü kullanılır. Kişisel portföy raporları ve çalışma taslakları kapsam dışıdır.
 Katalogdaki `sha256` ve `bytes`, PDF bütünlüğünü doğrulamaya yarar.
+
+## Veri düzeltmeleri
+
+PDF'ler değişmez. Kapaktan yanlış ya da hiç okunamayan değerler, sektör/borsa
+etiketleri ve kaynak sayfa bağlantıları `corrections/archive-corrections.json`
+dosyasında tutulur; her kapak değeri PDF'teki alıntısıyla doğrulanır.
+
+    node scripts/apply-corrections.mjs
+    python3 scripts/extract_archive.py --reuse-text --preserve-published-kpis
+
+`validate-site.mjs`; spotu, hedef alanı veya görüşü eksik, sektör grubu ya da borsa
+etiketi tanımsız raporu reddeder. Ayrıntılı sektör adı `sectorDetail` alanına yazılır.
 
 ## Türkçe / English arayüz
 

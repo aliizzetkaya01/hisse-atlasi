@@ -28,8 +28,9 @@ function plot(rows,unit,mode){
  const maxv=Math.max(...values),minv=Math.min(...values);
  const dates=rows.map(x=>Date.parse(x[0])),dateGrid=mode==='step'&&dates.length>1;
  const spread=Math.max(maxv-minv,Math.abs(maxv)*.1,.01);
- const min=mode==='bar'?Math.min(0,minv):minv-spread*.2,max=mode==='bar'?Math.max(min+spread,0,maxv+spread*.12):maxv+spread*.18;
+ const min=mode==='bar'?Math.min(0,minv):minv>=0?Math.max(0,minv-spread*.2):minv-spread*.2,max=mode==='bar'?Math.max(min+spread,0,maxv+spread*.12):maxv+spread*.18;
  const x=i=>dateGrid?l+18+(dates[i]-dates[0])/(dates.at(-1)-dates[0])*(ww-36):l+(i+.5)*ww/rows.length;
+ const tick=v=>n(Math.abs(v)>=1000?Math.round(v):v);
  const y=v=>top+hh-(v-min)/(max-min)*hh;
  const points=rows.map((v,i)=>Number.isFinite(v[1])?x(i)+','+y(v[1]):null);
  let drawing='';
@@ -41,9 +42,10 @@ function plot(rows,unit,mode){
   drawing+=mode==='bar'?`<rect x="${cx-bar/2}" y="${Math.min(cy,y(0))}" width="${bar}" height="${Math.abs(y(0)-cy)}" rx="4" fill="#197664"><title>${tip}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="5" fill="#197664" stroke="#fff" stroke-width="1.5"><title>${tip}</title></circle>`;
   if(!dateGrid&&rows.length<10||[0,rows.length-1].includes(i))drawing+=`<text x="${cx}" y="${cy-10}" text-anchor="middle" font-size="13">${esc(n(value))}</text><text x="${cx}" y="${H-23}" text-anchor="middle" font-size="12">${esc(label)}</text>`;
  });
- return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="13">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#91aaa3"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="12">${esc(n(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="12">${esc(n(max))}</text>${drawing}</svg></div>`;
+ return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="13">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#91aaa3"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="12">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="12">${esc(tick(max))}</text>${drawing}</svg></div>`;
 }
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
+const reportLabel=r=>r.date+(r.revision?t(' · revizyon',' · revision'):r.type==='Karar özeti'?t(' · özet',' · summary'):'');
 let selectedFrame='';
 const marketSymbols={MCD:'NYSE:MCD',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
 function stockView(all){
@@ -54,15 +56,15 @@ function stockView(all){
  const r=reports.find(r=>r.id===reportId)||reports[0];
  if(!r){view.innerHTML=note(t('Rapor bulunamadı.','No report found.'));return;}
  reportId=r.id;
- controls.innerHTML=`<div class="lab-controls">${select('ticker',t('Hisse','Ticker'),choices.map(([k,v])=>opt(k,k+' · '+v,ticker)).join(''))}${select('report',t('Arşiv raporu','Archived report'),reports.map(q=>opt(q.id,q.date,reportId)).join(''))}${home?'':select('range',t('Grafik dönemi','Chart range'),[['1M','1 ay','1 month'],['3M','3 ay','3 months'],['12M','1 yıl','1 year'],['60M','5 yıl','5 years']].map(([id,a,b])=>opt(id,t(a,b),range)).join(''))+`<label><span>${t('Karşılaştırma','Compare with')}</span><select id="compare">${opt('yes','DXY',compare?'yes':'no')}${opt('no',t('Yalnız hisse','Stock only'),compare?'yes':'no')}</select></label>`}</div>`;
+ controls.innerHTML=`<div class="lab-controls">${select('ticker',t('Hisse','Ticker'),choices.map(([k,v])=>opt(k,k+' · '+v,ticker)).join(''))}${select('report',t('Arşiv raporu','Archived report'),reports.map(q=>opt(q.id,reportLabel(q),reportId)).join(''))}${home?'':select('range',t('Grafik dönemi','Chart range'),[['1M','1 ay','1 month'],['3M','3 ay','3 months'],['12M','1 yıl','1 year'],['60M','5 yıl','5 years']].map(([id,a,b])=>opt(id,t(a,b),range)).join(''))+`<label><span>${t('Karşılaştırma','Compare with')}</span><select id="compare">${opt('yes','DXY',compare?'yes':'no')}${opt('no',t('Yalnız hisse','Stock only'),compare?'yes':'no')}</select></label>`}</div>`;
  const symbol=home?'BIST:'+ticker:marketSymbols[ticker]||'NASDAQ:'+ticker, benchmark=home?'BIST:XU100':'TVC:DXY';
  const cfg={symbol,range,interval:'D',theme:'light',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:false,withdateranges:true,percentage:compare,compareSymbols:compare?[{symbol:benchmark,position:'SameScale'}]:[]};
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
- const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.conditionalCurrency&&(r.interactive||['KOPN','LASR','QUBT','RGTI','ALMU','AEVA','MVIS','INVZ','QSI'].includes(r.ticker)))).map(k=>{
+ const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.status==='koşullu aralık')).map(k=>{
   const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
   const conditional=k==='dcf'&&d.status?.startsWith('koşullu');
-  const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):'');
+  const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):k==='target'&&d.status&&d.status!=='rapor değeri'?' · '+translate(d.status,lang):'');
   return [label,fmt,r.date,'../'+r.file+(d.page?'#page='+d.page:''),d.value,d.currency||'',d.status||''];
  });
  const band=r.kpis?.target;
@@ -86,12 +88,12 @@ function financialView(all,data){
  const names=[...new Map(foreign.filter(r=>(!home&&r.kpis?.dcf?.value!=null)||supported.some(s=>s.reportId===r.id)).map(r=>[r.ticker,r.company])).entries()].sort(([a],[b])=>a.localeCompare(b));
  const optperiod=(values,value)=>opt('',t('Tümü','All'),value)+values.map(v=>opt(v,v,value)).join('');
  panelExports.clear();
- const cards=panels.map(p=>{
+ const cards=panels.map((p,slot)=>{
   const symbol=p.ticker||ticker, choices=[...new Set(supported.filter(x=>x.ticker===symbol).map(x=>x.reportId))].sort((a,b)=>byId.get(b).date.localeCompare(byId.get(a).date));
   const report=choices.includes(p.reportId)?p.reportId:choices[0];
   const metrics=new Map(supported.filter(x=>x.reportId===report).map(x=>[x.metric,x.label]));
   if(!home&&foreign.some(x=>x.ticker===symbol&&x.kpis?.dcf?.value!=null))metrics.set('dcf',t('Stratejik DCF (rapor değeri)','Strategic DCF (reported mark)'));
-  const metric=metrics.has(p.metric)?p.metric:metrics.keys().next().value;
+  const metric=metrics.has(p.metric)?p.metric:[...metrics.keys()][slot%metrics.size];
   const opts=financialRows(supported,foreign,{ticker:symbol,reportId:report,metric,scale:'absolute'});
   const years=[...new Set(opts.rows.map(x=>x.period))];
   const from=years.includes(p.from)?p.from:'',to=years.includes(p.to)?p.to:'', dc=metric==='dcf';
@@ -99,12 +101,12 @@ function financialView(all,data){
   const unit=rows.normalized?(p.scale==='index'?t('Başlangıç = 100','Start = 100'):'%'):translate(rows.unit,lang);
   const field=(k,l,o)=>select('fin-'+p.id+'-'+k,l,o);
   const headings=[t('Dönem','Period'),t('Kaynak değeri','Source value'),t('Grafik değeri','Chart value'),t('Kaynak birimi','Source unit'),sourceLabel()];
-  const values=rows.rows.map((row,i)=>[esc(row.period),esc(n(row.value)),esc(n(rows.display[i][1])),esc(row.unit),href(row.pdfUrl,'PDF')]);
+  const values=rows.rows.map((row,i)=>[esc(row.period),esc(n(row.value)),esc(n(rows.display[i][1])),esc(row.unit),href(row.pdfUrl,'PDF')+(row.correctionSource?' · '+href(row.correctionSource,t('SEC düzeltmesi','SEC correction')):'')]);
   panelExports.set(String(p.id),[['ticker','metric','period','value','unit','chart_value','chart_unit','status','report_date','source'],...rows.rows.map((r,i)=>[symbol,metric,r.period,r.value,r.unit,rows.display[i][1],unit,r.status,r.reportDate,new URL(r.pdfUrl,location.href).href])]);
   return `<section class="lab-card fin-card" data-panel="${p.id}"><div class="fin-title"><h3>${esc(symbol+' · '+translate(metrics.get(metric)||'',lang))}</h3><button type="button" class="lab-btn" data-remove="${p.id}" ${panels.length===1?'disabled':''}>${t('Grafiği kaldır','Remove chart')}</button></div>
   <div class="lab-controls">
   ${field('ticker',t('Hisse','Ticker'),opt('',t('Üstteki hisseyi izle','Follow selected ticker'),p.ticker)+names.map(([v,l])=>opt(v,v+' · '+l,p.ticker)).join(''))}
-  ${!dc&&choices.length?field('reportId',t('Kaynak rapor','Source report'),choices.map(id=>opt(id,byId.get(id).date,report)).join('')):''}
+  ${!dc&&choices.length?field('reportId',t('Kaynak rapor','Source report'),choices.map(id=>opt(id,reportLabel(byId.get(id)),report)).join('')):''}
   ${metrics.size?field('metric',t('Gösterge','Metric'),[...metrics].map(([v,l])=>opt(v,translate(l,lang),metric)).join('')):''}
   ${!dc&&metrics.size?field('scale',t('Ölçek','Scale'),[['absolute',t('Kaynak birimi','Source unit')],['index',t('Başlangıç = 100','Start = 100')],['change',t('İlk döneme göre değişim (%)','Change from first period (%)')]].map(([v,l])=>opt(v,l,p.scale)).join('')):''}
   ${field('from',dc?t('İlk rapor tarihi','First report date'):t('İlk dönem','First period'),optperiod(years,from))}

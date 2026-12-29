@@ -43,6 +43,19 @@ let pages=0;for(const r of manifest.reports){
  for(const v of Object.values(r.kpis)){if(v.quote)assert(d.pages[0].text.replace(/\s+/g,' ').includes(v.quote.replace(/\s+/g,' ')),'Cover quote mismatch '+r.ticker);}
  assert.equal(r.replacementCharacters,0);
 }
+const sectors=new Set(['Yarı iletken & IP','Ekipman & malzeme','Donanım & otomotiv','Yazılım & güvenlik','İnternet & medya','E-ticaret & seyahat','Finansal teknoloji','Tüketim & diğer','Sağlık','Savunma','Güç & altyapı','Ulaştırma','Gayrimenkul']);
+const markets=new Set(['NASDAQ / ABD','NYSE / ABD','BIST']);
+const outlooks=new Set(['Olumlu','Nötr','Temkinli','Ağırlığı artır','Sabit tut','Ağırlığı azalt']);
+for(const r of manifest.reports){
+ const at=r.ticker+' '+r.date;
+ assert(sectors.has(r.sector),'Unknown sector group (use sectorDetail): '+at+' '+r.sector);
+ assert(markets.has(r.market),'Unknown market: '+at+' '+r.market);
+ assert(r.kpis.spot?.value>0,'Cover spot missing: '+at);
+ assert(r.kpis.target,'Cover target not read; add it to corrections/: '+at);
+ assert(outlooks.has(r.kpis.outlook?.value),'Outlook missing or malformed: '+at);
+ const s=r.kpis.spot,t=r.kpis.target;
+ if(t.value!=null)assert(t.currency===s.currency&&t.value/s.value>.1&&t.value/s.value<4,'Implausible target/spot: '+at);
+}
 assert(fs.existsSync(path.join(root,'explore/index.html')),'Explorer missing');
 const search=JSON.parse(fs.readFileSync(path.join(root,'data/search-index.json'),'utf8'));
 assert.equal(search.length,manifest.reports.length);

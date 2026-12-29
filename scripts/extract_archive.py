@@ -84,14 +84,14 @@ def cover_kpis(pages):
         if kind=='target' and low=='12a baz · piyasa':
             status='iki piyasa çarpanının ortalaması' if 'ASYS' in text else 'piyasa çarpanları; işlem öncesi eşdeğer kapsam'
         fields[kind]={'value':value,'currency':currency,'status':status,'page':1,'quote':previous+'\n'+line if reverse else line+'\n'+following}
-    outlook=re.search(r'(?:görüş\s*[:·/]|araştırma görüşü\s*\n)\s*(Olumlu|Nötr|Temkinli)',text,re.I)
+    outlook=re.search(r'(?:görüş\s*[:·/]|araştırma görüşü\s*\n)\s*(Olumlu|Nötr|Temkinli|Ağırlığı artır|Sabit tut|Ağırlığı azalt)',text,re.I)
     if not outlook:
         for i,line in enumerate(lines):
             if re.search(r'görüş',line,re.I):
-                nearby=' '.join(lines[i:i+3]);m=re.search(r'\b(Olumlu|Nötr|Temkinli)\b',nearby,re.I)
+                nearby=' '.join(lines[i:i+3]);m=re.search(r'\b(Olumlu|Nötr|Temkinli|Ağırlığı artır|Sabit tut|Ağırlığı azalt)\b',nearby,re.I)
                 if m:outlook=m;break
     if outlook:
-        fields['outlook']={'value':outlook[1][0].upper()+outlook[1][1:].lower(),'page':1,'quote':outlook[0]}
+        fields['outlook']={'value':outlook[1][0].upper()+outlook[1][1:].replace('İ','i').lower(),'page':1,'quote':outlook[0]}
     # Reviewed B-stage cover: keep unavailable target separate from narrative DCF.
     if re.search(r'12\s*A baz / PW\s+Kurulamadı',text):
         m=re.search(r'12\s*A baz / PW\s+Kurulamadı',text)
@@ -148,6 +148,7 @@ def table_lines(layout):
 def main():
     catalog=json.loads((DIST/'catalog.json').read_text(encoding='utf-8'))
     published_kpis={}
+    corrected=json.loads((ROOT/'corrections'/'archive-corrections.json').read_text(encoding='utf-8'))['kpis']
     if '--preserve-published-kpis' in sys.argv:
         published=json.loads(subprocess.check_output(['git','show','HEAD:dist/data/manifest.json'],cwd=ROOT))
         published_kpis={r['id']:r['kpis'] for r in published['reports']}
@@ -182,6 +183,7 @@ def main():
                 except Exception:pass
         whole='\n'.join(p['text'] for p in pages)
         kpis=published_kpis[r['id']] if r['id'] in published_kpis else cover_kpis(pages)
+        kpis={**kpis,**corrected.get(r['id'],{})}
         row={**r,'pageCount':len(pages),'textPages':sum(p['characters']>40 for p in pages),'characterCount':len(whole),'tablePages':len(tables),'tableRows':sum(len(t['rows']) for t in tables),'replacementCharacters':whole.count('\ufffd'),'kpis':kpis,'dataFile':'data/reports/'+r['id']+'.json'}
         inventory.append(row);search.append({'id':r['id'],'text':whole})
         payload={'schemaVersion':'1.0','report':row,'pages':pages,'tables':tables,'links':links,'license':'CC-BY-NC-4.0','author':'Ali İzzet KAYA','qualification':'PDF arşivinden otomatik aktarım; güncel piyasa verisi veya yeni mali doğrulama değildir. Raster grafikler sayısallaştırılmamıştır.'}
