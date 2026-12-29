@@ -1,7 +1,22 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-28",
+  "catalogDate": "2026-12-29",
   "reports": [
+    {
+      "id": "64f89fd496252f57",
+      "ticker": "QSI",
+      "company": "Quantum-Si Incorporated",
+      "date": "2026-12-29",
+      "sector": "Çip tabanlı laboratuvar cihazları",
+      "market": "NASDAQ",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "QSI_Gunluk_Hisse_Analizi_2026-12-29.pdf",
+      "bytes": 1634643,
+      "sha256": "64f89fd496252f574ebae3cc5908212adb191e53abfbe5e3e21a1f7b08f5f82d",
+      "file": "reports/64f89fd496252f57.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "6281411a6a11b5a2",
       "ticker": "INVZ",
