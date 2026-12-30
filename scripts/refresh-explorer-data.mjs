@@ -1,4 +1,4 @@
-// Refresh the separated archive data without rebuilding the deployed UI runtime.
+// Arşiv verisinin tek dosyalık, özet değeriyle adlandırılmış anlık görüntüsü. Sayfa (dist/explorer.mjs) dist/data altını doğrudan okur.
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -18,27 +18,8 @@ next.buildStatus=old.buildStatus;
 next.queries.archive.source.metricDefinitions[0].componentIds=old.queries.archive.source.metricDefinitions[0].componentIds;
 const snapshot=Buffer.from(JSON.stringify(next));
 const sum=digest(snapshot), snapshotPath=`snapshot.${sum}.json`;
-const current=fs.readFileSync(dir+manifest.html.path);
-assert.equal(digest(current),manifest.html.sha256);
-let html=current.toString('utf8');
-for(const [name,want,replacement] of [['data-app-snapshot-sha256',manifest.snapshot.sha256,sum],['data-app-local-snapshot',manifest.snapshot.path,snapshotPath]]){
- const tag=`<meta name="${name}" content="${want}">`;
- assert.equal(html.split(tag).length,2,`Unexpected snapshot binding: ${name}`);
- html=html.replace(tag,`<meta name="${name}" content="${replacement}">`);
-}
-const labels=fs.readFileSync('explorer-source/shared/i18n.mjs','utf8').split(/\r?\n/);
-const anchor=labels.find(line=>line.startsWith("'Brüt fark vekili':"));
-const supplement=labels.find(line=>line.startsWith("'Yönetim düzeltilmiş seyreltilmiş EPS':"));
-assert(anchor&&supplement&&html.includes(anchor));
-if(!html.includes(supplement))html=html.replace(anchor,`${anchor}\n${supplement}`);
-const added=labels.find(line=>line.startsWith("'NYSE / ABD':"));
-assert(added);
-if(!html.includes(added))html=html.replace(anchor,`${added}\n${anchor}`);
-const htmlBytes=Buffer.from(html);
-manifest.html={...manifest.html,sha256:digest(htmlBytes),bytes:htmlBytes.length};
 manifest.snapshot={...manifest.snapshot,path:snapshotPath,sha256:sum,bytes:snapshot.length};
 manifest.sourceSnapshotSha256=sum;
 fs.writeFileSync(dir+snapshotPath,snapshot);
-fs.writeFileSync(dir+manifest.html.path,htmlBytes);
 fs.writeFileSync(dir+'data-app-build.json',JSON.stringify(manifest,null,2)+'\n');
 console.log(JSON.stringify({reports:next.queries.archive.rows.length,annualObservations:next.queries.financials.rows.length,snapshotPath}));

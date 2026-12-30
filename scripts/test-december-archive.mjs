@@ -17,7 +17,6 @@ assert.deepEqual(manifest.reports.filter(r=>ids.has(r.id)),previous('dist/data/m
 const build=read('dist/explore/data-app-build.json');
 const snapshotPath='dist/explore/'+build.snapshot.path, snapshot=read(snapshotPath);
 assert.equal(digest(fs.readFileSync(snapshotPath)),build.snapshot.sha256);
-assert.equal(digest(fs.readFileSync('dist/explore/'+build.html.path)),build.html.sha256);
 assert.deepEqual(snapshot.queries.financials.rows,fin.rows);
 const coverage=[];
 for(const [ticker,date] of batch){

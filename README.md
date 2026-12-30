@@ -117,8 +117,15 @@ Yayın öncesi kontroller:
     node scripts/validate-site.mjs
 
 Arayüzün ortak çeviri kaynağı `explorer-source/shared/i18n.mjs` dosyasıdır.
-Tam Data uygulamasında düzenleme sonrası `scripts/sync-authored-sources.mjs`
-ile paylaşılan dosyalar kopyalanır; ardından mevcut derleyici kullanılır.
+Aynı içerik `dist/i18n.mjs` dosyasında yayımlanır; ikisi birlikte güncellenir.
+
+## Sayfa düzeni
+
+Bütün sayfalar aynı üst menüyü ve alt bilgiyi `site-source/shell.mjs` dosyasından alır.
+Renk ve yazı düzeni `dist/style.css` içindedir ve standart rapor şablonunu izler.
+Veri laboratuvarının üç bölümü (`yurt-disi/`, `yurt-ici/`, `explore/`) `build-markets.mjs`
+ile üretilir; rapor içinde arama `dist/explorer.mjs` dosyasındadır. `explorer-source/`
+eski, derlenen uygulamanın kaynağıdır; testlerin kullandığı yardımcılar dışında yayında değildir.
 
 ## Haklar ve kapsam
 

@@ -39,6 +39,11 @@ Object.assign(EN,{
  'için modelle eşleştirilmiş yıllık mali seri henüz yok. Eksik değerler sıfıra çevrilmedi. Tam rapor ve sayfa metni kullanılabilir.':'has no model-matched annual financial series yet. Missing values are not zero-filled. The full report and page text remain available.',
  'eşleşen sayfa · Gösterilen kaynak: PDF sayfa':'matching pages · Showing source: PDF page','PDF sayfa':'PDF page','· ham satırlar':'· raw rows'
 });
+Object.assign(EN,{
+ 'son rapor tarihi':'latest report date','Veri laboratuvarı':'Data lab','Grafikler, finansal seriler ve rapor içi arama':'Charts, financial series and in-report search',
+ 'Rapor arşivi:':'Report archive:','bir şirket seçin, araştırmanın tamamını okuyun':'choose a company and read the full research','Kelimeyi raporların içinde ara':'Search this word inside reports',
+ 'Yöntemi incele':'Read the methodology','Kapsam ve yöntem':'Coverage and methodology','Metnini oku ve ara':'Read and search the text','Raporu incele':'View report','Metin ve veri':'Text and data'
+});
 export const normalize=s=>String(s).replace(/\s+/g,' ').trim();
 export function translate(s,lang='tr'){
  if(typeof s!=='string'||lang!=='en')return s;

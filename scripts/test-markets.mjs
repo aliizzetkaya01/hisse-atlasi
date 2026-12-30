@@ -15,6 +15,11 @@ for(const group of ['government','corporate','bills'])for(const [date,isin,rate,
  if(group==='bills')assert(Number.isFinite(source));else assert.match(source,/^https:\/\//);
 }
 assert.match(read('index.html'),/href="yurt-disi\/">Veri laboratuvarı/);
+for(const page of ['yurt-disi','yurt-ici','explore']){
+ const html=read(page+'/index.html');
+ assert.match(html,/class="site-head"/);assert.match(html,/href="\.\.\/style\.css/);assert.match(html,new RegExp(`href="../${page}/" aria-current="page"`));
+}
+assert.match(read('explore/index.html'),/src="\.\.\/explorer\.mjs/);
 assert.match(read('markets/index.html'),/url=\.\.\/yurt-disi\//);
 assert.match(read('yurt-disi/index.html'),/data-market="yurt-disi"/);
 assert.doesNotMatch(read('yurt-disi/index.html'),/ASELS ·/);

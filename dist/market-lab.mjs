@@ -34,15 +34,15 @@ function plot(rows,unit,mode){
  const y=v=>top+hh-(v-min)/(max-min)*hh;
  const points=rows.map((v,i)=>Number.isFinite(v[1])?x(i)+','+y(v[1]):null);
  let drawing='';
- if(mode==='step'&&rows.length>1)drawing=`<path d="M ${points[0]} ${rows.slice(1).map((v,i)=>'H '+x(i+1)+' V '+y(v[1])).join(' ')}" fill="none" stroke="#197664" stroke-width="3"/>`;
- if(mode==='line')drawing=points.map((p,i)=>p&&i&&points[i-1]?`<path d="M ${points[i-1]} L ${p}" stroke="#197664" stroke-width="3"/>`:'').join('');
+ if(mode==='step'&&rows.length>1)drawing=`<path d="M ${points[0]} ${rows.slice(1).map((v,i)=>'H '+x(i+1)+' V '+y(v[1])).join(' ')}" fill="none" stroke="#db0011" stroke-width="3"/>`;
+ if(mode==='line')drawing=points.map((p,i)=>p&&i&&points[i-1]?`<path d="M ${points[i-1]} L ${p}" stroke="#db0011" stroke-width="3"/>`:'').join('');
  rows.forEach(([label,value],i)=>{
   if(!Number.isFinite(value))return;
   const cx=x(i), cy=y(value), bar=Math.min(64,ww/rows.length*.5), tip=esc(label+' · '+n(value)+' '+unit);
-  drawing+=mode==='bar'?`<rect x="${cx-bar/2}" y="${Math.min(cy,y(0))}" width="${bar}" height="${Math.abs(y(0)-cy)}" rx="4" fill="#197664"><title>${tip}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="5" fill="#197664" stroke="#fff" stroke-width="1.5"><title>${tip}</title></circle>`;
-  if(!dateGrid&&rows.length<10||[0,rows.length-1].includes(i))drawing+=`<text x="${cx}" y="${cy-10}" text-anchor="middle" font-size="13">${esc(n(value))}</text><text x="${cx}" y="${H-23}" text-anchor="middle" font-size="12">${esc(label)}</text>`;
+  drawing+=mode==='bar'?`<rect x="${cx-bar/2}" y="${Math.min(cy,y(0))}" width="${bar}" height="${Math.abs(y(0)-cy)}" fill="${i===rows.length-1?'#db0011':'#8c8c8c'}"><title>${tip}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="5" fill="#db0011" stroke="#fff" stroke-width="1.5"><title>${tip}</title></circle>`;
+  if(!dateGrid&&rows.length<10||[0,rows.length-1].includes(i))drawing+=`<text x="${cx}" y="${cy-10}" text-anchor="middle" font-size="15">${esc(n(value))}</text><text x="${cx}" y="${H-23}" text-anchor="middle" font-size="14">${esc(label)}</text>`;
  });
- return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="13">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#91aaa3"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="12">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="12">${esc(tick(max))}</text>${drawing}</svg></div>`;
+ return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="15">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#111"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="14">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="14">${esc(tick(max))}</text>${drawing}</svg></div>`;
 }
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
 const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.revisionNo:r.type==='Karar özeti'?t(' · özet',' · summary'):'');
@@ -74,7 +74,7 @@ function stockView(all){
    r.date,'../'+r.file+'#page='+band.page,bounds,band.conditionalCurrency,t('Nokta hedef değil','Not a point target')]);
  }
  const headers=[t('Gösterge','Metric'),t('Rapor değeri','Report value'),dateLabel(),sourceLabel()];
- const links=href('../'+r.file,'PDF')+(r.interactive?' · '+href('../'+r.interactive,t('İnteraktif analiz','Interactive analysis')):'')+' · '+href('../explore/?report='+r.id,t('Ayrıntılı rapor ve veri','Report and detailed data'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
+ const links=href('../'+r.file,'PDF')+(r.interactive?' · '+href('../'+r.interactive,t('İnteraktif analiz','Interactive analysis')):'')+' · '+href('../explore/?report='+r.id,t('Rapor metnini oku ve ara','Read and search the report'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
  const local=home?'':
  `<div id="market-frame"></div>`+note(t('Piyasa grafiği TradingView tarafından sağlanır; gecikme ve kapsam sağlayıcıya bağlıdır.','Market chart from TradingView; coverage and delays depend on the provider.'))+href('https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol),t('Grafiği TradingView’da aç','Open on TradingView'));
  view.innerHTML=card(esc(ticker+' · '+r.company),`<div class="lab-links">${links}</div>`+local)+card(t('Raporda yayımlanan göstergeler','Metrics published in the report'),note(t('Tarihli rapor değerleridir; canlı kotasyon veya gerçekleşmiş getiri değildir.','Dated report values, not live quotes or realised returns.'))+tabular(headers,selected.map(([a,b,c,d])=>[esc(a),esc(b),esc(c),href(d,'PDF')]),selected));

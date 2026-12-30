@@ -1,14 +1,53 @@
-.market-lab{padding:1.5rem 0 4rem}.market-lab h1{font-size:clamp(2rem,5vw,3.5rem);margin:1.25rem 0}.market-lab h2{margin:.2rem 0 .9rem}
-html[lang=tr] .en,html[lang=en] .tr{display:none}
-.market-tabs,.lab-controls,.lab-links,.lab-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.8rem 0 1rem}
-.market-tabs a,.lab-tabs button,.lab-btn{border:1px solid #a8bcb6;border-radius:.55rem;background:#fff;color:#173e47;padding:.55rem .85rem;font:inherit;cursor:pointer;text-decoration:none}
-.market-tabs a[aria-current],.lab-tabs button[aria-pressed=true]{background:#173e47;color:#fff;border-color:#173e47}
-.lab-controls label{display:grid;gap:.35rem;min-width:10rem;max-width:100%;font-weight:600}
-.market-lab select,.market-lab input{font:inherit;min-height:2.65rem;padding:.35rem .65rem;background:#fff;color:#173e47;border:1px solid #a8bcb6;border-radius:.4rem;max-width:100%}
-.lab-card{background:#fff;border:1px solid #cddad6;border-radius:.8rem;padding:clamp(.8rem,3vw,1.5rem);margin:1rem 0;min-width:0}
-.lab-plot{width:100%;max-width:980px;min-width:520px;height:auto;display:block;color:#173e47}.lab-chart-wrap{overflow:auto}
-.lab-note{font-size:.95rem;line-height:1.5;color:#3e5c55;max-width:78ch}.lab-frame{width:100%;height:420px;border:0;display:block}
-.lab-table{overflow:auto}.lab-table table{border-collapse:collapse;width:100%;white-space:nowrap}.lab-table td,.lab-table th{text-align:left;padding:.55rem;border-bottom:1px solid #d8e3df}
-.lab-table tr:nth-child(even){background:#f1f6f4}.lab-num{font-variant-numeric:tabular-nums}.market-lab a:focus-visible,.market-lab button:focus-visible{outline:2px solid #1976d2;outline-offset:3px}
-.fin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.fin-title{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.fin-card h3{font-size:1.25rem;margin:0}.fin-card .lab-plot{min-width:310px}.fin-card{margin:0}.fin-card summary{cursor:pointer;margin-block:.75rem}
-@media(max-width:860px){.fin-grid{grid-template-columns:1fr}}
+.market-lab p{max-width:78ch}
+.lab-nav{display:flex;border-bottom:1px solid var(--ink);margin-top:22px;overflow-x:auto}
+.lab-nav a{padding:12px 18px;text-decoration:none;white-space:nowrap;font-size:15px}
+.lab-nav a:hover{background:var(--box)}
+.lab-nav a[aria-current]{background:var(--red);color:#fff;font-weight:bold}
+.lab-tabs,.lab-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:12px 16px}
+.lab-tabs button,.lab-btn{border:1px solid var(--grey);background:#fff;padding:9px 14px;font-size:14px;min-height:40px}
+.lab-tabs button:hover,.lab-btn:hover:not(:disabled){background:var(--box)}
+.lab-tabs button[aria-pressed=true],.lab-btn[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:#fff}
+.lab-btn:disabled{color:var(--grey);cursor:default}
+.lab-controls{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-block:14px}
+.lab-controls label{display:grid;gap:5px;font-size:13px;color:var(--mute);flex:0 1 210px;min-width:150px}
+.lab-controls label.wide{flex:1 1 300px}
+.lab-controls select,.lab-controls input{width:100%;font-size:15px;color:var(--ink)}
+.lab-card{background:#fff;border-top:3px solid var(--red);padding:18px 0 8px;margin-block:26px 0;min-width:0}
+.lab-card h2,.lab-card h3{margin-bottom:10px}.lab-card h2{font-size:24px}
+.market-lab a:not(.lab-nav a,.btn){color:var(--red-dark)}
+.lab-note{font-size:15px;color:var(--mute)}
+.lab-warn{background:var(--peach);padding:12px 15px;font-size:15px}
+.lab-chart-wrap{overflow:auto}
+.lab-plot{width:100%;max-width:980px;min-width:520px;height:auto;display:block;color:var(--ink);font-family:var(--narrow)}
+.lab-frame{width:100%;height:440px;border:1px solid var(--line);display:block}
+.lab-table{overflow:auto}
+.lab-table table{border-collapse:collapse;width:100%;font-family:var(--narrow);font-size:16px;font-variant-numeric:tabular-nums}
+.lab-table caption{text-align:left;font-size:14px;color:var(--mute);padding-bottom:6px}
+.lab-table th,.lab-table td{text-align:left;padding:8px 10px 8px 4px;border-bottom:1px solid var(--line);white-space:nowrap}
+.lab-table thead th{border-block:1px solid var(--ink)}
+.lab-table tbody tr:last-child>*{border-bottom-color:var(--ink)}
+.lab-table .num{text-align:right}
+.fin-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.fin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fin-card{background:var(--box);margin:0;padding:16px 18px}.fin-card h3{font-size:18px;margin:0}
+.fin-card .lab-controls label{flex:1 1 140px;min-width:0}
+.fin-card .lab-plot{min-width:310px}
+.fin-card .lab-plot text{font-size:19px}
+.fin-card summary{cursor:pointer;margin-block:12px;font-weight:bold;font-size:14px}
+
+/* Rapor içinde arama ve karşılaştırma */
+.report-list{max-height:430px;border-bottom:1px solid var(--ink)}
+.report-list thead th{position:sticky;top:0;background:#fff;box-shadow:0 1px 0 var(--ink)}
+.report-list td{white-space:normal}.report-list td:nth-child(3){white-space:nowrap}
+.report-list tr[aria-current]{background:var(--peach)}
+.link-btn{border:0;background:none;padding:4px 0;color:var(--red-dark);font-weight:bold;text-decoration:underline;text-underline-offset:3px;font-family:inherit}
+.hbars{display:grid;grid-template-columns:minmax(90px,max-content) minmax(0,1fr);gap:7px 12px;align-items:center;margin:14px 0;font-size:15px}
+.hbar{display:flex;align-items:center;gap:8px;font-family:var(--narrow)}
+.hbar i{display:block;height:18px;background:var(--grey);min-width:2px}.hbar.hi i{background:var(--red)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+.quotes{display:grid;gap:4px;margin:14px 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.quotes li::before{content:'♦';color:var(--red);font-size:9px;vertical-align:2px;margin-right:8px}
+.page-text{background:var(--box);padding:20px 22px;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Arial,'Liberation Sans',sans-serif;max-height:640px;overflow:auto}
+.page-text mark{background:var(--peach);color:inherit}
+@media(max-width:860px){.fin-grid,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.lab-controls label{flex:1 1 42%;min-width:0}.lab-controls label.wide{flex-basis:100%}.lab-nav{flex-wrap:wrap;overflow:visible}.lab-nav a{padding-inline:12px}.report-list :is(th,td):nth-child(4){display:none}}
