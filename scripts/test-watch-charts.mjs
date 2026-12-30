@@ -29,7 +29,7 @@ assert.throws(()=>financialSeries([...sample,{...sample[0],unit:'TRY'}],{reportI
 const url=new URL(widgetUrl('NASDAQ:NVDA','12M',true)),config=JSON.parse(decodeURIComponent(url.hash.slice(1)));
 assert.equal(url.origin,'https://www.tradingview-widget.com');assert.equal(config.compareSymbols[0].symbol,'TVC:DXY');assert.equal(config.percentage,true);
 assert.equal(JSON.parse(decodeURIComponent(new URL(widgetUrl('TVC:DXY','60M',false)).hash.slice(1))).compareSymbols.length,0);
-assert.equal(tradingSymbol('MCD'),'NYSE:MCD');assert.throws(()=>tradingSymbol('NVDA&token=secret'));
+assert.equal(tradingSymbol('MCD'),'NYSE:MCD');assert.equal(tradingSymbol('VST'),'NYSE:VST');assert.throws(()=>tradingSymbol('NVDA&token=secret'));
 for(const r of data.rows.filter(r=>r.ticker==='NVDA'&&r.metric==='fcf_ppe')){const c=data.rows.find(c=>c.reportId===id&&c.period===r.period&&c.metric==='cfo');assert(c.value>=r.value);}
 const build=JSON.parse(fs.readFileSync('dist/explore/data-app-build.json','utf8'));
 const snap=JSON.parse(fs.readFileSync('dist/explore/'+build.snapshot.path,'utf8'));

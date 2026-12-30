@@ -1,6 +1,6 @@
 export const TV_BASE='https://www.tradingview-widget.com/embed-widget/advanced-chart/';
 export function tradingSymbol(ticker){
- const special={MCD:'NYSE:MCD',ASELS:'BIST:ASELS',MPARK:'BIST:MPARK',SKHY:'KRX:000660'};
+ const special={MCD:'NYSE:MCD',VST:'NYSE:VST',ASELS:'BIST:ASELS',MPARK:'BIST:MPARK',SKHY:'KRX:000660'};
  if(!/^[A-Z0-9.-]{1,12}$/.test(ticker||''))throw Error('Invalid ticker');
  return special[ticker]||'NASDAQ:'+ticker;
 }

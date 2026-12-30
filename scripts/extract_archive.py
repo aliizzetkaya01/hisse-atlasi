@@ -92,6 +92,13 @@ def cover_kpis(pages):
                 if m:outlook=m;break
     if outlook:
         fields['outlook']={'value':outlook[1][0].upper()+outlook[1][1:].replace('İ','i').lower(),'page':1,'quote':outlook[0]}
+    # Standart sunum kapağı (motor: engine/sunum.py): hedef kartı "156 $\n12 aylık hedef", fiyat "Kapanış 146,81 $".
+    card=re.search(r'^([\d.,]+) \$\n12 aylık hedef\b',text,re.M)
+    close=re.search(r'\bKapanış ([\d.,]+) \$ \(\d{2}\.\d{2}\.\d{4}\)',text)
+    if card and close:
+        for kind,m in (('target',card),('spot',close)):
+            if kind not in fields and number(m[1]) is not None:
+                fields[kind]={'value':number(m[1]),'currency':'USD','status':'rapor değeri','page':1,'quote':m[0]}
     # Reviewed B-stage cover: keep unavailable target separate from narrative DCF.
     if re.search(r'12\s*A baz / PW\s+Kurulamadı',text):
         m=re.search(r'12\s*A baz / PW\s+Kurulamadı',text)

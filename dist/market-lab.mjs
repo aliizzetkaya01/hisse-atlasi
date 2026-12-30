@@ -47,7 +47,7 @@ function plot(rows,unit,mode){
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
 const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.revisionNo:r.type==='Karar özeti'?t(' · özet',' · summary'):'');
 let selectedFrame='';
-const marketSymbols={MCD:'NYSE:MCD',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
+const marketSymbols={MCD:'NYSE:MCD',VST:'NYSE:VST',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
 function stockView(all){
  const stocks=all.filter(r=>(r.market==='BIST')===home);
  const choices=[...new Map(stocks.map(r=>[r.ticker,r.company])).entries()].sort((a,b)=>a[0].localeCompare(b[0]));
