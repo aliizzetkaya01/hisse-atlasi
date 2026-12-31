@@ -1,5 +1,6 @@
 import fs from 'node:fs';
-import {header,footer,styles} from '../site-source/shell.mjs';
+import {header,footer,styles,bi} from '../site-source/shell.mjs';
+import {ringBig,ringMark} from '../site-source/ring.mjs';
 const {reports,catalogDate}=JSON.parse(fs.readFileSync('dist/catalog.json','utf8'));
 const series=JSON.parse(fs.readFileSync('dist/data/financial-series.json','utf8'));
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -14,7 +15,9 @@ set('report-count',reports.length);set('company-count',companies);set('latest-da
 set('catalog-date','Katalog: '+date(catalogDate));set('result-count',reports.length+' belge · '+companies+' şirket');
 const cards=reports.map(r=>`<article class="card"><div class="card-top"><span class="ticker">${esc(r.ticker)}</span><time datetime="${esc(r.date)}">${date(r.date)}</time></div><div class="card-body"><h3>${esc(r.company)}</h3><p>${esc(r.sectorDetail??r.sector)}</p></div><div class="card-bottom"><a href="${esc(r.file)}">PDF</a><a href="explore/?report=${esc(r.id)}">Metin ve veri</a></div></article>`).join('\n');
 html=html.replace(/(<div id="cards" class="cards">)[\s\S]*?(<\/div><div id="empty")/,(_,a,b)=>a+cards+b);
+html=html.replace(/<!--yuzuk-->[\s\S]*?<!--\/yuzuk-->/,()=>`<!--yuzuk--><div class="ring">${bi(ringBig('tr'),ringBig('en'))}</div><!--/yuzuk-->`);
 fs.writeFileSync('dist/index.html',html);
+fs.writeFileSync('dist/icon.svg',ringMark());
 const keys=['ticker','reportDate','period','metric','label','value','unit','status','sourcePage','pdfUrl','definition'];
 const csv=x=>{let s=String(x??'');if(typeof x==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
 fs.writeFileSync('dist/data/financial-series.csv','\uFEFF'+[keys.join(','),...series.rows.map(r=>keys.map(k=>csv(r[k])).join(','))].join('\r\n')+'\r\n');

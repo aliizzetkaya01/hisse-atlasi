@@ -30,6 +30,6 @@ for(const [root,origin]of roots){for(const filename of fs.readdirSync(root).filt
  reports.push({id,ticker,company:names[ticker]??ticker,date,sector,market:['ASELS','MPARK'].includes(ticker)?'BIST':ticker==='SKHY'?'Diğer borsa':'NASDAQ / ABD',type:filename.includes('Tek_Sayfa')?'Karar özeti':filename.includes('Bilanco')?'Bilanço sonrası':filename.includes('Ozel')||filename.includes('Tek_Seferlik')?'Özel araştırma':'Tam rapor',revision:/revize/i.test(filename),filename,bytes:bytes.length,sha256:sha,file,origin});
 }}
 reports.sort((a,b)=>b.date.localeCompare(a.date)||a.company.localeCompare(b.company,'tr'));
-const data={title:'Hisse Atlası',catalogDate:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul'}).format(new Date()),reports};
+const data={title:'Tek Yüzük',catalogDate:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul'}).format(new Date()),reports};
 fs.writeFileSync('dist/catalog.json',JSON.stringify(data,null,2));
 console.log(JSON.stringify({reports:reports.length,companies:new Set(reports.map(x=>x.ticker)).size,totalBytes:reports.reduce((n,r)=>n+r.bytes,0),hashVerified:reports.every(r=>crypto.createHash('sha256').update(fs.readFileSync(path.join('dist',r.file))).digest('hex')===r.sha256)}));

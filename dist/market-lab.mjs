@@ -148,7 +148,7 @@ try{
    const quote=v=>{let s=String(v??'');if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
    const selectedRows=panelExports.get(button.dataset.export)||exportRows;
    const u=URL.createObjectURL(new Blob(['\uFEFF'+selectedRows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
-   const a=document.createElement('a');a.href=u;a.download=(section===sections[0]?ticker:section)+'-hisse-atlasi.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+   const a=document.createElement('a');a.href=u;a.download=(section===sections[0]?ticker:section)+'-tek-yuzuk.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
   }
  });
  controls.addEventListener('change',({target})=>{

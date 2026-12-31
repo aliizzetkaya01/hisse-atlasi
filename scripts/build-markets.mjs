@@ -22,10 +22,10 @@ for(const [slug,a,b,enA,enB] of pages){
  const body=slug==='explore'?`<div id="explorer">${loading}</div>`:`<div id="lab-controls"></div><div id="lab-view">${loading}</div>`;
  fs.mkdirSync('dist/'+slug,{recursive:true});
  fs.writeFileSync('dist/'+slug+'/index.html',`<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${a.replace(':','')} · Hisse Atlası</title>${styles('../')}<link rel="stylesheet" href="../${v('market-lab.css')}">${importmap}</head>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${a.replace(':','')} · Tek Yüzük</title>${styles('../')}<link rel="stylesheet" href="../${v('market-lab.css')}">${importmap}</head>
 <body>${header('../','lab')}
 <main class="market-lab" data-market="${slug}">${labTabs(slug)}<div class="page-head"><h1><span class="tr" lang="tr"><b>${a}</b> ${b}</span><span class="en" lang="en"><b>${enA}</b> ${enB}</span></h1></div>${body}<noscript><ul>${fallback}</ul></noscript></main>
 ${footer('../')}<script type="module" src="../${v(slug==='explore'?'explorer.mjs':'market-lab.mjs')}"></script></body></html>`);
 }
 fs.mkdirSync('dist/markets',{recursive:true});
-fs.writeFileSync('dist/markets/index.html','<!doctype html><html lang="tr"><meta charset="utf-8"><title>Hisse Atlası · Veri Laboratuvarı</title><meta http-equiv="refresh" content="0; url=../yurt-disi/"><a href="../yurt-disi/">Yurt Dışı / International</a><script>const u=new URL("../yurt-disi/",location.href);u.search=location.search;location.replace(u)</script></html>');
+fs.writeFileSync('dist/markets/index.html','<!doctype html><html lang="tr"><meta charset="utf-8"><title>Tek Yüzük · Veri Laboratuvarı</title><meta http-equiv="refresh" content="0; url=../yurt-disi/"><a href="../yurt-disi/">Yurt Dışı / International</a><script>const u=new URL("../yurt-disi/",location.href);u.search=location.search;location.replace(u)</script></html>');

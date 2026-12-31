@@ -1,4 +1,6 @@
-# Hisse Atlası
+# Tek Yüzük
+
+Eski adı: Hisse Atlası. Site adresi ve depo adı değişmedi; yayımlanmış PDF raporları eski adı taşır.
 
 Türkçe şirket araştırmaları ve tarihli PDF arşivi. Hisse Araştırma Kütüphanesi.
 

@@ -12,7 +12,7 @@ https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
 Kısa açıklama:
 https://creativecommons.org/licenses/by-nc/4.0/deed.tr
 
-Atıfta “Ali İzzet KAYA — Hisse Atlası”, ilgili raporun adı ve tarihi,
+Atıfta “Ali İzzet KAYA — Tek Yüzük”, ilgili raporun adı ve tarihi,
 orijinal bağlantı ve lisans bağlantısı belirtilmeli; değişiklikler işaretlenmelidir.
 Ticari kullanım bu lisansla verilmez. Lisansın tam metni esas alınır.
 

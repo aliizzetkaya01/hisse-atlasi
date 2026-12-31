@@ -5,11 +5,11 @@ import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 const root=path.resolve('dist');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
-assert.match(html,/<title>Hisse Atlası — Ali İzzet KAYA<\/title>/);
-assert.match(html,/Hisse Atlası ana sayfa/);
+assert.match(html,/<title>Tek Yüzük — Ali İzzet KAYA<\/title>/);
+assert.match(html,/Tek Yüzük ana sayfa/);
 assert(!/file:\/\/|C:[\\/]|Users[\\/]/i.test(html),'Local path leaked');
 const catalog=JSON.parse(fs.readFileSync(path.join(root,'catalog.json'),'utf8'));
-assert.equal(catalog.title,'Hisse Atlası');
+assert.equal(catalog.title,'Tek Yüzük');
 assert(catalog.reports.length>0,'Empty archive');
 const ids=new Set();let total=0;
 for(const r of catalog.reports){

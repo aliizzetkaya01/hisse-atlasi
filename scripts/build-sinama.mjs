@@ -43,7 +43,7 @@ const body=`
 <p>${bi('Kurallar, düzeltme notu ve kod:','Rules, correction note and code:')} <a href="https://github.com/aliizzetkaya01/hisse-atlasi/blob/main/sinama/PROTOKOL.md">PROTOKOL.md</a> · <a href="https://github.com/aliizzetkaya01/hisse-atlasi/tree/main/sinama">sinama/</a> · <a href="../data/sinama.json">sinama.json</a>. ${bi('Finansallar SEC, fiyatlar Yahoo Finance; son gün '+gun(d.tarih)+'.','Financials from the SEC, prices from Yahoo Finance; last day '+gun(d.tarih)+'.')}</p></section>`;
 fs.mkdirSync('dist/sinama',{recursive:true});
 fs.writeFileSync('dist/sinama/index.html',`<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yöntem sınaması · Hisse Atlası</title>${styles('../')}<link rel="stylesheet" href="../market-lab.css?v=${V}"><link rel="stylesheet" href="../sinama.css?v=${V}"></head>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yöntem sınaması · Tek Yüzük</title>${styles('../')}<link rel="stylesheet" href="../market-lab.css?v=${V}"><link rel="stylesheet" href="../sinama.css?v=${V}"></head>
 <body>${header('../','lab')}
 <main class="market-lab">${labTabs('sinama')}<div class="page-head"><h1>${bi('<b>Yöntem sınaması:</b> geçmiş testi, tutarlılık ve risk','<b>Method tests:</b> back-test, consistency and risk')}</h1></div>${body}</main>
 ${footer('../')}<script type="module" src="../site-language.js"></script><script type="module" src="../sinama.mjs?v=${V}"></script></body></html>`);
