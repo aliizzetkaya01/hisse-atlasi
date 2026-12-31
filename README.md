@@ -25,6 +25,12 @@ yeniden dağıtılmaz; JSON/CSV arşiv ihracına dahil değildir. Sağlayıcın�
 sembol kapsamı ve kullanım şartları geçerlidir. Göreli getiri yüzde
 ölçeğindedir; arşiv fiyatlarıyla aynı veri kesimi değildir.
 
+Finansal karşılaştırma (`dist/market-compare.mjs`) seçilen en fazla beş göstergeyi
+tek büyük grafikte çizer; altındaki "Ne oldu?" tablosu dönem dönem yönü gösterir.
+Birimi farklı göstergeler ortak eksene konmaz, alta ayrı bölüm açılır. Net marj,
+gelir büyümesi, net nakit, pay başı FCF gibi eksik göstergeler rapor satırlarından
+sayfada hesaplanır ve "hesaplandı" diye etiketlenir; veri dosyasına yazılmaz.
+
 NVDA, SITM, OLED, MXL, CEVA, TSEM, ALGM, KLIC, COHU ve UCTT'nin eşleşen
 raporlarında yıllık gerçekleşen mali seriler bulunur. VST serisi SEC XBRL
 kayıtlarından okunur (`scripts/add-vst-financials.mjs`) ve satırlar 10-K'ya

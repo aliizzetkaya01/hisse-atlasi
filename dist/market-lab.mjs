@@ -1,5 +1,5 @@
 import {getLanguage,saveLanguage,translate} from './i18n.mjs';
-import {financialRows} from './market-financials.mjs';
+import {createCompare} from './market-compare.mjs';
 const $=s=>document.querySelector(s), lab=$('.market-lab'), controls=$('#lab-controls'), view=$('#lab-view');
 const home=lab.dataset.market==='yurt-ici';
 const requestedTicker=new URLSearchParams(location.search).get('ticker')?.toUpperCase()||'';
@@ -15,8 +15,6 @@ const note=s=>`<p class="lab-note">${s}</p>`;
 const csvLabel=()=>t('Görünen tabloyu CSV indir','Download visible table as CSV');
 let exportRows=[];
 const panelExports=new Map();
-let nextPanel=3;
-const panels=[{id:1,metric:home?'gross_margin':'cfo'},{id:2,metric:home?'cfo_revenue':'fcf_ppe'}].map(p=>({...p,ticker:'',reportId:'',scale:'absolute',from:'',to:''}));
 function tabular(headers,rows,raw,slot=''){
  if(!slot)exportRows=[headers,...raw];
  return `<div class="lab-table"><table><thead><tr>${headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')}</tbody></table></div><p><button class="lab-btn" data-export="${slot}" type="button">${csvLabel()}</button></p>`;
@@ -87,45 +85,6 @@ function stockView(all){
 }
 // Raporda basılı olmayan, yalnız SEC kaydına dayanan satır: PDF bağlantısı verilmez.
 const secOnly=r=>!!r.secSource&&!r.valueTextFound;
-function financialView(all,data){
- const area=$('#financial-workbench'), foreign=all.filter(r=>(r.market==='BIST')===home), byId=new Map(foreign.map(r=>[r.id,r]));
- const supported=data.filter(r=>byId.has(r.reportId));
- const names=[...new Map(foreign.filter(r=>(!home&&r.kpis?.dcf?.value!=null)||supported.some(s=>s.reportId===r.id)).map(r=>[r.ticker,r.company])).entries()].sort(([a],[b])=>a.localeCompare(b));
- const optperiod=(values,value)=>opt('',t('Tümü','All'),value)+values.map(v=>opt(v,v,value)).join('');
- panelExports.clear();
- const cards=panels.map((p,slot)=>{
-  const symbol=p.ticker||ticker, choices=[...new Set(supported.filter(x=>x.ticker===symbol).map(x=>x.reportId))].sort((a,b)=>byId.get(b).date.localeCompare(byId.get(a).date));
-  const report=choices.includes(p.reportId)?p.reportId:choices[0];
-  const metrics=new Map(supported.filter(x=>x.reportId===report).map(x=>[x.metric,x.label]));
-  if(!home&&foreign.some(x=>x.ticker===symbol&&x.kpis?.dcf?.value!=null))metrics.set('dcf',t('Stratejik DCF (rapor değeri)','Strategic DCF (reported mark)'));
-  const metric=metrics.has(p.metric)?p.metric:[...metrics.keys()][slot%metrics.size];
-  const opts=financialRows(supported,foreign,{ticker:symbol,reportId:report,metric,scale:'absolute'});
-  const years=[...new Set(opts.rows.map(x=>x.period))];
-  const from=years.includes(p.from)?p.from:'',to=years.includes(p.to)?p.to:'', dc=metric==='dcf';
-  const rows=financialRows(supported,foreign,{ticker:symbol,reportId:report,metric,from,to,scale:p.scale});
-  const unit=rows.normalized?(p.scale==='index'?t('Başlangıç = 100','Start = 100'):'%'):translate(rows.unit,lang);
-  const field=(k,l,o)=>select('fin-'+p.id+'-'+k,l,o);
-  const headings=[t('Dönem','Period'),t('Kaynak değeri','Source value'),t('Grafik değeri','Chart value'),t('Kaynak birimi','Source unit'),sourceLabel()];
-  const values=rows.rows.map((row,i)=>[esc(row.period),esc(n(row.value)),esc(n(rows.display[i][1])),esc(row.unit),(secOnly(row)?'':href(row.pdfUrl,'PDF'))+(row.secSource?(secOnly(row)?'':' · ')+href(row.secSource,'SEC 10-K'):'')+(row.correctionSource?' · '+href(row.correctionSource,t('SEC düzeltmesi','SEC correction')):'')]);
-  panelExports.set(String(p.id),[['ticker','metric','period','value','unit','chart_value','chart_unit','status','report_date','source'],...rows.rows.map((r,i)=>[symbol,metric,r.period,r.value,r.unit,rows.display[i][1],unit,r.status,r.reportDate,new URL(secOnly(r)?r.secSource:r.pdfUrl,location.href).href])]);
-  return `<section class="lab-card fin-card" data-panel="${p.id}"><div class="fin-title"><h3>${esc(symbol+' · '+translate(metrics.get(metric)||'',lang))}</h3><button type="button" class="lab-btn" data-remove="${p.id}" ${panels.length===1?'disabled':''}>${t('Grafiği kaldır','Remove chart')}</button></div>
-  <div class="lab-controls">
-  ${field('ticker',t('Hisse','Ticker'),opt('',t('Üstteki hisseyi izle','Follow selected ticker'),p.ticker)+names.map(([v,l])=>opt(v,v+' · '+l,p.ticker)).join(''))}
-  ${!dc&&choices.length?field('reportId',t('Kaynak rapor','Source report'),choices.map(id=>opt(id,reportLabel(byId.get(id)),report)).join('')):''}
-  ${metrics.size?field('metric',t('Gösterge','Metric'),[...metrics].map(([v,l])=>opt(v,translate(l,lang),metric)).join('')):''}
-  ${!dc&&metrics.size?field('scale',t('Ölçek','Scale'),[['absolute',t('Kaynak birimi','Source unit')],['index',t('Başlangıç = 100','Start = 100')],['change',t('İlk döneme göre değişim (%)','Change from first period (%)')]].map(([v,l])=>opt(v,l,p.scale)).join('')):''}
-  ${field('from',dc?t('İlk rapor tarihi','First report date'):t('İlk dönem','First period'),optperiod(years,from))}
-  ${field('to',dc?t('Son rapor tarihi','Last report date'):t('Son dönem','Last period'),optperiod(years,to))}
-  <button class="lab-btn" type="button" data-reset-chart="${p.id}">${t('Grafiği sıfırla','Reset chart')}</button></div>
-  ${dc?note(t('Her nokta ayrı bir raporun DCF değeridir; gerçekleşen fiyat veya 12 aylık hedef değildir.','Each mark is a DCF estimate from a separate report, not a market price or 12-month target.')):''}
-  ${dc&&rows.rows.some(r=>r.status?.startsWith('koşullu'))?note(t('Bu serideki koşullu DCF, raporun model varsayımlarına bağlı bir uzun vadeli sınamadır.','Conditional DCF in this series is a long-term test under the report’s model assumptions.')):''}
-  ${metric==='gross_margin_proxy'?note(t('Brüt fark vekili: (gelir − açıklanan satış maliyeti) / gelir. Sözleşme maliyetlerinin bir bölümü Ar-Ge’de yer aldığından açıklanmış brüt marj değildir.','Gross profit proxy margin: (revenue − disclosed cost of sales) / revenue. Some contract costs sit in R&D; this is not a reported gross margin.')):''}
-  ${!metrics.size?note(t('Bu hissede kaynakla eşleştirilmiş grafik serisi yok. Kartın hisse seçicisinden başka şirket seçebilirsiniz.','This ticker has no source-matched chart series. Choose another ticker in this card.')):rows.blocked?note(t('Seçilen ölçek bu seri için uygulanamaz. Pozitif gözlemlerle bir aralık seçin veya kaynak birimine dönün.','This scale cannot be used for the selected series. Choose a positive range or source units.')):plot(rows.display,unit,dc?'bar':'line')}
-  ${values.length?`<details><summary>${t('Grafiğin verisini ve kaynaklarını göster','Show chart data and sources')}</summary>${tabular(headings,values,[],String(p.id))}</details>`:''}</section>`;
- }).join('');
- area.innerHTML=`<div class="fin-title"><h2>${(home?t('Şirket rasyolarını karşılaştır','Compare company ratios'):t('Finansal grafikleri karşılaştır','Compare financial charts'))}</h2><button type="button" class="lab-btn" data-add-chart ${panels.length===8?'disabled':''}>${t('+ Grafik ekle','+ Add chart')} · ${panels.length}/8</button></div>`+
- note(t('Her kartın hisse, gösterge ve dönem seçimi bağımsızdır. Grafiklerin eksenleri ayrı ölçeklenir; aynı metrik ve birimi seçerek büyüklükleri, başlangıç = 100 ile göreli değişimi karşılaştırın. Yıllık seriler yalnızca kaynakla eşleşen raporlarda bulunur.','Ticker, metric and range are independent for each card. Axes scale separately: compare amounts with the same metric and unit, or relative change with Start = 100. Annual series are limited to source-matched reports.'))+`<div class="fin-grid">${cards}</div>`;
-}
 function rateView(ref){
  const isDebt=section==='tahviller';
  const groups=isDebt?[[t('Devlet tahvilleri','Government bonds'),'government'],[t('Özel sektör borçlanma araçları','Corporate debt'),'corporate']]:[[t('Bir hafta repo faizi','One-week repo rate'),'repo'],[t('Likidite senedi ihaleleri','Liquidity bill auctions'),'bills']];
@@ -155,15 +114,13 @@ function hashSection(){return sections.includes(location.hash.slice(1))?location
 section=hashSection();buttons();
 try{
  const [all,ref,fin]=await Promise.all([read('../data/market-reports.json'),home?read('../data/markets-reference.json'):null,read(home?'../data/bist-ratios.json':'../data/financial-series.json').catch(()=>null)]);
- function renderFinancial(){financialView(all,fin?.rows||[]);}
+ const compareChart=createCompare({home,data:fin?.rows||[],reports:all.filter(r=>(r.market==='BIST')===home),t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,translate,reportLabel,secOnly,exportsMap:panelExports});
+ function renderFinancial(){compareChart.render($('#financial-workbench'),ticker);}
  function render(){buttons();if(home)navRender();if(!home||section==='bist'){stockView(all);{controls.insertAdjacentHTML('beforeend','<p>'+href('#financial-workbench',t('Finansal grafik karşılaştırmasına git','Jump to financial chart comparison'))+'</p>');view.insertAdjacentHTML(home?'afterbegin':'beforeend','<section id="financial-workbench"></section>');renderFinancial();}}else rateView(ref);}
  render();
  document.addEventListener('click',event=>{
   const button=event.target.closest('button');if(!button)return;
   if(button.dataset.language){lang=button.dataset.language;saveLanguage(lang);render();}
-  if($('#financial-workbench')&&button.hasAttribute('data-add-chart')&&panels.length<8){const p={id:nextPanel++,ticker:'',reportId:'',metric:'revenue',scale:'absolute',from:'',to:''};panels.push(p);renderFinancial();document.getElementById('fin-'+p.id+'-ticker')?.focus();}
-  if($('#financial-workbench')&&button.dataset.remove&&panels.length>1){const i=panels.findIndex(p=>String(p.id)===button.dataset.remove);if(i>=0){panels.splice(i,1);renderFinancial();$('[data-add-chart]')?.focus();}}
-  if($('#financial-workbench')&&button.dataset.resetChart){const p=panels.find(p=>String(p.id)===button.dataset.resetChart);if(p){Object.assign(p,{scale:'absolute',from:'',to:''});renderFinancial();$('[data-reset-chart="'+p.id+'"]')?.focus();}}
   if(home&&sections.includes(button.dataset.section)){section=button.dataset.section;history.replaceState(null,'','#'+section);year='all';isin='all';render();nav.querySelector('[data-section="'+section+'"]').focus();}
   if(button.hasAttribute('data-export')){
    const quote=v=>{let s=String(v??'');if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
@@ -171,14 +128,6 @@ try{
    const u=URL.createObjectURL(new Blob(['\uFEFF'+selectedRows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
    const a=document.createElement('a');a.href=u;a.download=(section==='bist'?ticker:section)+'-hisse-atlasi.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
   }
- });
- view.addEventListener('change',({target})=>{
-  const m=target.id.match(/^fin-(\d+)-(ticker|reportId|metric|scale|from|to)$/);
-  if(!m)return;
-  const p=panels.find(p=>String(p.id)===m[1]);if(!p)return;
-  p[m[2]]=target.value;
-  if(['ticker','reportId','metric'].includes(m[2])){p.from='';p.to='';if(m[2]==='ticker')p.reportId='';}
-  renderFinancial();document.getElementById(target.id)?.focus();
  });
  controls.addEventListener('change',({target})=>{
   const v=target.value;

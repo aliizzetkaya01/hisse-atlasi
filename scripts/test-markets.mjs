@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {financialRows,parseCloseCsv} from '../dist/market-financials.mjs';
+import {byPeriod,niceTicks,scaled as scaledPoints,direction,derive} from '../dist/market-compare.mjs';
 const read=p=>fs.readFileSync('dist/'+p,'utf8');
 const ref=JSON.parse(read('data/markets-reference.json'));
 const reports=JSON.parse(read('data/market-reports.json'));
@@ -72,4 +73,15 @@ const negatives=financialRows([{ticker:'NVDA',reportId:nvda,metric:'cfo',period:
 assert.equal(negatives.blocked,true);
 assert.deepEqual(parseCloseCsv('Tarih;Kapanış\n2026-01-05;12,4\n2026-01-02;11,5'),[['2026-01-02',11.5],['2026-01-05',12.4]]);
 assert.throws(()=>parseCloseCsv('date,close\n2026-01-02,1\n2026-01-02,2'));
+// Tek büyük karşılaştırma grafiği: dönem sırası, eksen, ölçek, yön ve hesaplanan göstergeler
+assert.deepEqual(['FY2025','9A26','FY2024','9A25'].sort(byPeriod),['FY2024','9A25','FY2025','9A26']);
+{const k=niceTicks(-1264,17738);assert(k[0]<=-1264&&k.at(-1)>=17738&&k.includes(0));}
+assert.equal(scaledPoints([{value:-1},{value:2}],'index').ok,false);
+assert.deepEqual(scaledPoints([{value:50},{value:null},{value:75}],'index').points.map(p=>p.shown),[100,null,150]);
+assert.deepEqual([[1,2],[-1,-2],[1,-2],[1,NaN],[0,1]].map(direction),['up','down','mixed',null,null]);
+{const vst=fin.filter(r=>r.ticker==='VST'),extra=derive(vst),id=vst[0].reportId;
+ const pick=(m,p)=>extra.find(r=>r.reportId===id&&r.metric===m&&r.period===p);
+ assert.equal(pick('net_margin','FY2025').value,5.32);assert.equal(pick('fcf_per_share','FY2025').value,3.81);assert.equal(pick('fcf_per_share','FY2025').unit,'USD / pay');
+ assert.equal(pick('revenue_growth','FY2025').value,2.98);assert.equal(pick('revenue_growth','FY2021'),undefined);assert(!extra.some(r=>r.metric==='operating_margin'));
+ assert(derive(fin).every(r=>Number.isFinite(r.value)&&r.calculated&&r.status.startsWith('hesaplandı')));}
 console.log('Market routing, archived values and reference observations validated.');

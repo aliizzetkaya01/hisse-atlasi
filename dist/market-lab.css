@@ -28,12 +28,24 @@
 .lab-table tbody tr:last-child>*{border-bottom-color:var(--ink)}
 .lab-table .num{text-align:right}
 .fin-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
-.fin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.fin-card{background:var(--box);margin:0;padding:16px 18px}.fin-card h3{font-size:18px;margin:0}
-.fin-card .lab-controls label{flex:1 1 140px;min-width:0}
-.fin-card .lab-plot{min-width:310px}
-.fin-card .lab-plot text{font-size:19px}
-.fin-card summary{cursor:pointer;margin-block:12px;font-weight:bold;font-size:14px}
+#financial-workbench{border-top:3px solid var(--red);padding-top:18px;margin-block:26px 0}
+#financial-workbench h2{font-size:24px}
+#financial-workbench h3{font-size:20px;margin:28px 0 8px}#financial-workbench h3 span{font-size:14px;font-weight:400;color:var(--mute)}
+#financial-workbench summary{cursor:pointer;margin-block:20px 12px;font-weight:bold;font-size:14px}
+.cmp-row{display:flex;flex-wrap:wrap;align-items:center;align-content:start;gap:8px;margin-block:12px}.cmp-row b{font-size:13px;color:var(--mute);flex:0 0 100%}
+.cmp-row .lab-btn{min-height:36px;padding:6px 12px}
+.cmp-key{display:inline-block;width:16px;height:4px;margin-right:7px;vertical-align:middle}
+.lab-btn[aria-pressed=true] .cmp-key{outline:1px solid #fff}
+.cmp-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.cmp-main{margin-top:20px}
+.cmp-legend{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:16px;font-weight:bold}.cmp-legend small{color:var(--mute);font-weight:400}
+.cmp-legend button{border:0;background:none;font-size:20px;line-height:1;min-width:32px;min-height:32px;color:var(--mute)}.cmp-legend button:hover{color:var(--ink)}
+.cmp-plot{position:relative;margin-top:10px}.cmp-plot svg{display:block;font-family:var(--narrow);fill:var(--ink);overflow:visible}
+.cmp-plot .ax{font-size:14px;fill:var(--mute)}.cmp-plot .unit{font-size:14px;fill:var(--mute)}.cmp-plot .end{font-size:15px;font-weight:bold}
+.cmp-plot [data-hit]:focus{outline:none}.cmp-plot [data-hit]:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.cmp-tip{position:absolute;top:36px;background:#fff;border:1px solid var(--ink);padding:9px 12px;font-size:14px;pointer-events:none;white-space:nowrap;z-index:5}
+.cmp-story{list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:6px;font-size:15px}
+.cmp-table small{color:var(--mute);font-size:14px;margin-left:6px}.cmp-table tr.split{background:var(--peach)}.cmp-table tr.split small{color:var(--ink)}
 
 /* Rapor içinde arama ve karşılaştırma */
 .report-list{max-height:430px;border-bottom:1px solid var(--ink)}
@@ -49,5 +61,5 @@
 .quotes li::before{content:'♦';color:var(--red);font-size:9px;vertical-align:2px;margin-right:8px}
 .page-text{background:var(--box);padding:20px 22px;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Arial,'Liberation Sans',sans-serif;max-height:640px;overflow:auto}
 .page-text mark{background:var(--peach);color:inherit}
-@media(max-width:860px){.fin-grid,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.two,.cmp-groups{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.lab-controls label{flex:1 1 42%;min-width:0}.lab-controls label.wide{flex-basis:100%}.lab-nav{flex-wrap:wrap;overflow:visible}.lab-nav a{padding-inline:12px}.report-list :is(th,td):nth-child(4){display:none}}
