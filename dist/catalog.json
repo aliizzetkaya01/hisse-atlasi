@@ -912,6 +912,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "85f46ff744b101e7",
+      "ticker": "PLAB",
+      "company": "Photronics",
+      "date": "2026-10-25",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "PLAB_Gunluk_Hisse_Analizi_2026-10-25_rev1.pdf",
+      "bytes": 18139372,
+      "sha256": "85f46ff744b101e792d61ff5d43cc9eb0a22fd7d6dc4f0ff004a9551a7f600e2",
+      "file": "reports/85f46ff744b101e7.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "cc12e5e5bba911cf",
       "ticker": "PLAB",
       "company": "Photronics",
@@ -1452,6 +1467,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "2358973764240d78",
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "date": "2026-09-14",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AVGO_Gunluk_Hisse_Analizi_2026-09-14_rev1.pdf",
+      "bytes": 11377672,
+      "sha256": "2358973764240d78728bc2e41fa294cbdd3d6edd1ec2229c142118df06bbff3a",
+      "file": "reports/2358973764240d78.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "f036311b9ef46065",
       "ticker": "AVGO",
       "company": "Broadcom",
@@ -1464,6 +1494,21 @@
       "bytes": 482344,
       "sha256": "f036311b9ef460659feaca7e81801b5c449515ddc2da1d4a3661a39de64c24f9",
       "file": "reports/f036311b9ef46065.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "0a5ddbf6b3e83784",
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "date": "2026-09-12",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AVGO_Gunluk_Hisse_Analizi_2026-09-12_rev1.pdf",
+      "bytes": 11318098,
+      "sha256": "0a5ddbf6b3e837840c5e72ec7c7ecb2e8d61338876059be569e5103a404cd687",
+      "file": "reports/0a5ddbf6b3e83784.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1632,6 +1677,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "a5cf6057011725d7",
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "date": "2026-09-01",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "LRCX_Gunluk_Hisse_Analizi_2026-09-01_rev1.pdf",
+      "bytes": 8631416,
+      "sha256": "a5cf6057011725d7d8e136b15ad8fc1258df2748b163747794e120d7342fc1c4",
+      "file": "reports/a5cf6057011725d7.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "b01db4974eb3a44e",
       "ticker": "LRCX",
       "company": "Lam Research",
@@ -1644,6 +1704,21 @@
       "bytes": 144297,
       "sha256": "b01db4974eb3a44e2b044aadea48204a650e1c0df17a7492cde935340ce9242d",
       "file": "reports/b01db4974eb3a44e.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "1e929c89a3d3ad4e",
+      "ticker": "KLAC",
+      "company": "KLA Corporation",
+      "date": "2026-08-31",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "KLAC_Gunluk_Hisse_Analizi_2026-08-31_rev1.pdf",
+      "bytes": 9595816,
+      "sha256": "1e929c89a3d3ad4e16242562888ee9bd7cf544197166544b89a2e5d2b115d63f",
+      "file": "reports/1e929c89a3d3ad4e.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1662,6 +1737,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "8be98ee83c29619f",
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "date": "2026-08-30",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AMAT_Gunluk_Hisse_Analizi_2026-08-30_rev1.pdf",
+      "bytes": 9580413,
+      "sha256": "8be98ee83c29619f91c8df64e8323679ca3802dd64c6335c16cc7079208b8a7e",
+      "file": "reports/8be98ee83c29619f.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "acfb5fe081853ea5",
       "ticker": "AMAT",
       "company": "Applied Materials",
@@ -1674,6 +1764,21 @@
       "bytes": 131210,
       "sha256": "acfb5fe081853ea52135726187e490af0948ef0d4ad29282c026002d3563a0ca",
       "file": "reports/acfb5fe081853ea5.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "76614c2495ad935a",
+      "ticker": "ADI",
+      "company": "Analog Devices",
+      "date": "2026-08-29",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "ADI_Gunluk_Hisse_Analizi_2026-08-29_rev1.pdf",
+      "bytes": 10289291,
+      "sha256": "76614c2495ad935aca7a656ac3e7773e36b5d3ae899d237e7927555ebcad8011",
+      "file": "reports/76614c2495ad935a.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1737,6 +1842,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "acbde363a0426f41",
+      "ticker": "ADP",
+      "company": "Automatic Data Processing",
+      "date": "2026-08-26",
+      "sector": "Yazılım & güvenlik",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "ADP_Gunluk_Hisse_Analizi_2026-08-26_rev1.pdf",
+      "bytes": 7718370,
+      "sha256": "acbde363a0426f4108793da2131a5de2b0801c060bcc7cdc0a375ad9a8a9e473",
+      "file": "reports/acbde363a0426f41.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "b28aec31448b198b",
       "ticker": "ADP",
       "company": "Automatic Data Processing",
@@ -1749,6 +1869,21 @@
       "bytes": 123271,
       "sha256": "b28aec31448b198bc09ebe195df94aa027a51f2435de5a6a4806b0c30c8ed824",
       "file": "reports/b28aec31448b198b.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "4e3e7ffbb8443517",
+      "ticker": "ISRG",
+      "company": "Intuitive Surgical",
+      "date": "2026-08-25",
+      "sector": "Sağlık",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "ISRG_Gunluk_Hisse_Analizi_2026-08-25_rev1.pdf",
+      "bytes": 7283450,
+      "sha256": "4e3e7ffbb8443517faee4a7f0ec133c496ea23428e3487b65e2de16b9c6ef047",
+      "file": "reports/4e3e7ffbb8443517.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1857,6 +1992,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "b2c3af3cc393fd61",
+      "ticker": "PYPL",
+      "company": "PayPal",
+      "date": "2026-08-17",
+      "sector": "Finansal teknoloji",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "PYPL_Gunluk_Hisse_Analizi_2026-08-17_rev1.pdf",
+      "bytes": 5780042,
+      "sha256": "b2c3af3cc393fd61af285f49f4a8bf3483515970b98f31d319f2a07c5a6ab951",
+      "file": "reports/b2c3af3cc393fd61.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "9f1aed230d81b51b",
       "ticker": "PYPL",
       "company": "PayPal",
@@ -1872,6 +2022,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "4cbb3b7165be3beb",
+      "ticker": "INTU",
+      "company": "Intuit",
+      "date": "2026-08-16",
+      "sector": "Yazılım & güvenlik",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "INTU_Gunluk_Hisse_Analizi_2026-08-16_rev1.pdf",
+      "bytes": 6005367,
+      "sha256": "4cbb3b7165be3bebfa1718ece25b2fdce9d6dbde7d994410baeae6f5f839cbf8",
+      "file": "reports/4cbb3b7165be3beb.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "8d9d8ca8e04de539",
       "ticker": "INTU",
       "company": "Intuit",
@@ -1884,6 +2049,21 @@
       "bytes": 105243,
       "sha256": "8d9d8ca8e04de5395420862f5b61e1e2ccb96a871109ef96c4d62fe398aa69c0",
       "file": "reports/8d9d8ca8e04de539.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "b0adacba9a56dda8",
+      "ticker": "SBUX",
+      "company": "Starbucks",
+      "date": "2026-08-15",
+      "sector": "Tüketim & diğer",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "SBUX_Gunluk_Hisse_Analizi_2026-08-15_rev1.pdf",
+      "bytes": 6576641,
+      "sha256": "b0adacba9a56dda8dcfe07942248c476ad374c00577f68c7f44a49b84db7420b",
+      "file": "reports/b0adacba9a56dda8.pdf",
       "origin": "Şirket araştırması"
     },
     {

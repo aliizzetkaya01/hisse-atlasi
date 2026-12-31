@@ -57,6 +57,7 @@ cffeb95f0e297c92,CRDO,Credo Technology,2026-11-01,Yarı iletken & IP,NASDAQ / AB
 a8a8bd90d236749e,SKHY,SK hynix,2026-10-28,Yarı iletken & IP,NASDAQ / ABD,Bilanço sonrası,64,64,171,a8a8bd90d236749e800d8ef49ee49d1644a66aefa6706b7600690b539a38e865,reports/a8a8bd90d236749e.pdf
 1e23d177b63362a7,COHU,Cohu,2026-10-27,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,45,45,163,1e23d177b63362a7309e527b54858c58086f65822ab6f23b022ec3376a872300,reports/1e23d177b63362a7.pdf
 267d762627fa6170,KLIC,Kulicke & Soffa,2026-10-26,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,55,55,219,267d762627fa6170280242e3567cbcf9ce1d2f292e799c7b126ced483358894a,reports/267d762627fa6170.pdf
+85f46ff744b101e7,PLAB,Photronics,2026-10-25,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,51,51,279,85f46ff744b101e792d61ff5d43cc9eb0a22fd7d6dc4f0ff004a9551a7f600e2,reports/85f46ff744b101e7.pdf
 cc12e5e5bba911cf,PLAB,Photronics,2026-10-25,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,52,52,196,cc12e5e5bba911cf769aecaffa102ccac636626690c2e281bac6990fdf4e78b1,reports/cc12e5e5bba911cf.pdf
 4efa8caad8ad0303,UCTT,Ultra Clean Holdings,2026-10-23,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,60,60,201,4efa8caad8ad03036e3abc9a7a64c5bee4c89db881c0c2aef88efd1b53c84af8,reports/4efa8caad8ad0303.pdf
 a821bf54ecbb7129,ICHR,Ichor Holdings,2026-10-21,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,53,53,211,a821bf54ecbb71291b5f0a6a77e07ebf215e280e6eaca13840173b5f5dc0c4fb,reports/a821bf54ecbb7129.pdf
@@ -93,7 +94,9 @@ d65efda54d1719d2,FTNT,Fortinet,2026-09-25,Yazılım & güvenlik,NASDAQ / ABD,Tam
 c801598c02d63e11,SNPS,Synopsys,2026-09-18,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,18,18,72,c801598c02d63e11aea5890f1d32592318b95000599c72833a2a77398d8f618a,reports/c801598c02d63e11.pdf
 59191776b27b296f,CDNS,Cadence Design Systems,2026-09-17,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,20,20,84,59191776b27b296f5ccce68389545f59f542978252e7f4c9e416cc19a14d968a,reports/59191776b27b296f.pdf
 07674d80cc7d5c57,ARM,Arm Holdings,2026-09-16,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,20,20,85,07674d80cc7d5c5765f91f6710591151c065379eb50b9935ec1423a634e20cf3,reports/07674d80cc7d5c57.pdf
+2358973764240d78,AVGO,Broadcom,2026-09-14,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,28,28,92,2358973764240d78728bc2e41fa294cbdd3d6edd1ec2229c142118df06bbff3a,reports/2358973764240d78.pdf
 f036311b9ef46065,AVGO,Broadcom,2026-09-14,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,20,20,94,f036311b9ef460659feaca7e81801b5c449515ddc2da1d4a3661a39de64c24f9,reports/f036311b9ef46065.pdf
+0a5ddbf6b3e83784,AVGO,Broadcom,2026-09-12,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,28,28,93,0a5ddbf6b3e837840c5e72ec7c7ecb2e8d61338876059be569e5103a404cd687,reports/0a5ddbf6b3e83784.pdf
 e6fae1bca82be84a,AVGO,Broadcom,2026-09-12,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,20,20,94,e6fae1bca82be84aa06ce7cb98cc272753e144789a517d2c0fcf46cec3c6d76f,reports/e6fae1bca82be84a.pdf
 685fb5b11b938e9a,GFS,GlobalFoundries,2026-09-11,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,21,21,68,685fb5b11b938e9a1424bce8ab4dd879c45972a75199c47a9a2b51a41f3d029e,reports/685fb5b11b938e9a.pdf
 c8fce3492c258a0c,ASML,ASML Holding,2026-09-10,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,20,20,57,c8fce3492c258a0ccee3b6a46e73627248cec6b584bd35bad1699e6663e45372,reports/c8fce3492c258a0c.pdf
@@ -105,14 +108,20 @@ a3d255ed85759c72,ON,onsemi,2026-09-05,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,
 62324c4f90097c2e,MPWR,Monolithic Power Systems,2026-09-04,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,19,19,47,62324c4f90097c2ec713f2473bef64f7eadb8fe779663fe8e8a988f4f4ea6a2a,reports/62324c4f90097c2e.pdf
 23a1063ae1f0519b,NXPI,NXP Semiconductors,2026-09-03,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,22,22,47,23a1063ae1f0519bab5039f3f10a245da2ece103028ab4bd40fa9b5feed59589,reports/23a1063ae1f0519b.pdf
 ba44fefcdfd84663,MRVL,Marvell Technology,2026-09-02,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,21,21,47,ba44fefcdfd84663e44dc991366ef971b66d47cb3cf16fb82d68f20eeadc2e72,reports/ba44fefcdfd84663.pdf
+a5cf6057011725d7,LRCX,Lam Research,2026-09-01,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,19,19,91,a5cf6057011725d7d8e136b15ad8fc1258df2748b163747794e120d7342fc1c4,reports/a5cf6057011725d7.pdf
 b01db4974eb3a44e,LRCX,Lam Research,2026-09-01,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,17,17,41,b01db4974eb3a44e2b044aadea48204a650e1c0df17a7492cde935340ce9242d,reports/b01db4974eb3a44e.pdf
+1e929c89a3d3ad4e,KLAC,KLA Corporation,2026-08-31,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,20,20,69,1e929c89a3d3ad4e16242562888ee9bd7cf544197166544b89a2e5d2b115d63f,reports/1e929c89a3d3ad4e.pdf
 a767de8f2b83d96e,KLAC,KLA Corporation,2026-08-31,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,15,15,59,a767de8f2b83d96efd6a6c0fa7c8bf8fb015dab9ec6a89d378022b019744e424,reports/a767de8f2b83d96e.pdf
+8be98ee83c29619f,AMAT,Applied Materials,2026-08-30,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,20,20,89,8be98ee83c29619f91c8df64e8323679ca3802dd64c6335c16cc7079208b8a7e,reports/8be98ee83c29619f.pdf
 acfb5fe081853ea5,AMAT,Applied Materials,2026-08-30,Ekipman & malzeme,NASDAQ / ABD,Tam rapor,15,15,72,acfb5fe081853ea52135726187e490af0948ef0d4ad29282c026002d3563a0ca,reports/acfb5fe081853ea5.pdf
+76614c2495ad935a,ADI,Analog Devices,2026-08-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,21,21,99,76614c2495ad935aca7a656ac3e7773e36b5d3ae899d237e7927555ebcad8011,reports/76614c2495ad935a.pdf
 9b1037b4b9e445ec,ADI,Analog Devices,2026-08-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,17,17,74,9b1037b4b9e445ec9eb5b6fcaf0993299518633dc1052d70cd20550edbba02a5,reports/9b1037b4b9e445ec.pdf
 85d8a9b0ac0e56d3,MU,Micron Technology,2026-08-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,19,19,100,85d8a9b0ac0e56d36053f8cdb69abedf7e723cab82f3d15838723be168073998,reports/85d8a9b0ac0e56d3.pdf
 fe888a1cf0033ce8,NVDA,NVIDIA,2026-08-28,Yarı iletken & IP,NASDAQ / ABD,Bilanço sonrası,19,19,81,fe888a1cf0033ce8512b6063f0e926f02934cbdffa8e3109f3406878711b28af,reports/fe888a1cf0033ce8.pdf
 e69d06077a31b15f,NVDA,NVIDIA,2026-08-27,Yarı iletken & IP,NASDAQ / ABD,Bilanço sonrası,17,17,65,e69d06077a31b15fcccdba7e8586119fc8166d2ec24972f7a6712a391da97a91,reports/e69d06077a31b15f.pdf
+acbde363a0426f41,ADP,Automatic Data Processing,2026-08-26,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,17,17,65,acbde363a0426f4108793da2131a5de2b0801c060bcc7cdc0a375ad9a8a9e473,reports/acbde363a0426f41.pdf
 b28aec31448b198b,ADP,Automatic Data Processing,2026-08-26,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,14,14,50,b28aec31448b198bc09ebe195df94aa027a51f2435de5a6a4806b0c30c8ed824,reports/b28aec31448b198b.pdf
+4e3e7ffbb8443517,ISRG,Intuitive Surgical,2026-08-25,Sağlık,NASDAQ / ABD,Tam rapor,17,17,79,4e3e7ffbb8443517faee4a7f0ec133c496ea23428e3487b65e2de16b9c6ef047,reports/4e3e7ffbb8443517.pdf
 482ab148a56f22fe,ISRG,Intuitive Surgical,2026-08-25,Sağlık,NASDAQ / ABD,Tam rapor,14,14,66,482ab148a56f22fe573352445b7fcf2d847eff17ad426403b61af7938b44175b,reports/482ab148a56f22fe.pdf
 1ce0f5973dd5495d,GILD,Gilead Sciences,2026-08-24,Sağlık,NASDAQ / ABD,Tam rapor,12,12,59,1ce0f5973dd5495d5dc52e19b845d6907e85a8c2d788572befe19fa9b536bcdc,reports/1ce0f5973dd5495d.pdf
 3e828e01f83f9061,CMCSA,Comcast,2026-08-23,İnternet & medya,NASDAQ / ABD,Tam rapor,11,11,47,3e828e01f83f90618c1a851829f46aa99b0f0dcdf2cbe5294985e9961b325659,reports/3e828e01f83f9061.pdf
@@ -120,8 +129,11 @@ b28aec31448b198b,ADP,Automatic Data Processing,2026-08-26,Yazılım & güvenlik,
 c58ec32673ab14f5,TXN,Texas Instruments,2026-08-21,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,49,c58ec32673ab14f55e5cf92be0523c95bc26a57fe2d59080f207154f0033b6fe,reports/c58ec32673ab14f5.pdf
 2c96f48847e82881,SKHY,SK hynix,2026-08-19,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,78,2c96f48847e82881a8cf3960017c910e74e4c0009b2a3e0654c50657a84abab1,reports/2c96f48847e82881.pdf
 ee9cd1f3be47b98c,MU,Micron Technology,2026-08-18,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,65,ee9cd1f3be47b98c26f6675a512c45e83386209585b546fa3b7a05d956a90cb8,reports/ee9cd1f3be47b98c.pdf
+b2c3af3cc393fd61,PYPL,PayPal,2026-08-17,Finansal teknoloji,NASDAQ / ABD,Tam rapor,15,15,55,b2c3af3cc393fd61af285f49f4a8bf3483515970b98f31d319f2a07c5a6ab951,reports/b2c3af3cc393fd61.pdf
 9f1aed230d81b51b,PYPL,PayPal,2026-08-17,Finansal teknoloji,NASDAQ / ABD,Tam rapor,13,13,44,9f1aed230d81b51b471c09022e448ce695d3fc8501a6b13e2ea313f0dc090b17,reports/9f1aed230d81b51b.pdf
+4cbb3b7165be3beb,INTU,Intuit,2026-08-16,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,15,15,53,4cbb3b7165be3bebfa1718ece25b2fdce9d6dbde7d994410baeae6f5f839cbf8,reports/4cbb3b7165be3beb.pdf
 8d9d8ca8e04de539,INTU,Intuit,2026-08-16,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,13,13,45,8d9d8ca8e04de5395420862f5b61e1e2ccb96a871109ef96c4d62fe398aa69c0,reports/8d9d8ca8e04de539.pdf
+b0adacba9a56dda8,SBUX,Starbucks,2026-08-15,Tüketim & diğer,NASDAQ / ABD,Tam rapor,15,15,59,b0adacba9a56dda8dcfe07942248c476ad374c00577f68c7f44a49b84db7420b,reports/b0adacba9a56dda8.pdf
 3c953d4ab5078002,SBUX,Starbucks,2026-08-15,Tüketim & diğer,NASDAQ / ABD,Tam rapor,13,13,54,3c953d4ab507800297f632148a9b7608972acf5afa6e8deb637bfb109a802c27,reports/3c953d4ab5078002.pdf
 cffd97b66d9b8f3e,BKNG,Booking Holdings,2026-08-14,E-ticaret & seyahat,NASDAQ / ABD,Tam rapor,12,12,69,cffd97b66d9b8f3ed0f739550a24345dc34a6f3bbd6c272253dc3c5ee8376eec,reports/cffd97b66d9b8f3e.pdf
 61d2f8862fc8b704,PEP,PepsiCo,2026-08-14,Tüketim & diğer,NASDAQ / ABD,Tam rapor,12,12,59,61d2f8862fc8b70418f0a232d4228180885290775956052feced252115775a6a,reports/61d2f8862fc8b704.pdf

@@ -1344,6 +1344,321 @@
     "reasonEn": "The target depends on earnings and cash forecasts and a partial easing of the risk premium; confidence is low.",
     "reasonPage": 1
    }
+  },
+  "85f46ff744b101e7": {
+   "spot": {
+    "value": 28.15,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: PLAB), 23 Ekim 2026 kapanışı 28,15 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 34,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "34 USD\n12 aylık baz hedef, koşullu"
+   },
+   "dcf": {
+    "value": 45.8,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "45,8 USD\nuzun vadeli DCF"
+   }
+  },
+  "2358973764240d78": {
+   "spot": {
+    "value": 346.14,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AVGO), 14 Eylül 12:33 ET fiyatı 346,14 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 445,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "445 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 433,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "433 USD\nuzun vadeli DCF"
+   }
+  },
+  "0a5ddbf6b3e83784": {
+   "spot": {
+    "value": 361.99,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AVGO), 11 Eylül 16:00 ET kapanışı 361,99 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 445,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "445 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 433,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "433 USD\nuzun vadeli DCF"
+   }
+  },
+  "a5cf6057011725d7": {
+   "spot": {
+    "value": 294.75,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: LRCX), 1 Eylül 2026 seans öncesi 294,75 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 310,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "310 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 128,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "128 USD\nuzun vadeli DCF"
+   }
+  },
+  "1e929c89a3d3ad4e": {
+   "spot": {
+    "value": 176.06,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: KLAC), 31 Ağustos 2026 seans öncesi gösterge fiyat 176,06 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 190,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "190 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 109,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "109 USD\nuzun vadeli DCF"
+   }
+  },
+  "8be98ee83c29619f": {
+   "spot": {
+    "value": 461.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AMAT), 28 Ağustos 2026 kapanışı 461,67 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 555,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "555 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 222,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "222 USD\nuzun vadeli DCF"
+   }
+  },
+  "76614c2495ad935a": {
+   "spot": {
+    "value": 361.78,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: ADI), 28 Ağustos 2026 kapanışı 361,78 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 370,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "370 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 288,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "288 USD\nuzun vadeli DCF"
+   }
+  },
+  "acbde363a0426f41": {
+   "spot": {
+    "value": 282.11,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: ADP), 26 Ağustos 2026 son işlem 282,11 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 315.23,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "315,23 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 318.41,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "318,41 USD\nbugünkü DCF değeri"
+   }
+  },
+  "4e3e7ffbb8443517": {
+   "spot": {
+    "value": 371.95,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: ISRG), 25 Ağustos 2026 son işlem 371,95 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 410.46,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "410,46 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 376.57,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "376,57 USD\nbugünkü DCF değeri"
+   }
+  },
+  "b2c3af3cc393fd61": {
+   "spot": {
+    "value": 60.4,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: PYPL), 17 Ağustos 2026 12:04 EDT son işlem 60,40 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 96.8,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "96,80 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "4cbb3b7165be3beb": {
+   "spot": {
+    "value": 345.66,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: INTU), 14 Ağustos 2026 kapanışı 345,66 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 479.86,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "479,86 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "b0adacba9a56dda8": {
+   "spot": {
+    "value": 107.69,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: SBUX), 14 Ağustos 2026 kapanışı 107,69 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 96.15,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "96,15 USD\n12 aylık baz hedef (DCF)"
+   }
   }
  },
  "catalog": {
