@@ -17,10 +17,11 @@ def getiri(t,a,b):
     d,g=f;i=bisect.bisect_right(g,a)-1;j=bisect.bisect_left(g,b)
     return None if i<0 or j>=len(g) else d['s'][j][2]/d['s'][i][2]-1
 def calis():
-    K={r['id']:r for r in json.load(open('dist/catalog.json'))['reports']};U={};O=[]
-    for r in json.load(open('dist/data/market-reports.json')):U.setdefault((r['ticker'],r['date']),r)
+    K={r['id']:r for r in json.load(open('dist/catalog.json'))['reports']};U={};ILK={};O=[]
+    for r in json.load(open('dist/data/market-reports.json')):U.setdefault((r['ticker'],r['date']),r);ILK[r['ticker'],r['date']]=r   # ILK: aynı günün ilk sürümü
     for (t,g),r in U.items():
-        k=r['kpis'];h=(k.get('target') or {}).get('value');s=(k.get('spot') or {}).get('value');v=k['outlook']['value'];x=dict(id=r['id'],t=t,d=g,g=GR.get(v,v),v={})
+        k=r['kpis'];h=(k.get('target') or {}).get('value');s=(k.get('spot') or {}).get('value');v=ILK[t,g]['kpis']['outlook']['value']   # görüş sonradan değişirse karne ilk görüşü sayar
+        x=dict(id=r['id'],t=t,d=g,g=GR.get(v,v),v={})
         for m in(1,3,6,12):
             b=ay(g,m);p=getiri(t,g,b)
             if p is None:continue
