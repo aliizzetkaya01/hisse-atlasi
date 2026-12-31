@@ -103,4 +103,10 @@ assert.deepEqual([[1,2],[-1,-2],[1,-2],[1,NaN],[0,1]].map(direction),['up','down
  assert.equal(pick('net_margin','FY2025').value,5.32);assert.equal(pick('fcf_per_share','FY2025').value,3.81);assert.equal(pick('fcf_per_share','FY2025').unit,'USD / pay');
  assert.equal(pick('revenue_growth','FY2025').value,2.98);assert.equal(pick('revenue_growth','FY2021'),undefined);assert(!extra.some(r=>r.metric==='operating_margin'));
  assert(derive(fin).every(r=>Number.isFinite(r.value)&&r.calculated&&r.status.startsWith('hesaplandı')));}
+// Sayfaların yüklediği her modül, içeriğiyle eşleşen bir sürüm taşımalı (eski önbellekle karışmasın).
+{const {createHash}=await import('node:crypto'),sha=f=>createHash('sha256').update(fs.readFileSync('dist/'+f)).digest('hex').slice(0,10);
+ const deps=f=>[...read(f).matchAll(/from '\.\/([^']+)'/g)].flatMap(m=>[m[1],...deps(m[1])]);
+ for(const page of ['yurt-disi','yurt-ici','explore']){const h=read(page+'/index.html'),map=JSON.parse(h.match(/<script type="importmap">(.*?)<\/script>/)[1]).imports,entry=h.match(/type="module" src="\.\.\/([^?"]+)\?v=([^"]+)"/);
+  assert.equal(entry[2],sha(entry[1]),page);assert(h.indexOf('importmap')<h.indexOf('type="module"'));
+  for(const f of deps(entry[1]))assert.equal(map['../'+f],`../${f}?v=${sha(f)}`,page+' '+f);}}
 console.log('Market routing, archived values and reference observations validated.');

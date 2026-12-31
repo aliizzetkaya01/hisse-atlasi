@@ -113,7 +113,7 @@ function rateView(ref){
  view.innerHTML=card(groups.find(([,k])=>k===group)[0],note(caption)+plot(chart,unit,repo?'step':'bar')+
  (raw.length?tabular(head,raw.map(row=>row.map((v,i)=>i===row.length-1?href(v,sourceLabel()):esc(typeof v==='number'?n(v):v))),raw):''));
 }
-const read=async u=>{const r=await fetch(u);if(!r.ok)throw new Error('Load failed');return r.json()};
+const read=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error('Load failed');return r.json()};
 const buttons=()=>{document.documentElement.lang=lang; document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===lang)));};
 const nav=document.createElement('nav');
 nav.className='lab-tabs';nav.setAttribute('aria-label','Piyasa bölümleri / Market sections');
