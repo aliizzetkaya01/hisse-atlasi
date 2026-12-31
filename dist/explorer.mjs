@@ -56,8 +56,9 @@ function history(r){
 function renderReader(){
  const r=all.find(x=>x.id===s.id),box=$('#oku');if(!r||!box)return;
  const k=r.kpis,g=gap(r),charts=r.market==='BIST'?'../yurt-ici/':'../yurt-disi/';
- const cards=[[target(r),t('12 aylık hedef','12-month target')],[money(k.spot)??'—',t('rapor tarihindeki fiyat','price at report date')],[g==null?'—':pct(g),t('hedefin fiyata farkı','target versus price')],[tl(k.outlook?.value??'—'),t('görüş','view')]];
- const quotes=['target','spot','dcf'].filter(x=>k[x]?.quote).map(x=>`<li>${t('Kapak alıntısı','Cover quote')}: ${esc(k[x].quote.replace(/\s+/g,' '))}</li>`).join('');
+ const cards=[[target(r),t('12 aylık hedef','12-month target')+(k.target?.status==='olasılık ağırlıklı hedef'?' · '+t('olasılık ağırlıklı','probability-weighted'):'')],[money(k.spot)??'—',t('rapor tarihindeki fiyat','price at report date')],[g==null?'—':pct(g),t('hedefin fiyata farkı','target versus price')],[tl(k.outlook?.value??'—'),t('görüş','view')]];
+ const why=k.outlook?.reason?`<li>${t('Görüşün gerekçesi','Reason for the view')}: ${esc(t(k.outlook.reason,k.outlook.reasonEn))} (${t('sayfa','page')} ${k.outlook.reasonPage})</li>`:'';
+ const quotes=why+['target','spot','dcf'].filter(x=>k[x]?.quote).map(x=>`<li>${t('Kapak alıntısı','Cover quote')}: ${esc(k[x].quote.replace(/\s+/g,' '))}</li>`).join('');
  box.innerHTML=`<p class="eyebrow">${esc(r.ticker)} · ${r.date} · ${esc(r.market)}</p><h2><b>${esc(r.company)}:</b> ${esc(tl(r.sectorDetail??r.sector))}</h2>
  <div class="kpis" style="margin-block:16px">${cards.map(([v,l],i)=>`<div class="kpi text${i?'':' hi'}"><strong>${esc(v)}</strong><span>${l}</span></div>`).join('')}</div>
  <p class="lab-warn">${t('Bu değerler raporun kendi tarihine aittir; güncel fiyat veya güncel görüş değildir.','These values belong to the report date; they are not current prices or views.')}${k.dcf?.value!=null?' DCF: '+esc(money(k.dcf))+'.':''}</p>

@@ -1,6 +1,6 @@
 {
  "note": "Yayımlanmış PDF’ler değişmez. Bu dosya yalnız site dizinindeki okuma/etiket hatalarını düzeltir; her kapak değeri PDF alıntısıyla doğrulanır.",
- "reviewedAt": "2026-12-29",
+ "reviewedAt": "2026-12-31",
  "kpis": {
   "70240e85077b7823": {
    "target": {
@@ -91,6 +91,14 @@
     "status": "rapor değeri",
     "page": 1,
     "quote": "Uzun vadeli DCF 70,9 USD"
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Nötr",
+    "reason": "Baz DCF fiyatın altında; değerleme yöntemleri ortak sonuca yaklaşmıyor.",
+    "reasonEn": "The base DCF is below the price and the valuation methods do not converge.",
+    "reasonPage": 1
    }
   },
   "cc12e5e5bba911cf": {
@@ -116,6 +124,14 @@
     "status": "rapor değeri",
     "page": 1,
     "quote": "22 Ekim normal kapanış 44,46 USD"
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Nötr",
+    "reason": "Nominal potansiyel yüksek; ancak hedef, kâr ve nakit normalleşmesi ile pay tabanı güncellemesini bekliyor.",
+    "reasonEn": "The nominal upside is high, but the target still depends on profit and cash normalisation and an updated share count.",
+    "reasonPage": 30
    }
   },
   "a821bf54ecbb7129": {
@@ -1279,6 +1295,14 @@
     "status": "rapor değeri",
     "page": 1,
     "quote": "Uzun vade DCF 205,6 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Temkinli",
+    "reason": "DCF ile hedef arasındaki makas büyük; büyüme, nakit dönüşümü ve borç riskleri birlikte sınanmalı.",
+    "reasonEn": "The gap between DCF and target is wide; growth, cash conversion and debt risks need to be tested together.",
+    "reasonPage": 1
    }
   },
   "32aedf900f40ad64": {
@@ -1309,6 +1333,16 @@
     "value": "Sabit tut",
     "page": 1,
     "quote": "Görüş Sabit tut"
+   }
+  },
+  "1aa2a78dbe7b5d37": {
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: Temkinli",
+    "reason": "Hedef, kâr ve nakit tahminlerine ve risk priminin kısmen normalleşmesine bağlı; güven düşük.",
+    "reasonEn": "The target depends on earnings and cash forecasts and a partial easing of the risk premium; confidence is low.",
+    "reasonPage": 1
    }
   }
  },
@@ -3030,6 +3064,30 @@
     "correctionSource": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm",
     "definition": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): −5.745 / 15.540 mn USD. Yayımlanan PDF s.3 −%23,0 gösterir (Stock Analysis tanımı).",
     "formula": "Faaliyet marjı • US GAAP • SEC 8-K (FY2023 4. çeyrek açıklaması): −5.745 / 15.540 mn USD. Yayımlanan PDF s.3 −%23,0 gösterir (Stock Analysis tanımı)."
+   }
+  },
+  {
+   "reportId": "076bb905ae7363e8",
+   "period": "FY2023",
+   "metric": "capex_ppe",
+   "set": {
+    "definition": "CapEx • US GAAP • FY2023’te yatırım 0,590 maddi duran varlık + 0,083 maddi olmayan varlık alımıdır (SEC 10-K)."
+   }
+  },
+  {
+   "reportId": "076bb905ae7363e8",
+   "period": "FY2023",
+   "metric": "fcf_ppe",
+   "set": {
+    "definition": "FCF • US GAAP • CFO − yatırım harcaması; FY2023’te yatırım 0,590 maddi duran varlık + 0,083 maddi olmayan varlık alımıdır (SEC 10-K)."
+   }
+  },
+  {
+   "reportId": "076bb905ae7363e8",
+   "period": "FY2023",
+   "metric": "fcf_margin",
+   "set": {
+    "definition": "FCF / satış × 100; FY2023’te yatırım 0,590 maddi duran varlık + 0,083 maddi olmayan varlık alımıdır (SEC 10-K)."
    }
   }
  ]

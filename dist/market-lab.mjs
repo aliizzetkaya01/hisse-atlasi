@@ -63,11 +63,13 @@ function stockView(all){
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
  const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.status==='koşullu aralık')).map(k=>{
-  const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
+  const d=r.kpis[k],label={spot:t('Rapor spotu','Report spot'),target:r.kpis.target?.status==='olasılık ağırlıklı hedef'?t('12 aylık hedef','12-month target'):t('12 aylık baz hedef','12-month base target'),dcf:t('Stratejik DCF','Strategic DCF'),outlook:t('Görüş','View')}[k];
   const conditional=k==='dcf'&&d.status?.startsWith('koşullu');
   const fmt=typeof d.value==='string'?translate(d.value,lang):d.value==null?t('Kurulamadı','Not established'):n(d.value)+' '+(d.currency||'')+(conditional?t(' · koşullu',' · conditional'):k==='target'&&d.status&&d.status!=='rapor değeri'?' · '+translate(d.status,lang):'');
   return [label,fmt,r.date,'../'+r.file+(d.page?'#page='+d.page:''),d.value,d.currency||'',d.status||''];
  });
+ const why=r.kpis?.outlook;
+ if(why?.reason)selected.push([t('Görüşün gerekçesi','Reason for the view'),t(why.reason,why.reasonEn),r.date,'../'+r.file+'#page='+why.reasonPage,t(why.reason,why.reasonEn),'','']);
  const band=r.kpis?.target;
  if(Number.isFinite(band?.conditionalLow)&&Number.isFinite(band?.conditionalHigh)&&band.conditionalCurrency){
   const bounds=n(band.conditionalLow)+'–'+n(band.conditionalHigh);
