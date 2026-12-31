@@ -2112,6 +2112,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "04b9719087c187f5",
+      "ticker": "NFLX",
+      "company": "Netflix",
+      "date": "2026-08-12",
+      "sector": "İnternet & medya",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "NFLX_Gunluk_Hisse_Analizi_2026-08-12_rev1.pdf",
+      "bytes": 2313600,
+      "sha256": "04b9719087c187f586ad54cdc9292feb9cf6072fbc08cec884f4e9156e5b9f42",
+      "file": "reports/04b9719087c187f5.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "a3d55c7fb8097911",
       "ticker": "NFLX",
       "company": "Netflix",
@@ -2124,6 +2139,21 @@
       "bytes": 121080,
       "sha256": "a3d55c7fb80979114a8046c2f2841d3c507e1dbf8d3dc90be8bbe249e4ec34a3",
       "file": "reports/a3d55c7fb8097911.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "d7ec86aabb8d4fe7",
+      "ticker": "ADBE",
+      "company": "Adobe",
+      "date": "2026-08-11",
+      "sector": "Yazılım & güvenlik",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "ADBE_Gunluk_Hisse_Analizi_2026-08-11_rev1.pdf",
+      "bytes": 2358320,
+      "sha256": "d7ec86aabb8d4fe750fb29a196286440adfd25dcda3eb1af5d2a36f80e079ee3",
+      "file": "reports/d7ec86aabb8d4fe7.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2142,6 +2172,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "89e2b3b4edc122fa",
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "date": "2026-08-10",
+      "sector": "Tüketim & diğer",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "COST_Gunluk_Hisse_Analizi_2026-08-10_rev1.pdf",
+      "bytes": 2649303,
+      "sha256": "89e2b3b4edc122fa5b45c7eb81ec98fa218cf5a3f3c81e0c68fec4d5b5a2654e",
+      "file": "reports/89e2b3b4edc122fa.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "c0f2288fe1d4e0ea",
       "ticker": "COST",
       "company": "Costco Wholesale",
@@ -2154,6 +2199,22 @@
       "bytes": 135141,
       "sha256": "c0f2288fe1d4e0ead35d230d04a647e92b52f05ad33f1e3aba8ec846ad38fffc",
       "file": "reports/c0f2288fe1d4e0ea.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "ca9f758885430e1e",
+      "ticker": "CSCO",
+      "company": "Cisco Systems",
+      "date": "2026-08-09",
+      "sector": "Donanım & otomotiv",
+      "sectorDetail": "Ağ donanımı ve yazılımı",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "CSCO_Gunluk_Hisse_Analizi_2026-08-09_rev1.pdf",
+      "bytes": 2712998,
+      "sha256": "ca9f758885430e1ea8e214c5e839de97e4dc54fa9db01eb8909907490b621a90",
+      "file": "reports/ca9f758885430e1e.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2173,6 +2234,21 @@
       "sectorDetail": "Ağ donanımı ve yazılımı"
     },
     {
+      "id": "663305389d10ebbc",
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "date": "2026-08-08",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "QCOM_Gunluk_Hisse_Analizi_2026-08-08_rev1.pdf",
+      "bytes": 2775921,
+      "sha256": "663305389d10ebbcd1090d531fad91915c0ce94a73fd0381916fa3c0d24c6dda",
+      "file": "reports/663305389d10ebbc.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "22dffec3335690bf",
       "ticker": "QCOM",
       "company": "Qualcomm",
@@ -2185,6 +2261,21 @@
       "bytes": 136503,
       "sha256": "22dffec3335690bfade65c1145882b4ea8854e943d7095c6296026963c1e6232",
       "file": "reports/22dffec3335690bf.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "52483a59fafae50e",
+      "ticker": "APP",
+      "company": "AppLovin",
+      "date": "2026-08-07",
+      "sector": "İnternet & medya",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "APP_Gunluk_Hisse_Analizi_2026-08-07_rev1.pdf",
+      "bytes": 2852869,
+      "sha256": "52483a59fafae50e1f2f2ba861e62472184ac69c24049ffe765b6898c21dcb45",
+      "file": "reports/52483a59fafae50e.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2203,6 +2294,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "14a1e8fb1c205810",
+      "ticker": "MELI",
+      "company": "MercadoLibre",
+      "date": "2026-08-06",
+      "sector": "E-ticaret & seyahat",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MELI_Gunluk_Hisse_Analizi_2026-08-06_rev1.pdf",
+      "bytes": 2763063,
+      "sha256": "14a1e8fb1c205810354805e144dafb9b1a99101b5c30bafc53620efd01149dbf",
+      "file": "reports/14a1e8fb1c205810.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "e666e8b753d39e31",
       "ticker": "MELI",
       "company": "MercadoLibre",
@@ -2215,6 +2321,21 @@
       "bytes": 133168,
       "sha256": "e666e8b753d39e31dc977978b5c41127f42432d3f58d81776abb63d97f8ef56c",
       "file": "reports/e666e8b753d39e31.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "5b4449806450e2ad",
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "date": "2026-08-05",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AMD_Gunluk_Hisse_Analizi_2026-08-05_rev1.pdf",
+      "bytes": 2629380,
+      "sha256": "5b4449806450e2add789c53e7c58b04a1c97c6c6463d5d0fd1b7a8df21fa2517",
+      "file": "reports/5b4449806450e2ad.pdf",
       "origin": "Şirket araştırması"
     },
     {

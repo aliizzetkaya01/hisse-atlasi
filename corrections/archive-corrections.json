@@ -1855,6 +1855,216 @@
     "page": 1,
     "quote": "468 USD\n12 aylık baz hedef"
    }
+  },
+  "04b9719087c187f5": {
+   "spot": {
+    "value": 74.3,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: NFLX), 12 Ağustos 2026 seans içi 74,30 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 71.98,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "71,98 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 60.96,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "60,96 USD\nbugünkü DCF değeri"
+   }
+  },
+  "d7ec86aabb8d4fe7": {
+   "spot": {
+    "value": 272.96,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: ADBE), 10 Ağustos 2026 kapanışı 272,96 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 368,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "368 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 390.93,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "390,93 USD\nbugünkü DCF değeri"
+   }
+  },
+  "89e2b3b4edc122fa": {
+   "spot": {
+    "value": 948.82,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: COST), 10 Ağustos 2026 seans içi 948,82 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 887,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "887 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 466,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "466 USD\nbugünkü DCF değeri"
+   }
+  },
+  "ca9f758885430e1e": {
+   "spot": {
+    "value": 121.43,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: CSCO), 7 Ağustos 2026 kapanışı 121,43 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 97.52,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "97,52 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 86.91,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "86,91 USD\nbugünkü DCF değeri"
+   }
+  },
+  "663305389d10ebbc": {
+   "spot": {
+    "value": 167.86,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: QCOM), 7 Ağustos 2026 kapanışı 167,86 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 195,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "195 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 200,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "200 USD\nbugünkü DCF değeri"
+   }
+  },
+  "52483a59fafae50e": {
+   "spot": {
+    "value": 335.67,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: APP), 6 Ağustos 2026 kapanışı 335,67 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 431,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "431 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "14a1e8fb1c205810": {
+   "spot": {
+    "value": 1922.57,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: MELI), 5 Ağustos 2026 kapanışı 1.922,57 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 2097,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "2.097 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "5b4449806450e2ad": {
+   "spot": {
+    "value": 518.58,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AMD), 4 Ağustos 2026 kapanışı 518,58 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 327,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "327 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 308,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "308 USD\nbugünkü DCF değeri"
+   }
   }
  },
  "catalog": {
