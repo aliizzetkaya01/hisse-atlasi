@@ -2,8 +2,8 @@
  "hisse": "NFLX",
  "tarih": "2026-08-12",
  "ilk_id": "a3d55c7fb8097911",
- "rev_id": "04b9719087c187f5",
- "rev_sha256": "04b9719087c187f586ad54cdc9292feb9cf6072fbc08cec884f4e9156e5b9f42",
+ "rev_id": "f3426c7bc2412d80",
+ "rev_sha256": "f3426c7bc2412d809edbfeffeff30e5f5650ff4b4a39a46b54247d4f9625f0ca",
  "para": "USD",
  "birim": "mlr",
  "gorus": "Nötr",
@@ -74,7 +74,19 @@
    "mlr"
   ],
   "pay_s": 8,
-  "sonuc": "60,96"
+  "sonuc": "60,96",
+  "faktor": [
+   "0,9066",
+   "0,8220",
+   "0,7452",
+   "0,6756",
+   "0,6125",
+   "0,5553",
+   "0,5035",
+   "0,4565",
+   "0,4138",
+   "0,3752"
+  ]
  },
  "grid": {
   "s": 11,
@@ -268,6 +280,13 @@
    "20,62",
    "26,71",
    "29,50"
+  ],
+  "fcf_diger": [
+   "0,027",
+   null,
+   null,
+   null,
+   null
   ]
  },
  "yan": [
@@ -323,13 +342,18 @@
    "sonuc": "49,1"
   }
  ],
- "ilk": {},
+ "ilk": {
+  "sec.fcf_diger": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
  "olculemez": [
   "Kötümser ve iyimser değerin yıllık nakit akışı basılı değil"
  ],
  "not": null,
- "bulgu": [
-  "2021 serbest nakit akışı −0,159 mlr USD basılı; CFO − CapEx −0,132 veriyor. 0,027’lik fark şirketin kendi tanımından (diğer varlık alımları) geliyor ve rapor bunu yazmıyor. DCF ve hedef etkilenmiyor.",
-  "2021 free cash flow is printed as USD −0.159bn; CFO − CapEx gives −0.132bn. The 0.027 gap comes from the company’s own definition (other asset purchases), which the report does not state. The DCF and target are unaffected."
- ]
+ "rev": 2
 }

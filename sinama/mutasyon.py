@@ -15,6 +15,7 @@ def yollar(d):
     yield 'Hedef',('hedef',0)
     if d['dcf']:
         for i in range(len(d['dcf']['fcff'])):yield 'Nakit akışı',('dcf','fcff',i)
+        for i in range(len(d['dcf'].get('faktor',[]))):yield 'İskonto katsayısı',('dcf','faktor',i)
         for a in('wacc','g','sonuc'):yield 'DCF girdisi',('dcf',a)
         yield 'DCF girdisi',('dcf','pay',0)
         for i in range(len(d['dcf']['net'])):yield 'DCF girdisi',('dcf','net',i,0)

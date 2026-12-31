@@ -2,8 +2,8 @@
  "hisse": "SBUX",
  "tarih": "2026-08-15",
  "ilk_id": "3c953d4ab5078002",
- "rev_id": "b0adacba9a56dda8",
- "rev_sha256": "b0adacba9a56dda8dcfe07942248c476ad374c00577f68c7f44a49b84db7420b",
+ "rev_id": "5db70c7ac10fd236",
+ "rev_sha256": "5db70c7ac10fd236babbbd847d66efae97ab6a1f85e320033f3d9ff54351559c",
  "para": "USD",
  "birim": "mlr",
  "gorus": "Temkinli",
@@ -50,14 +50,14 @@
   "pv": [
    "4,61",
    "4,79",
-   "4,91",
+   "4,92",
    "4,99",
    "5,03",
-   "5,04",
-   "5,01",
-   "4,96",
-   "4,84",
-   "4,70"
+   "5,03",
+   "5,00",
+   "4,95",
+   "4,82",
+   "4,69"
   ],
   "wacc": "8,3",
   "g": "2,5",
@@ -78,7 +78,19 @@
    "mlr"
   ],
   "pay_s": 4,
-  "sonuc": "96,15"
+  "sonuc": "96,15",
+  "faktor": [
+   "0,9609",
+   "0,8873",
+   "0,8193",
+   "0,7565",
+   "0,6985",
+   "0,6450",
+   "0,5955",
+   "0,5499",
+   "0,5078",
+   "0,4688"
+  ]
  },
  "grid": {
   "s": 9,
@@ -276,14 +288,35 @@
   "sec.capex.1": "2,78",
   "yan.0.sonuc": "97,10",
   "grid.h.2": "85 90 86 103 112",
-  "emsal.5.m": "4,1"
+  "emsal.5.m": "4,1",
+  "dcf.pv": [
+   "4,61",
+   "4,79",
+   "4,91",
+   "4,99",
+   "5,03",
+   "5,04",
+   "5,01",
+   "4,96",
+   "4,84",
+   "4,70"
+  ],
+  "dcf.faktor": [
+   "0,9609",
+   "0,8873",
+   "0,8193",
+   "0,7565",
+   "0,6985",
+   "0,6450",
+   "0,5956",
+   "0,5499",
+   "0,5078",
+   "0,4689"
+  ]
  },
  "olculemez": [
   "Kötümser ve iyimser değerin yıllık nakit akışı basılı değil"
  ],
  "not": null,
- "bulgu": [
-  "Nakit tablosunda beş yılın bugünkü değeri 0,01–0,02 mlr USD fazla; satırlar 48,88, basılı toplam 48,84. Toplam doğru, 96,15 USD’lik hedef etkilenmiyor.",
-  "Five present values in the cash-flow table are USD 0.01–0.02bn too high; the rows add up to 48.88 against a printed 48.84. The total is right, so the USD 96.15 target is unaffected."
- ]
+ "rev": 2
 }

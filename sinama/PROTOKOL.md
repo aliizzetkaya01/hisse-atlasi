@@ -98,3 +98,11 @@ DCF testine yıl yıl bugünkü değer kontrolü eklendi. Borç satırı SEC ile
 
 Sonuç (31.12.2026, 28 kart eklendikten sonra): 36 raporda 288 testin 275'i geçti, 5'i kaldı, 8'i ölçülemedi. Açıklaması raporda yazmayan üç hata:
 AMZN ve SBUX nakit tablosundaki yıllık bugünkü değerler, NFLX 2021 serbest nakit akışının tanımı. Hiçbiri hedefi değiştirmiyor; PDF'ler olduğu gibi duruyor.
+
+Ek (31.12.2026, sonuçlar görüldükten sonra): AMZN düzeltilirken basılı iskonto katsayılarının hiç sınanmadığı fark edildi. DCF testine eklendi:
+katsayı 1/(1+WACC)^t ile hesaplanıp basılı hanesine yuvarlanır, son hanede en çok bir birim fark kabul edilir. Bu pay ilk denemede SKHY'nin
+küsuratla (1,1 birim) kalması üzerine "yuvarlanmış değerler arasında bir birim" diye netleştirildi. 36 raporun 22'sinde katsayı sütunu
+okunabildi. AVGO 04.08, BKNG, PEP ve SKHY'de bazı katsayılar son hanede bir birim farklı; bugünkü değerler doğru, düzeltme yapılmadı.
+AMZN'de asıl neden katsayının her yıl bir önceki yuvarlanmış katsayıdan türetilmesiydi; AMZN'yi katsayı değil bugünkü değer testi yakaladı.
+
+AMZN, SBUX ve NFLX kartları ikinci revizyona bağlandı. Yeni sonuç: 36 raporda 288 testin 278'i geçti, 2'si kaldı (MELI ve SKHY, raporda açıklamalı), 8'i ölçülemedi.

@@ -27,7 +27,7 @@ def kart(d,S):
     G+=[d['spot'],d['hedef']]
     s=d['senaryo'];G+=[(x,s['s']) for x in s['deger']+s['olasilik']+[s['agirlikli']]]
     c=d['dcf'];g=d['grid']
-    if c:G+=[(x,c['s']) for x in c['fcff']+c['pv']]+[(c['wacc'],0),(c['g'],0),(c['pay'][0],c['pay_s']),(c['sonuc'],0)]+[(x,c['net_s']) for x,_ in c['net']]
+    if c:G+=[(x,c['s']) for x in c['fcff']+c['pv']+c.get('faktor',[])]+[(c['wacc'],0),(c['g'],0),(c['pay'][0],c['pay_s']),(c['sonuc'],0)]+[(x,c['net_s']) for x,_ in c['net']]
     if g:G+=[(x,g['s']) for x in g['wacc']+g.get('g_basili',g['g'])+' '.join(g['h']).split()]
     for e in d['emsal'] or []:G+=[(x,e['s']) for x in e['v']]+[(e['m'],e.get('sm',e['s']))]
     if d['sec']:
@@ -61,6 +61,10 @@ def dcf(d,S):
         x=n(f)/(1+w)**(i+1-o)
         # basılı nakit akışının ve bugünkü değerin yuvarlama payları toplanır
         if abs(x-n(p))>(yari(p)+yari(f)/(1+w)**(i+1-o))*1.02:k.append(f'{i+1}. yıl bugünkü değer {tr(x,3)}, rapor {p}')
+    for i,q in enumerate(c.get('faktor',[])):
+        x=1/(1+w)**(i+1-o)
+        # basılı hanesine yuvarlanınca en çok bir birim fark kabul edilir
+        if abs(n(tr(x,len(q.split(',')[1])))-n(q))>2.04*yari(q):k.append(f'{i+1}. yıl iskonto katsayısı {tr(x,4)}, rapor {q}')
     x=deger(d);s=c['sonuc']
     if k:return KO,'; '.join(k[:3])
     return (OK if yakin(x,s,.005) else KO),f"yeniden hesap {tr(x)}, rapor {s}"
@@ -106,8 +110,8 @@ def mali(e):return int(e[:4])-(1 if e[5:]<'01-15' else 0)
 def yan(d,S):
     k=[];a=[];c=d['sec'] or {};m=len(d['yan'])
     for i,(o,x,f) in enumerate(zip(c.get('cfo',[]),c.get('capex',[]),c.get('fcf',[]))):
-        m+=1
-        if abs(n(o)-abs(n(x))-n(f))>(yari(o)+yari(x)+yari(f))*1.02:k.append(f"{c.get('yil',2021)+i} FCF: {o} − {x} = {tr(n(o)-abs(n(x)),3)}, rapor {f}");a.append(None)
+        m+=1;e=(c.get('fcf_diger') or [None]*9)[i]     # raporda basılı, şirket tanımına giren üçüncü kalem
+        if abs(n(o)-abs(n(x))-(n(e) if e else 0)-n(f))>(yari(o)+yari(x)+yari(f)+(yari(e) if e else 0))*1.02:k.append(f"{c.get('yil',2021)+i} FCF: {o} − {x} = {tr(n(o)-abs(n(x)),3)}, rapor {f}");a.append(None)
     for i,(g,f,q) in enumerate(zip(c.get('gelir',[]),c.get('faal',[]),c.get('marj',[]))):
         m+=1;x=n(f)/n(g)*100
         if abs(x-n(q))>(yari(q)+abs(x)*(yari(f)/max(abs(n(f)),1e-9)+yari(g)/n(g)))*1.02:k.append(f"{c.get('yil',2021)+i} faaliyet marjı: %{tr(x)}, rapor %{q}");a.append(None)
@@ -131,7 +135,7 @@ def calis(pdfbul):
     for f in sorted(glob.glob('sinama/kart/*.json')):
         d=json.load(open(f));p=pdfbul(d);S=sayfalar(p) if p else None
         r=[t(d,S) for t in TEST];i=ilkhal(d);q=[t(i,None) for t in TEST[1:]]
-        R.append(dict(t=d['hisse'],d=d['tarih'],ilk_id=d['ilk_id'],rev_id=d['rev_id'],g=d['gorus'],sp=n(d['spot'][0]),h=n(d['hedef'][0]),ilk_h=n(i['hedef'][0]),
+        R.append(dict(t=d['hisse'],d=d['tarih'],ilk_id=d['ilk_id'],rev_id=d['rev_id'],rev=d.get('rev',1),g=d['gorus'],sp=n(d['spot'][0]),h=n(d['hedef'][0]),ilk_h=n(i['hedef'][0]),
           alt=n(d['senaryo']['deger'][0]),ust=n(d['senaryo']['deger'][2]),test=[x[:2] for x in r],
           engel=any(x[0]==KO and not(len(x)>2 and x[2]) for x in r[:7]),ilk_kalan=[[AD[j+1],x[1]] for j,x in enumerate(q) if x[0]==KO],
           olculemez=d['olculemez'],nt=d['not'],bulgu=d.get('bulgu')))
@@ -139,7 +143,7 @@ def calis(pdfbul):
 if __name__=='__main__':
     P=os.environ.get('SINAMA_PDF')     # taslak PDF klasörü; yoksa yayımlanmış dosya
     def bul(d):
-        for p in ([f"{P}/{d['hisse']}_{d['tarih'][8:]}{d['tarih'][5:7]}2026_rev1.pdf"] if P else [])+[f"dist/reports/{d['rev_id']}.pdf"]:
+        for p in ([f"{P}/{d['hisse']}_{d['tarih'][8:]}{d['tarih'][5:7]}2026_rev{d.get('rev',1)}.pdf"] if P else [])+[f"dist/reports/{d['rev_id']}.pdf"]:
             if os.path.exists(p):return p
     R=calis(bul);json.dump(R,open(os.environ['SINAMA_CIKTI']+'/kart.json','w'),ensure_ascii=False)
     for r in R:
