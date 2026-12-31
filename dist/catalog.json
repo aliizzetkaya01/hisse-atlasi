@@ -1338,6 +1338,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "f662fa80b61562a9",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "date": "2026-11-18",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "NVDA_Gunluk_Hisse_Analizi_2026-11-18_rev2.pdf",
+      "bytes": 5567237,
+      "sha256": "f662fa80b61562a950e24e7b57e659354bff9040b8676a4340c4e1e135169bd3",
+      "file": "reports/f662fa80b61562a9.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "70b03b09e3ab5f79",
       "ticker": "NVDA",
       "company": "NVIDIA",
@@ -2385,6 +2400,21 @@
       "bytes": 177123,
       "sha256": "fb0fdcde7109cd4b7e1f04115e1e3435bf01bfc5b344e2d2da81ae15757f1327",
       "file": "reports/fb0fdcde7109cd4b.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "bd8e463e44f83042",
+      "ticker": "PYPL",
+      "company": "PayPal",
+      "date": "2026-09-27",
+      "sector": "Finansal teknoloji",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "PYPL_Gunluk_Hisse_Analizi_2026-09-27_rev2.pdf",
+      "bytes": 2290560,
+      "sha256": "bd8e463e44f83042d00139aa841ca4d0a210a766951bc972cc9595d2037ebd07",
+      "file": "reports/bd8e463e44f83042.pdf",
       "origin": "Şirket araştırması"
     },
     {

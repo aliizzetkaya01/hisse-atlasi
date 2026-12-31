@@ -4974,6 +4974,62 @@
     "page": 1,
     "quote": "233 USD\nbugünkü DCF"
    }
+  },
+  "f662fa80b61562a9": {
+   "spot": {
+    "value": 150.87,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot\n150,87 USD"
+   },
+   "target": {
+    "value": 245,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 ay baz hedef\n245,00 USD"
+   },
+   "dcf": {
+    "value": 184.5,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF\n184,50 USD"
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Araştırma görüşü\nTemkinli"
+   }
+  },
+  "bd8e463e44f83042": {
+   "spot": {
+    "value": 55.04,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot\n55,04 USD"
+   },
+   "target": {
+    "value": 70,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 ay baz hedef\n70,00 USD"
+   },
+   "dcf": {
+    "value": 97.2,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF\n97,20 USD"
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Araştırma görüşü\nNötr"
+   }
   }
  },
  "catalog": {
