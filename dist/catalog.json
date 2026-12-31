@@ -1,7 +1,23 @@
 {
   "title": "Hisse Atlası",
-  "catalogDate": "2026-12-30",
+  "catalogDate": "2026-12-31",
   "reports": [
+    {
+      "id": "95ba24afe5da3d80",
+      "ticker": "VST",
+      "company": "Vistra",
+      "date": "2026-12-30",
+      "sector": "Güç & altyapı",
+      "sectorDetail": "Elektrik üretimi & perakende",
+      "market": "NYSE / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "VST_Gunluk_Hisse_Analizi_2026-12-30_rev1.pdf",
+      "bytes": 10835826,
+      "sha256": "95ba24afe5da3d80bf82e02bce08cc8f24ee9de70b15bb30e9a2f82b9be524f8",
+      "file": "reports/95ba24afe5da3d80.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "58420fd1dcbdadd1",
       "ticker": "VST",

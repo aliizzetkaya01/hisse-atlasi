@@ -1,4 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
+95ba24afe5da3d80,VST,Vistra,2026-12-30,Güç & altyapı,NYSE / ABD,Tam rapor,10,10,32,95ba24afe5da3d80bf82e02bce08cc8f24ee9de70b15bb30e9a2f82b9be524f8,reports/95ba24afe5da3d80.pdf
 58420fd1dcbdadd1,VST,Vistra,2026-12-30,Güç & altyapı,NYSE / ABD,Tam rapor,10,10,32,58420fd1dcbdadd19505761e71a6fcf06c4f13e10d252f5057ec4698a54346cd,reports/58420fd1dcbdadd1.pdf
 f22f3282c6e1046a,MU,Micron Technology,2026-12-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,9,9,35,f22f3282c6e1046a8ef74c38111193ee67a054717510ae8bdd27e855ea0b8f0d,reports/f22f3282c6e1046a.pdf
 4a63f1c8880ab439,MU,Micron Technology,2026-12-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,9,9,35,4a63f1c8880ab439c038de8208a1e3bb39a2ddf853c88dce5091dd5ce50f727b,reports/4a63f1c8880ab439.pdf

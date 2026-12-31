@@ -1,4 +1,4 @@
-// VST 30.12.2026 raporu için yıllık seriler. Kaynak: SEC XBRL (data.sec.gov companyfacts, CIK 1692819; 31.12.2026'da okundu).
+// VST 30.12.2026 raporu ve revizyon 1 için yıllık seriler. Kaynak: SEC XBRL (data.sec.gov companyfacts, CIK 1692819; 31.12.2026'da okundu).
 // Kullanım: node scripts/add-vst-financials.mjs [companyfacts.json] — dosya verilirse aşağıdaki sayılar SEC verisiyle yeniden karşılaştırılır.
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -35,13 +35,15 @@ const derived={
 // Rapor sayfası ve değerin PDF'te (yuvarlanmış olarak) basılı olduğu yıllar; diğer satırlar yalnız SEC kaynağına dayanır.
 const printed={revenue:[3,[2025]],cfo:[5,years],capex_ppe:[5,years],net_income:[5,years]};
 const file='dist/data/financial-series.json', data=read(file);
-const r=read('dist/data/manifest.json').reports.find(z=>z.ticker==='VST'&&z.date==='2026-12-30');assert(r);
-const modelSha256=createHash('sha256').update(JSON.stringify({sec,filings})).digest('hex'), rows=[];
+const reports=read('dist/data/manifest.json').reports.filter(z=>z.ticker==='VST'&&z.date==='2026-12-30').sort((a,b)=>a.filename.length-b.filename.length);assert.equal(reports.length,2);
+const modelSha256=createHash('sha256').update(JSON.stringify({sec,filings})).digest('hex');
+for(const r of reports){
+const rows=[], rev1=r.filename.endsWith('_rev1.pdf');
 for(const metric of ['revenue','operating_income','net_income','eps_gaap','diluted_shares','cfo','capex_ppe','fcf_ppe','operating_margin','cfo_sales','cfo_ni']){
- const [label,unit]=data.metrics[metric], isDerived=metric in derived, [page,shown]=printed[metric]??[5,[]];
+ const [label,unit]=data.metrics[metric], isDerived=metric in derived, [page,shown]=metric==='eps_gaap'&&rev1?[3,[2025]]:printed[metric]??[5,[]]; // rev1 s.3 GAAP HBK 2,18 $ basar
  (isDerived?derived[metric][1]:v(metric)).forEach((value,i)=>{
   const y=years[i], inPdf=shown.includes(y);
-  const definition=label+' • US GAAP • SEC 10-K '+filings[y].accession+' • '+(isDerived?derived[metric][0]:'XBRL us-gaap:'+sec[metric][0])+(inPdf?'; raporda milyar $ olarak yuvarlanır':'; raporda basılı değildir');
+  const definition=label+' • US GAAP • SEC 10-K '+filings[y].accession+' • '+(isDerived?derived[metric][0]:'XBRL us-gaap:'+sec[metric][0])+(inPdf?metric==='eps_gaap'?'; raporda basılıdır':'; raporda milyar $ olarak yuvarlanır':'; raporda basılı değildir');
   rows.push({reportId:r.id,ticker:'VST',reportDate:r.date,period:'FY'+y,periodEnd:y+'-12-31',metric,label,unit,value,
    status:value===null?'N/M':inPdf?'rapor gerçekleşeni':'SEC 10-K',sourcePage:page,valueTextFound:inPdf,sourceLabel:isDerived?label:sec[metric][0],
    sourceValue:value===null?'N/M':String(value),pdfUrl:'https://aliizzetkaya01.github.io/hisse-atlasi/'+r.file+'#page='+page,
@@ -50,8 +52,9 @@ for(const metric of ['revenue','operating_income','net_income','eps_gaap','dilut
 }
 data.rows=[...rows,...data.rows.filter(o=>o.reportId!==r.id)];
 data.coverage=[{ticker:'VST',reportId:r.id,reportDate:r.date,periods:5,observations:rows.length},...data.coverage.filter(o=>o.reportId!==r.id)];
+console.log('VST',rows.length,r.file);
+}
 const remark=' VST rows were read from SEC XBRL company facts on 2026-12-31; each row links its 10-K.';
 if(!data.caveat.includes(remark))data.caveat+=remark;
 data.generatedAt=new Date().toISOString();
 fs.writeFileSync(file,JSON.stringify(data));
-console.log('VST',rows.length,r.file);
