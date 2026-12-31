@@ -9,6 +9,17 @@ const canon=JSON.parse(read('data/manifest.json')).reports;
 assert.equal(reports.length,canon.length);
 for(const {id,kpis,file} of reports){const r=canon.find(r=>r.id===id);assert.equal(r.file,file);assert.deepEqual(r.kpis,kpis);}
 assert.equal(ref.repo.at(-1)[1],36);
+{const {unpack}=await import('../dist/market-rates.mjs'),{FED,HAZINE,curveAt,latestAuctions}=await import('../dist/market-us.mjs');
+ const official=/^https:\/\/(www\.federalreserve\.gov|www\.newyorkfed\.org|home\.treasury\.gov|www\.treasurydirect\.gov)\//;
+ for(const [conf,file] of [[FED,'fed-rates'],[HAZINE,'us-treasuries']]){const d=unpack(JSON.parse(read(`data/${file}.json`))),S=d.seriler;
+  for(const [k,s] of Object.entries(S)){assert.match(s.kaynak,official,k);assert(s.rows.length&&s.rows.every(([x,v],i)=>x<=d.alindi&&Number.isFinite(v)&&(!i||x>s.rows[i-1][0])),k);}
+  const ids=conf.groups.flatMap(g=>g[1].map(r=>r[0]));assert.equal(new Set(ids).size,ids.length);
+  for(const id of [...ids,...conf.funds.list.map(r=>r[0]),...conf.presets.flatMap(p=>p[1])])assert(S[id],id);
+  assert(conf.presets.every(p=>p[1].includes(conf.ana)||p[0][0]==='Bonolar'||p[0][0]==='TIPS vadeleri'));
+  if(conf===FED)for(const [x,v] of S['hedef-ust'].rows){const lo=S['hedef-alt'].rows.findLast(r=>r[0]<=x)[1];assert(Math.abs(v-lo-.25)<1e-9,x);}
+  else{const c=curveAt(S,d.alindi);assert.equal(c.v.length,14);assert(c.v.every(Number.isFinite));const m=new Map(S.n2.rows);for(const [x,v] of S['f10-2'].rows)assert(Math.abs(new Map(S.n10.rows.slice(-1)).get(x)-m.get(x)-v||0)<.006);
+   const L=latestAuctions(d.ihaleler);assert.equal(L.length,18);for(const {a} of L){assert.match(a[8],official);assert(a[4]>1);}}
+ }}
 {const {easedPath,valueAt}=await import('../dist/market-rates.mjs'),S=JSON.parse(read('data/tcmb-rates.json')).seriler;
  assert.deepEqual(S.politika.rows.filter(r=>r[0]>=ref.repo[0][0]),ref.repo);
  for(const [k,s] of Object.entries(S)){assert(/^https:\/\/(www|evds3)\.tcmb\.gov\.tr\//.test(s.kaynak),k);assert(s.rows.length&&s.rows.every(([d,v],i)=>/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(v)&&(!i||d>s.rows[i-1][0])),k);}

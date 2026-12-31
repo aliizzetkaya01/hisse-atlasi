@@ -1,10 +1,12 @@
 import {getLanguage,saveLanguage,translate} from './i18n.mjs';
 import {createCompare} from './market-compare.mjs';
-import {createRates} from './market-rates.mjs';
+import {createRates,TCMB} from './market-rates.mjs';
+import {FED,HAZINE} from './market-us.mjs';
 const $=s=>document.querySelector(s), lab=$('.market-lab'), controls=$('#lab-controls'), view=$('#lab-view');
 const home=lab.dataset.market==='yurt-ici';
 const requestedTicker=new URLSearchParams(location.search).get('ticker')?.toUpperCase()||'';
-let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare='spot', rates=null, debt='government', cb='repo', year='all', isin='all';
+const sections=home?['bist','tahviller','tcmb']:['hisseler','fed','hazine'];
+let lang=getLanguage(), section=sections[0], ticker=requestedTicker, reportId='', range='12M', compare='spot', rates=null, debt='government', cb='repo', year='all', isin='all';
 const t=(tr,en)=>lang==='en'?en:tr;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=x=>Number.isFinite(x)?new Intl.NumberFormat(lang==='en'?'en-US':'tr-TR',{maximumFractionDigits:2}).format(x):'—';
@@ -114,28 +116,39 @@ function rateView(ref){
 const read=async u=>{const r=await fetch(u);if(!r.ok)throw new Error('Load failed');return r.json()};
 const buttons=()=>{document.documentElement.lang=lang; document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===lang)));};
 const nav=document.createElement('nav');
-nav.className='lab-tabs';nav.setAttribute('aria-label','Yurt içi bölümleri / Domestic sections');
-if(home)controls.before(nav);
-function navRender(){nav.innerHTML=[['bist',t('BIST hisseleri','BIST equities')],['tahviller',t('Devlet tahvilleri ve ÖSBA','Government and corporate debt')],['tcmb',t('TCMB repo ve menkul kıymetleri','CBRT repo and securities')]].map(([k,v])=>`<button type="button" aria-pressed="${section===k}" data-section="${k}">${v}</button>`).join('');}
-const sections=['bist','tahviller','tcmb'];
-function hashSection(){return sections.includes(location.hash.slice(1))?location.hash.slice(1):'bist';}
+nav.className='lab-tabs';nav.setAttribute('aria-label','Piyasa bölümleri / Market sections');
+controls.before(nav);
+function navRender(){nav.innerHTML=(home?[['bist',t('BIST hisseleri','BIST equities')],['tahviller',t('Devlet tahvilleri ve ÖSBA','Government and corporate debt')],['tcmb',t('TCMB repo ve menkul kıymetleri','CBRT repo and securities')]]:[['hisseler',t('NASDAQ ve NYSE hisseleri','NASDAQ and NYSE equities')],['fed',t('Fed faizleri','Fed rates')],['hazine',t('ABD Hazine kâğıtları','US Treasuries')]]).map(([k,v])=>`<button type="button" aria-pressed="${section===k}" data-section="${k}">${v}</button>`).join('');}
+function hashSection(){return sections.includes(location.hash.slice(1))?location.hash.slice(1):sections[0];}
 section=hashSection();buttons();
 try{
  const [all,ref,fin,cbrt]=await Promise.all([read('../data/market-reports.json'),home?read('../data/markets-reference.json'):null,read(home?'../data/bist-ratios.json':'../data/financial-series.json').catch(()=>null),home?read('../data/tcmb-rates.json').catch(()=>null):null]);
- if(cbrt)rates=createRates({data:cbrt,t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,exportsMap:panelExports});
+ if(cbrt)rates=createRates(TCMB,{data:cbrt,t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,exportsMap:panelExports});
  const compareChart=createCompare({home,data:fin?.rows||[],reports:all.filter(r=>(r.market==='BIST')===home),t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,translate,reportLabel,secOnly,exportsMap:panelExports});
  function renderFinancial(){compareChart.render($('#financial-workbench'),ticker);}
- function render(){buttons();if(home)navRender();if(!home||section==='bist'){stockView(all);{controls.insertAdjacentHTML('beforeend','<p>'+href('#financial-workbench',t('Finansal grafik karşılaştırmasına git','Jump to financial chart comparison'))+'</p>');view.insertAdjacentHTML(home?'afterbegin':'beforeend','<section id="financial-workbench"></section>');renderFinancial();}}else rateView(ref);}
+ // Fed ve Hazine verisi yalnız bölümü açılınca indirilir.
+ const US={fed:[FED,'fed-rates.json'],hazine:[HAZINE,'us-treasuries.json']},usRates={};
+ async function usView(){
+  const key=section,[conf,file]=US[key];controls.innerHTML='';
+  if(!usRates[key]){
+   view.innerHTML=`<p role="status">${t('Veri yükleniyor…','Loading data…')}</p>`;
+   try{const data=await read('../data/'+file);usRates[key]??=createRates(conf,{data,t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,exportsMap:panelExports});}
+   catch{if(section===key)view.innerHTML=note(t('Veri yüklenemedi. Sayfayı yenileyin.','Data could not load. Please refresh.'));return;}
+   if(section!==key)return;
+  }
+  view.innerHTML='<div></div>';usRates[key].render(view.firstChild);
+ }
+ function render(){buttons();navRender();if(!home&&US[section]){usView();return;}if(!home||section==='bist'){stockView(all);{controls.insertAdjacentHTML('beforeend','<p>'+href('#financial-workbench',t('Finansal grafik karşılaştırmasına git','Jump to financial chart comparison'))+'</p>');view.insertAdjacentHTML(home?'afterbegin':'beforeend','<section id="financial-workbench"></section>');renderFinancial();}}else rateView(ref);}
  render();
  document.addEventListener('click',event=>{
   const button=event.target.closest('button');if(!button)return;
   if(button.dataset.language){lang=button.dataset.language;saveLanguage(lang);render();}
-  if(home&&sections.includes(button.dataset.section)){section=button.dataset.section;history.replaceState(null,'','#'+section);year='all';isin='all';render();nav.querySelector('[data-section="'+section+'"]').focus();}
+  if(sections.includes(button.dataset.section)){section=button.dataset.section;history.replaceState(null,'','#'+section);year='all';isin='all';render();nav.querySelector('[data-section="'+section+'"]').focus();}
   if(button.hasAttribute('data-export')){
    const quote=v=>{let s=String(v??'');if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
    const selectedRows=panelExports.get(button.dataset.export)||exportRows;
    const u=URL.createObjectURL(new Blob(['\uFEFF'+selectedRows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
-   const a=document.createElement('a');a.href=u;a.download=(section==='bist'?ticker:section)+'-hisse-atlasi.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+   const a=document.createElement('a');a.href=u;a.download=(section===sections[0]?ticker:section)+'-hisse-atlasi.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
   }
  });
  controls.addEventListener('change',({target})=>{
@@ -152,5 +165,5 @@ try{
   }
   render();document.getElementById(target.id)?.focus();
  });
- window.addEventListener('hashchange',()=>{if(home){section=hashSection();year='all';isin='all';render();}});
+ window.addEventListener('hashchange',()=>{const next=hashSection();if(next===section)return;section=next;year='all';isin='all';render();});
 }catch{view.innerHTML=note(t('Veri yüklenemedi. Sayfayı yenileyin veya rapor arşivine dönün.','Data could not load. Refresh or return to the report archive.'))+href('../',t('Rapor arşivi','Report archive'));}
