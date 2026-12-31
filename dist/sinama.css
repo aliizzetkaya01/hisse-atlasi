@@ -3,7 +3,7 @@
 .sn-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:22px}.market-lab h3{font-size:19px;margin:22px 0 8px}
 .sn-h{position:relative}.sn-h svg{display:block;width:100%;height:auto;font-family:var(--narrow);overflow:visible}.sn-h text{font-size:14px;fill:var(--mute)}.sn-h text.k{fill:var(--ink);font-weight:bold}
 .sn-h rect.hit:hover{fill:var(--ink);fill-opacity:.07}
-.sn-tip{position:absolute;top:0;background:#fff;border:1px solid var(--ink);padding:6px 10px;font-size:14px;pointer-events:none;white-space:nowrap;z-index:5}
+.sn-tip{position:absolute;top:0;background:var(--bg);border:1px solid var(--ink);padding:6px 10px;font-size:14px;pointer-events:none;white-space:nowrap;z-index:5}
 .sn-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px 24px;margin:18px 0}.sn-k div{border-top:1px solid var(--ink);padding-top:8px}.sn-k b{display:block;font-size:26px;font-family:var(--narrow)}.sn-k span{font-size:14px;color:var(--mute)}.sn-k .tr,.sn-k .en{color:inherit}
 .sn-l{padding-left:20px;max-width:78ch}.sn-l li{margin-bottom:8px}.market-lab details{margin-top:18px}.market-lab summary{cursor:pointer;font-weight:bold;font-size:15px;margin-bottom:10px}
 #r-tablo{max-height:520px}#r-tablo td{vertical-align:top;min-width:105px}#r-tablo small{display:block;color:var(--mute);font-size:14px}

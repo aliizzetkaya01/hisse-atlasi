@@ -32,15 +32,15 @@ function plot(rows,unit,mode){
  const y=v=>top+hh-(v-min)/(max-min)*hh;
  const points=rows.map((v,i)=>Number.isFinite(v[1])?x(i)+','+y(v[1]):null);
  let drawing='';
- if(mode==='step'&&rows.length>1)drawing=`<path d="M ${points[0]} ${rows.slice(1).map((v,i)=>'H '+x(i+1)+' V '+y(v[1])).join(' ')}" fill="none" stroke="#db0011" stroke-width="3"/>`;
- if(mode==='line')drawing=points.map((p,i)=>p&&i&&points[i-1]?`<path d="M ${points[i-1]} L ${p}" stroke="#db0011" stroke-width="3"/>`:'').join('');
+ if(mode==='step'&&rows.length>1)drawing=`<path d="M ${points[0]} ${rows.slice(1).map((v,i)=>'H '+x(i+1)+' V '+y(v[1])).join(' ')}" fill="none" stroke="var(--s1)" stroke-width="3"/>`;
+ if(mode==='line')drawing=points.map((p,i)=>p&&i&&points[i-1]?`<path d="M ${points[i-1]} L ${p}" stroke="var(--s1)" stroke-width="3"/>`:'').join('');
  rows.forEach(([label,value],i)=>{
   if(!Number.isFinite(value))return;
   const cx=x(i), cy=y(value), bar=Math.min(64,ww/rows.length*.5), tip=esc(label+' · '+n(value)+' '+unit);
-  drawing+=mode==='bar'?`<rect x="${cx-bar/2}" y="${Math.min(cy,y(0))}" width="${bar}" height="${Math.abs(y(0)-cy)}" fill="${i===rows.length-1?'#db0011':'#8c8c8c'}"><title>${tip}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="5" fill="#db0011" stroke="#fff" stroke-width="1.5"><title>${tip}</title></circle>`;
+  drawing+=mode==='bar'?`<rect x="${cx-bar/2}" y="${Math.min(cy,y(0))}" width="${bar}" height="${Math.abs(y(0)-cy)}" fill="${i===rows.length-1?'var(--s1)':'var(--grey)'}"><title>${tip}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>${tip}</title></circle>`;
   if(!dateGrid&&rows.length<10||[0,rows.length-1].includes(i))drawing+=`<text x="${cx}" y="${cy-10}" text-anchor="middle" font-size="15">${esc(n(value))}</text><text x="${cx}" y="${H-23}" text-anchor="middle" font-size="14">${esc(label)}</text>`;
  });
- return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="15">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="#111"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="14">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="14">${esc(tick(max))}</text>${drawing}</svg></div>`;
+ return `<div class="lab-chart-wrap"><svg class="lab-plot" role="img" aria-label="${esc(t('Grafik; tam değerler aşağıdaki tabloda','Chart; exact values in the table below'))}" viewBox="0 0 ${W} ${H}" fill="currentColor"><text x="${l}" y="16" font-size="15">${esc(unit)}</text><path d="M${l},${top} V${H-b} H${W-r}" fill="none" stroke="var(--ink)"/><text x="${l-8}" y="${y(min)+4}" text-anchor="end" font-size="14">${esc(tick(min))}</text><text x="${l-8}" y="${y(max)+4}" text-anchor="end" font-size="14">${esc(tick(max))}</text>${drawing}</svg></div>`;
 }
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
 const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.revisionNo:r.type==='Karar özeti'?t(' · özet',' · summary'):'');

@@ -1,6 +1,6 @@
 // Finansal karşılaştırma: seçilen bütün göstergeler tek büyük grafikte, altında yıl yıl "ne oldu" tablosu.
 // Çizgi renkleri beyaz zeminde renk körlüğü denetiminden geçmiştir; sıra sabittir, renk göstergede kalır.
-const COLORS=['#db0011','#2a78b8','#c07a00','#00897b','#8a4fc4'];
+const COLORS=['var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--s5)'];  /* tonlar style.css'te, temaya göre */
 export const MAX_SERIES=COLORS.length;
 const SHORT={cfo:['CFO','CFO'],fcf_ppe:['FCF','FCF'],fcf_company:['Şirket FCF','Company FCF'],fcf_including_prepaid:['FCF (ön ödeme sonrası)','FCF after prepayments'],capex_ppe:['Yatırım harcaması','Capex'],revenue:['Gelir','Revenue'],net_income:['Net kâr','Net income'],operating_income:['Faaliyet kârı','Operating income'],cfo_sales:['CFO / gelir','CFO / revenue'],cfo_revenue:['CFO / gelir','CFO / revenue'],cfo_ni:['CFO / net kâr','CFO / net income'],cash_unrestricted:['Nakit','Cash'],debt_carrying:['Borç','Debt'],eps_gaap:['Hisse başı kâr (GAAP)','EPS (GAAP)'],eps_adjusted:['Hisse başı kâr (düzeltilmiş)','EPS (adjusted)'],diluted_shares:['Pay sayısı','Share count'],dcf:['Stratejik DCF','Strategic DCF'],spot:['Rapor günü fiyatı','Price at report'],target:['12 aylık hedef','12-month target'],
  revenue_growth:['Gelir büyümesi','Revenue growth'],net_margin:['Net kâr marjı','Net margin'],fcf_margin:['FCF marjı','FCF margin'],capex_sales:['Yatırım harcaması / gelir','Capex / revenue'],sbc_sales:['Hisse bazlı ödeme / gelir','Stock comp / revenue'],net_cash:['Net nakit (nakit − borç)','Net cash (cash − debt)'],fcf_per_share:['Pay başı FCF','FCF per share']};
@@ -114,14 +114,14 @@ export function createCompare({home,data,reports,t,getLang,n,esc,opt,select,href
   const all=p.series.flatMap(s=>s.points.map(x=>x.shown)).filter(Number.isFinite);
   const base=scale==='index'?[]:[0],ticks=niceTicks(Math.min(...all,...base),Math.max(...all,...base),main?6:3),lo=ticks[0],hi=ticks.at(-1);
   const ww=W-l-r,hh=H-top-b,step=ww/p.periods.length,x=per=>l+(p.periods.indexOf(per)+.5)*step,y=v=>top+hh-(v-lo)/(hi-lo)*hh;
-  let g=ticks.map(v=>`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="${v===0?'#111':'#e2e2e2'}"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" class="ax">${esc(val(v))}</text>`).join('');
+  let g=ticks.map(v=>`<line x1="${l}" x2="${W-r}" y1="${y(v)}" y2="${y(v)}" stroke="${v===0?'var(--ink)':'var(--grid)'}"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" class="ax">${esc(val(v))}</text>`).join('');
   const every=Math.ceil(p.periods.length*(p.dcf?84:52)/ww);
   g+=p.periods.map((per,i)=>(p.periods.length-1-i)%every?'':`<text x="${x(per)}" y="${H-10}" text-anchor="middle" class="ax">${esc(per)}</text>`).join('');
-  g+=`<line class="cross" y1="${top}" y2="${top+hh}" stroke="#111" stroke-dasharray="3 3" visibility="hidden"/>`;
+  g+=`<line class="cross" y1="${top}" y2="${top+hh}" stroke="var(--ink)" stroke-dasharray="3 3" visibility="hidden"/>`;
   for(const s of p.series){
    let d='',pen=false;
    for(const per of p.periods){const q=s.points.find(q=>q.period===per);if(!q)continue;if(q.shown==null){pen=false;continue;}d+=(pen?'L':'M')+x(per).toFixed(1)+' '+y(q.shown).toFixed(1);pen=true;}
-   g+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.5" stroke-linejoin="round"/>`+s.points.filter(q=>q.shown!=null).map(q=>`<circle cx="${x(q.period)}" cy="${y(q.shown)}" r="5" fill="${s.color}" stroke="#fff" stroke-width="2"/>`).join('');
+   g+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.5" stroke-linejoin="round"/>`+s.points.filter(q=>q.shown!=null).map(q=>`<circle cx="${x(q.period)}" cy="${y(q.shown)}" r="5" fill="${s.color}" stroke="var(--bg)" stroke-width="2"/>`).join('');
   }
   // Uç etiketleri çakışmasın diye aralarına en az 18 px konur.
   const tags=ends.map(e=>({...e,py:y(e.e.shown),at:y(e.e.shown)})).sort((a,b)=>a.py-b.py);

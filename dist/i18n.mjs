@@ -30,7 +30,7 @@ export const EN={
 'Arayüz dili; kaynak PDF, rapor metni ve kanıtlar özgün dilinde korunur.':'Interface language; source PDFs, report text and evidence remain in their original language.'
 };
 Object.assign(EN,{
- 'Sayfa':'Page','Arayüz dili':'Interface language',
+ 'Sayfa':'Page','Koyu tema':'Dark theme','Arayüz dili':'Interface language',
  'Ayrıntılı mali seri':'Detailed financial series are available for',
  'şirketin eşleşen raporlarında bulunur. Otomatik tablo adayları doğrulanmış mali seri gibi çizilmez. Kapak göstergeleri aşağıda ayrı gösterilir.':'companies’ matching reports. Candidate tables are not plotted as verified financial series. Cover metrics appear separately below.',
  'Yalnız gerçekleşmiş yıllık gözlemler; kaynak rapor':'Actual annual observations only; source report',

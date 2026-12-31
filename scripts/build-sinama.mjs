@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {bi,header,footer,labTabs,styles} from '../site-source/shell.mjs';
-const d=JSON.parse(fs.readFileSync('dist/data/sinama.json','utf8')),V=d.tarih.replaceAll('-','')+'-2';
+const d=JSON.parse(fs.readFileSync('dist/data/sinama.json','utf8')),V=d.tarih.replaceAll('-','')+'-3';
 const gun=s=>s.split('-').reverse().join('.'),pc=v=>'%'+Math.round(v*100),en=v=>Math.round(v*100)+'%';
 const nf=(v,k=2)=>v.toFixed(k).replace('.',',').replace('-','−');
 const kaldi=m=>m.testler.filter(t=>!t.gecti).length;

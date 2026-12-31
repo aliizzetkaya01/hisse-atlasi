@@ -5,7 +5,7 @@ const {reports}=JSON.parse(fs.readFileSync('dist/data/manifest.json','utf8'));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dataset=reports.map(({id,ticker,company,market,date,revision,filename,type,file,kpis,interactive})=>({id,ticker,company,market,date,revision,revisionNo:revisionNo({revision,filename}),type,file,kpis,interactive}));
 fs.writeFileSync('dist/data/market-reports.json',JSON.stringify(dataset));
-const V='20261231-4';
+const V='20261231-5';
 const pages=[
  ['yurt-disi','Yurt dışı hisseler:','fiyat, rapor değerleri ve finansal grafikler','International equities:','prices, report values and financial charts'],
  ['yurt-ici','Yurt içi piyasalar:','BIST hisseleri, tahviller ve TCMB verileri','Türkiye:','BIST equities, bonds and central bank data'],
