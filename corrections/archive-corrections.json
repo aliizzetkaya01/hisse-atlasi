@@ -1659,6 +1659,202 @@
     "page": 1,
     "quote": "96,15 USD\n12 aylık baz hedef (DCF)"
    }
+  },
+  "e6425466bbe5b325": {
+   "spot": {
+    "value": 392.23,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AVGO), 3 Ağustos 2026 kapanışı 392,23 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 320,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "320 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 296,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "296 USD\nbugünkü DCF değeri"
+   }
+  },
+  "fbca870e740bb7d8": {
+   "spot": {
+    "value": 200.75,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: NVDA), 31 Temmuz 2026 kapanışı 200,75 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 214,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "214 USD\n12 aylık baz hedef"
+   }
+  },
+  "b50591433b09e351": {
+   "spot": {
+    "value": 311.2,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: TSLA), 31 Temmuz 2026 kapanışı 311,20 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 158,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "158 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "c4a90c34e007673a": {
+   "spot": {
+    "value": 271.58,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AMZN), 31 Temmuz 2026 kapanışı 271,58 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 253,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "253 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 233,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "233 USD\nbugünkü DCF değeri"
+   }
+  },
+  "b834f9090718b92a": {
+   "spot": {
+    "value": 310.11,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: AAPL), 31 Temmuz 2026 açılış öncesi 310,11 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 266,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "266 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 181,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "181 USD\nbugünkü DCF değeri"
+   }
+  },
+  "149f9fe24f662b24": {
+   "spot": {
+    "value": 532.96,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: META), 30 Temmuz 2026 açılış öncesi 532,96 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 590,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "590 USD\n12 aylık baz hedef"
+   },
+   "dcf": {
+    "value": 577,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "577 USD\nbugünkü DCF değeri"
+   }
+  },
+  "2a63b4851a157c6d": {
+   "spot": {
+    "value": 333.71,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: GOOGL), 28 Temmuz 2026 kapanışı 333,71 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 302,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "302 USD\n12 aylık baz hedef (DCF)"
+   }
+  },
+  "777c44bd22c64ba7": {
+   "spot": {
+    "value": 399,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: MSFT), 28 Temmuz 2026 referans fiyatı 399 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: ILIMLI OLUMLU"
+   },
+   "target": {
+    "value": 468,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "468 USD\n12 aylık baz hedef"
+   }
   }
  },
  "catalog": {

@@ -2233,6 +2233,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "e6425466bbe5b325",
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "date": "2026-08-04",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AVGO_Gunluk_Hisse_Analizi_2026-08-04_rev1.pdf",
+      "bytes": 3843524,
+      "sha256": "e6425466bbe5b3255ab35326f7895048ef46981cc6af820e3af9196a4182f3e3",
+      "file": "reports/e6425466bbe5b325.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "d10ea715a3cbf283",
       "ticker": "AVGO",
       "company": "Broadcom",
@@ -2245,6 +2260,21 @@
       "bytes": 138411,
       "sha256": "d10ea715a3cbf2839541d5dea791ce80af11d0234502bf0c1294f7c0aa403572",
       "file": "reports/d10ea715a3cbf283.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "fbca870e740bb7d8",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "date": "2026-08-03",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "NVDA_Gunluk_Hisse_Analizi_2026-08-03_rev1.pdf",
+      "bytes": 3881531,
+      "sha256": "fbca870e740bb7d84c747d88a0884489b54026cc362ad8e93abcb2d6eea5e4d4",
+      "file": "reports/fbca870e740bb7d8.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2263,6 +2293,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "b50591433b09e351",
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "date": "2026-08-02",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "TSLA_Gunluk_Hisse_Analizi_2026-08-02_rev1.pdf",
+      "bytes": 3956272,
+      "sha256": "b50591433b09e351d199a50724886b1d79e382b68147ef9a348b2c6d56fb3bbe",
+      "file": "reports/b50591433b09e351.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "ee225b09cbd47a5a",
       "ticker": "TSLA",
       "company": "Tesla",
@@ -2275,6 +2320,21 @@
       "bytes": 141231,
       "sha256": "ee225b09cbd47a5a3ecf88d1a1f4917674fdf073c774fadcfe0ad53d661252ad",
       "file": "reports/ee225b09cbd47a5a.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "c4a90c34e007673a",
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "date": "2026-08-01",
+      "sector": "E-ticaret & seyahat",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AMZN_Gunluk_Hisse_Analizi_2026-08-01_rev1.pdf",
+      "bytes": 4243147,
+      "sha256": "c4a90c34e007673a8836031686c3661c4f9de214e362eb69cd12227b37a533a7",
+      "file": "reports/c4a90c34e007673a.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2293,6 +2353,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "b834f9090718b92a",
+      "ticker": "AAPL",
+      "company": "Apple",
+      "date": "2026-07-31",
+      "sector": "Donanım & otomotiv",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "AAPL_Gunluk_Hisse_Analizi_2026-07-31_rev1.pdf",
+      "bytes": 4628877,
+      "sha256": "b834f9090718b92a62c8241e0487de70d7afde531ce6f204bc7c61c13663095b",
+      "file": "reports/b834f9090718b92a.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "3c15efeb85a8d420",
       "ticker": "AAPL",
       "company": "Apple",
@@ -2305,6 +2380,21 @@
       "bytes": 142107,
       "sha256": "3c15efeb85a8d4200bd892abbd1d7768259c1a5338c7020d847002e73c363e96",
       "file": "reports/3c15efeb85a8d420.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "149f9fe24f662b24",
+      "ticker": "META",
+      "company": "Meta Platforms",
+      "date": "2026-07-30",
+      "sector": "İnternet & medya",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "META_Gunluk_Hisse_Analizi_2026-07-30_rev1.pdf",
+      "bytes": 4049789,
+      "sha256": "149f9fe24f662b2450b1d92458481081e4e40249ffeb6f688af5252c138efbaa",
+      "file": "reports/149f9fe24f662b24.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2323,6 +2413,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "2a63b4851a157c6d",
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "date": "2026-07-29",
+      "sector": "İnternet & medya",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "GOOGL_Gunluk_Hisse_Analizi_2026-07-29_rev1.pdf",
+      "bytes": 3099199,
+      "sha256": "2a63b4851a157c6da7561d1753ec213870f790e9e9ea6eca9f61534a7ece78e5",
+      "file": "reports/2a63b4851a157c6d.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "6c5348f18ae4fbae",
       "ticker": "GOOGL",
       "company": "Alphabet",
@@ -2335,6 +2440,21 @@
       "bytes": 113222,
       "sha256": "6c5348f18ae4fbaec9a57c9230f5c42596e0679b011fd5040b8981c62b621036",
       "file": "reports/6c5348f18ae4fbae.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "777c44bd22c64ba7",
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "date": "2026-07-29",
+      "sector": "Yazılım & güvenlik",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MSFT_Gunluk_Hisse_Analizi_2026-07-29_rev1.pdf",
+      "bytes": 2695111,
+      "sha256": "777c44bd22c64ba7a2f4347d71af1258b4be53c6f5ed7817bb9ce40f31bfa0f5",
+      "file": "reports/777c44bd22c64ba7.pdf",
       "origin": "Şirket araştırması"
     },
     {
