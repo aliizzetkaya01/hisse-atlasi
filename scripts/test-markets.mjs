@@ -9,6 +9,14 @@ const canon=JSON.parse(read('data/manifest.json')).reports;
 assert.equal(reports.length,canon.length);
 for(const {id,kpis,file} of reports){const r=canon.find(r=>r.id===id);assert.equal(r.file,file);assert.deepEqual(r.kpis,kpis);}
 assert.equal(ref.repo.at(-1)[1],36);
+{const {easedPath,valueAt}=await import('../dist/market-rates.mjs'),S=JSON.parse(read('data/tcmb-rates.json')).seriler;
+ assert.deepEqual(S.politika.rows.filter(r=>r[0]>=ref.repo[0][0]),ref.repo);
+ for(const [k,s] of Object.entries(S)){assert(/^https:\/\/(www|evds3)\.tcmb\.gov\.tr\//.test(s.kaynak),k);assert(s.rows.length&&s.rows.every(([d,v],i)=>/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(v)&&(!i||d>s.rows[i-1][0])),k);}
+ for(const [d,v] of S['gecelik-verme'].rows)assert(v>valueAt(S['gecelik-alma'],d));
+ for(const [d,v] of S['net-fonlama'].rows)assert(Math.abs(v-valueAt(S['toplam-fonlama'],d)+valueAt(S.sterilizasyon,d))<.03,d);
+ assert.equal(valueAt(S.politika,'2026-10-22'),37);assert.equal(valueAt(S.politika,'2026-10-23'),36);
+ assert.equal(valueAt({tur:'gunluk',rows:[['2026-01-01',5]]},'2026-02-01'),null);
+ assert.equal(easedPath([[0,10],[50,30]],100),'M0.0 10.0H50.0C63.0 10.0 63.0 30.0 76.0 30.0H100.0');}
 assert(ref.repo.every(([d,v],i)=>Number.isFinite(v)&&(!i||d>ref.repo[i-1][0])));
 for(const group of ['government','corporate','bills'])for(const [date,isin,rate,source] of ref[group]){
  assert.match(date,/^\d{4}-\d{2}-\d{2}$/);assert.match(isin,/^TR[A-Z0-9]{10}$/);

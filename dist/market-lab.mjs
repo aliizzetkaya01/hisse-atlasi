@@ -1,9 +1,10 @@
 import {getLanguage,saveLanguage,translate} from './i18n.mjs';
 import {createCompare} from './market-compare.mjs';
+import {createRates} from './market-rates.mjs';
 const $=s=>document.querySelector(s), lab=$('.market-lab'), controls=$('#lab-controls'), view=$('#lab-view');
 const home=lab.dataset.market==='yurt-ici';
 const requestedTicker=new URLSearchParams(location.search).get('ticker')?.toUpperCase()||'';
-let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare='spot', debt='government', cb='repo', year='all', isin='all';
+let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare='spot', rates=null, debt='government', cb='repo', year='all', isin='all';
 const t=(tr,en)=>lang==='en'?en:tr;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=x=>Number.isFinite(x)?new Intl.NumberFormat(lang==='en'?'en-US':'tr-TR',{maximumFractionDigits:2}).format(x):'—';
@@ -89,8 +90,13 @@ function stockView(all){
 const secOnly=r=>!!r.secSource&&!r.valueTextFound;
 function rateView(ref){
  const isDebt=section==='tahviller';
- const groups=isDebt?[[t('Devlet tahvilleri','Government bonds'),'government'],[t('Özel sektör borçlanma araçları','Corporate debt'),'corporate']]:[[t('Bir hafta repo faizi','One-week repo rate'),'repo'],[t('Likidite senedi ihaleleri','Liquidity bill auctions'),'bills']];
- const group=isDebt?debt:cb, rows=ref[group];
+ const groups=isDebt?[[t('Devlet tahvilleri','Government bonds'),'government'],[t('Özel sektör borçlanma araçları','Corporate debt'),'corporate']]:[[t('Faiz oranları ve fonlama','Interest rates and funding'),'repo'],[t('Likidite senedi ihaleleri','Liquidity bill auctions'),'bills']];
+ const group=isDebt?debt:cb;
+ if(group==='repo'&&rates){
+  controls.innerHTML=`<div class="lab-controls">${select('group',t('Veri serisi','Data series'),groups.map(([l,k])=>opt(k,l,group)).join(''))}</div>`;
+  view.innerHTML='<div></div>';rates.render(view.firstChild);return;
+ }
+ const rows=ref[group];
  const years=[...new Set(rows.map(q=>q[0].slice(0,4)))];
  const ids=group==='repo'?[]:[...new Set(rows.map(q=>q[1]))];
  controls.innerHTML=`<div class="lab-controls">${select('group',t('Veri serisi','Data series'),groups.map(([l,k])=>opt(k,l,group)).join(''))}${select('year',t('Yıl','Year'),opt('all',t('Tümü','All'),year)+years.map(y=>opt(y,y,year)).join(''))}${ids.length?select('isin','ISIN',opt('all',t('Tümü','All'),isin)+ids.map(y=>opt(y,y,isin)).join('')):''}</div>`;
@@ -115,7 +121,8 @@ const sections=['bist','tahviller','tcmb'];
 function hashSection(){return sections.includes(location.hash.slice(1))?location.hash.slice(1):'bist';}
 section=hashSection();buttons();
 try{
- const [all,ref,fin]=await Promise.all([read('../data/market-reports.json'),home?read('../data/markets-reference.json'):null,read(home?'../data/bist-ratios.json':'../data/financial-series.json').catch(()=>null)]);
+ const [all,ref,fin,cbrt]=await Promise.all([read('../data/market-reports.json'),home?read('../data/markets-reference.json'):null,read(home?'../data/bist-ratios.json':'../data/financial-series.json').catch(()=>null),home?read('../data/tcmb-rates.json').catch(()=>null):null]);
+ if(cbrt)rates=createRates({data:cbrt,t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,exportsMap:panelExports});
  const compareChart=createCompare({home,data:fin?.rows||[],reports:all.filter(r=>(r.market==='BIST')===home),t,getLang:()=>lang,n,esc,opt,select,href,note,tabular,translate,reportLabel,secOnly,exportsMap:panelExports});
  function renderFinancial(){compareChart.render($('#financial-workbench'),ticker);}
  function render(){buttons();if(home)navRender();if(!home||section==='bist'){stockView(all);{controls.insertAdjacentHTML('beforeend','<p>'+href('#financial-workbench',t('Finansal grafik karşılaştırmasına git','Jump to financial chart comparison'))+'</p>');view.insertAdjacentHTML(home?'afterbegin':'beforeend','<section id="financial-workbench"></section>');renderFinancial();}}else rateView(ref);}
