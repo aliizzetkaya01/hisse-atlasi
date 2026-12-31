@@ -5,7 +5,7 @@ import {getLanguage} from '../shared/i18n.mjs';
 import {financialSeries,tradingSymbol,widgetUrl} from './watch-utils.mjs';
 function ProviderFrame({ticker,range,compare=true}){
  const {lang}=useLocale();
- const symbol=compare?tradingSymbol(ticker):'TVC:DXY';
+ const symbol=compare?tradingSymbol(ticker):'CAPITALCOM:DXY';
  return localizeTree(<div className="atlas-provider">{ticker==='SKHY'&&compare&&<p>SKHY arşivi için Kore ana payı KRX:000660 gösterilir. Farklı kotasyon/GDR ile aynı fiyat ve para birimi serisi değildir.</p>}<iframe key={symbol+range+compare+lang} src={widgetUrl(symbol,range,compare,typeof location==='object'?location.href:'',lang)} title={compare?`${ticker} fiyatı ve DXY karşılaştırması`:'DXY — ayrı piyasa paneli'} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-popups allow-forms" allow="fullscreen"/><p><a href={'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol)} target="_blank" rel="noreferrer">Grafiği TradingView’de aç</a> · Piyasa grafiği/verisi: TradingView. Gecikme ve sembol kapsamı sağlayıcıya bağlıdır.</p></div>,lang);
 }
 export default function WatchCharts({reports,current,onReportChange}){

@@ -57,7 +57,7 @@ function stockView(all){
  if(!r){view.innerHTML=note(t('Rapor bulunamadı.','No report found.'));return;}
  reportId=r.id;
  controls.innerHTML=`<div class="lab-controls">${select('ticker',t('Hisse','Ticker'),choices.map(([k,v])=>opt(k,k+' · '+v,ticker)).join(''))}${select('report',t('Arşiv raporu','Archived report'),reports.map(q=>opt(q.id,reportLabel(q),reportId)).join(''))}${home?'':select('range',t('Grafik dönemi','Chart range'),[['1M','1 ay','1 month'],['3M','3 ay','3 months'],['12M','1 yıl','1 year'],['60M','5 yıl','5 years']].map(([id,a,b])=>opt(id,t(a,b),range)).join(''))+`<label><span>${t('Karşılaştırma','Compare with')}</span><select id="compare">${opt('yes','DXY',compare?'yes':'no')}${opt('no',t('Yalnız hisse','Stock only'),compare?'yes':'no')}</select></label>`}</div>`;
- const symbol=home?'BIST:'+ticker:marketSymbols[ticker]||'NASDAQ:'+ticker, benchmark=home?'BIST:XU100':'TVC:DXY';
+ const symbol=home?'BIST:'+ticker:marketSymbols[ticker]||'NASDAQ:'+ticker, benchmark=home?'BIST:XU100':'CAPITALCOM:DXY';
  const cfg={symbol,range,interval:'D',theme:'light',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:false,withdateranges:true,percentage:compare,compareSymbols:compare?[{symbol:benchmark,position:'SameScale'}]:[]};
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
@@ -82,6 +82,8 @@ function stockView(all){
  if(home)return;
  if(prev&&selectedFrame===frame){$('#market-frame').append(prev)}else{const f=document.createElement('iframe');f.className='lab-frame';f.title=t('Hisse fiyat grafiği','Stock price chart');f.src=frame;$('#market-frame').append(f);selectedFrame=frame;}
 }
+// Raporda basılı olmayan, yalnız SEC kaydına dayanan satır: PDF bağlantısı verilmez.
+const secOnly=r=>!!r.secSource&&!r.valueTextFound;
 function financialView(all,data){
  const area=$('#financial-workbench'), foreign=all.filter(r=>(r.market==='BIST')===home), byId=new Map(foreign.map(r=>[r.id,r]));
  const supported=data.filter(r=>byId.has(r.reportId));
@@ -101,8 +103,8 @@ function financialView(all,data){
   const unit=rows.normalized?(p.scale==='index'?t('Başlangıç = 100','Start = 100'):'%'):translate(rows.unit,lang);
   const field=(k,l,o)=>select('fin-'+p.id+'-'+k,l,o);
   const headings=[t('Dönem','Period'),t('Kaynak değeri','Source value'),t('Grafik değeri','Chart value'),t('Kaynak birimi','Source unit'),sourceLabel()];
-  const values=rows.rows.map((row,i)=>[esc(row.period),esc(n(row.value)),esc(n(rows.display[i][1])),esc(row.unit),href(row.pdfUrl,'PDF')+(row.correctionSource?' · '+href(row.correctionSource,t('SEC düzeltmesi','SEC correction')):'')]);
-  panelExports.set(String(p.id),[['ticker','metric','period','value','unit','chart_value','chart_unit','status','report_date','source'],...rows.rows.map((r,i)=>[symbol,metric,r.period,r.value,r.unit,rows.display[i][1],unit,r.status,r.reportDate,new URL(r.pdfUrl,location.href).href])]);
+  const values=rows.rows.map((row,i)=>[esc(row.period),esc(n(row.value)),esc(n(rows.display[i][1])),esc(row.unit),(secOnly(row)?'':href(row.pdfUrl,'PDF'))+(row.secSource?(secOnly(row)?'':' · ')+href(row.secSource,'SEC 10-K'):'')+(row.correctionSource?' · '+href(row.correctionSource,t('SEC düzeltmesi','SEC correction')):'')]);
+  panelExports.set(String(p.id),[['ticker','metric','period','value','unit','chart_value','chart_unit','status','report_date','source'],...rows.rows.map((r,i)=>[symbol,metric,r.period,r.value,r.unit,rows.display[i][1],unit,r.status,r.reportDate,new URL(secOnly(r)?r.secSource:r.pdfUrl,location.href).href])]);
   return `<section class="lab-card fin-card" data-panel="${p.id}"><div class="fin-title"><h3>${esc(symbol+' · '+translate(metrics.get(metric)||'',lang))}</h3><button type="button" class="lab-btn" data-remove="${p.id}" ${panels.length===1?'disabled':''}>${t('Grafiği kaldır','Remove chart')}</button></div>
   <div class="lab-controls">
   ${field('ticker',t('Hisse','Ticker'),opt('',t('Üstteki hisseyi izle','Follow selected ticker'),p.ticker)+names.map(([v,l])=>opt(v,v+' · '+l,p.ticker)).join(''))}

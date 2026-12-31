@@ -18,13 +18,15 @@ Fiyat ve hedefler tarihlidir; hedef/spot farkı gerçekleşmiş getiri değildir
 ## Grafikler ve DXY
 
 Veri laboratuvarındaki Grafikler ve DXY alanı seçilen hisseyi TradingView'in
-ücretsiz gömülü grafiğinde TVC:DXY ile karşılaştırır. Piyasa serileri sitede
+ücretsiz gömülü grafiğinde CAPITALCOM:DXY ile karşılaştırır. Piyasa serileri sitede
 yeniden dağıtılmaz; JSON/CSV arşiv ihracına dahil değildir. Sağlayıcının gecikme,
 sembol kapsamı ve kullanım şartları geçerlidir. Fiyat karşılaştırması yüzde
 ölçeğindedir; arşiv fiyatlarıyla aynı veri kesimi değildir.
 
 NVDA, SITM, OLED, MXL, CEVA, TSEM, ALGM, KLIC, COHU ve UCTT'nin eşleşen
-raporlarında yıllık gerçekleşen mali seriler bulunur. Kaynak birimi,
+raporlarında yıllık gerçekleşen mali seriler bulunur. VST serisi SEC XBRL
+kayıtlarından okunur (`scripts/add-vst-financials.mjs`) ve satırlar 10-K'ya
+bağlanır; raporda basılı olmayan satırlarda PDF bağlantısı gösterilmez. Kaynak birimi,
 başlangıç=100 ve ilk döneme göre değişim görünümleri; mali yıl filtreleri,
 PDF sayfa bağlantıları ve seçili veri indirme desteklenir. Sıfır/negatif
 seriler endekslenmez; N/M gözlemler boşluk olarak korunur. DXY ayrı panelde

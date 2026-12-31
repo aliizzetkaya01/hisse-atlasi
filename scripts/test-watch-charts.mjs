@@ -27,8 +27,8 @@ assert.equal(financialSeries([...sample,{...sample[0],period:'FY2024',value:-1}]
 assert.equal(financialSeries([...sample,{...sample[0],period:'FY2024',value:0}],{reportId:'test',metric:'m',mode:'change'}).allowed,false);
 assert.throws(()=>financialSeries([...sample,{...sample[0],unit:'TRY'}],{reportId:'test',metric:'m'}),/Mixed/);
 const url=new URL(widgetUrl('NASDAQ:NVDA','12M',true)),config=JSON.parse(decodeURIComponent(url.hash.slice(1)));
-assert.equal(url.origin,'https://www.tradingview-widget.com');assert.equal(config.compareSymbols[0].symbol,'TVC:DXY');assert.equal(config.percentage,true);
-assert.equal(JSON.parse(decodeURIComponent(new URL(widgetUrl('TVC:DXY','60M',false)).hash.slice(1))).compareSymbols.length,0);
+assert.equal(url.origin,'https://www.tradingview-widget.com');assert.equal(config.compareSymbols[0].symbol,'CAPITALCOM:DXY');assert.equal(config.percentage,true);
+assert.equal(JSON.parse(decodeURIComponent(new URL(widgetUrl('CAPITALCOM:DXY','60M',false)).hash.slice(1))).compareSymbols.length,0);
 assert.equal(tradingSymbol('MCD'),'NYSE:MCD');assert.equal(tradingSymbol('VST'),'NYSE:VST');assert.throws(()=>tradingSymbol('NVDA&token=secret'));
 for(const r of data.rows.filter(r=>r.ticker==='NVDA'&&r.metric==='fcf_ppe')){const c=data.rows.find(c=>c.reportId===id&&c.period===r.period&&c.metric==='cfo');assert(c.value>=r.value);}
 const build=JSON.parse(fs.readFileSync('dist/explore/data-app-build.json','utf8'));
