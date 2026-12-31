@@ -85,3 +85,16 @@ Aralık testi: 12. ay sonundaki fiyat kötümser ile iyimser değer arasında m�
 
 Not (31.12.2026): Bozma sınamasının ilk turunda (2.109 bozma, %74 yakalama) nakit akışı hatalarının yalnız %43'ü yakalandı.
 DCF testine yıl yıl bugünkü değer kontrolü eklendi. Borç satırı SEC ile karşılaştırılmaz (şirket tanımları farklı); yalnız birim hatası aranır.
+
+## 28 eski revizyon için ek kurallar (31.12.2026, sonuçlar hesaplanmadan önce)
+- Sekiz test ve sınırları değişmedi. Duyarlılık tablosu artık her boyutta olabilir; baz hücre, tablodaki WACC ve uç büyümeden bulunur.
+- Yıllık nakit akışı basılı değilse DCF ve Duyarlılık, hedefin formülü basılı değilse Hedef testi "ölçülemez" yazar; geçmiş sayılmaz.
+- Rapor hedefi yuvarladığını yazıyorsa karta adım girilir (5 veya 10 USD). Formül o adıma yuvarlanınca basılı hedefi vermelidir.
+- SEC testinde yıllar karttaki ilk mali yıldan başlar. Şirketin farklı tanımladığı satır (net CapEx, kira veya yazılım dahil CapEx) SEC ile karşılaştırılmaz, listeye yazılır.
+- Yan hesaplara dört kontrol eklendi: olasılık ağırlıklı hedef (en çok %0,1), her yıl için FCF = CFO − CapEx, her yıl için faaliyet marjı
+  (ikisinde de basamak payları toplanır) ve üç senaryonun fiyata farkı.
+- SEC farkını raporun kendisi yazıyorsa test "kaldı" görünür ama yayını engellemez.
+- Bulunan hata yayımlanmış PDF'te düzeltilmez; önce Ali İzzet KAYA'ya bildirilir.
+
+Sonuç (31.12.2026, 28 kart eklendikten sonra): 36 raporda 288 testin 275'i geçti, 5'i kaldı, 8'i ölçülemedi. Açıklaması raporda yazmayan üç hata:
+AMZN ve SBUX nakit tablosundaki yıllık bugünkü değerler, NFLX 2021 serbest nakit akışının tanımı. Hiçbiri hedefi değiştirmiyor; PDF'ler olduğu gibi duruyor.
