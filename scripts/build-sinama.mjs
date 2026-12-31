@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {bi,header,footer,labTabs,styles} from '../site-source/shell.mjs';
-const d=JSON.parse(fs.readFileSync('dist/data/sinama.json','utf8')),V=d.tarih.replaceAll('-','')+'-1';
+const d=JSON.parse(fs.readFileSync('dist/data/sinama.json','utf8')),V=d.tarih.replaceAll('-','')+'-2';
 const gun=s=>s.split('-').reverse().join('.'),pc=v=>'%'+Math.round(v*100),en=v=>Math.round(v*100)+'%';
 const nf=(v,k=2)=>v.toFixed(k).replace('.',',').replace('-','−');
 const kaldi=m=>m.testler.filter(t=>!t.gecti).length;
@@ -22,7 +22,14 @@ const body=`
 <h3>${bi('Görüşe göre bir yıllık getiri','One-year return by view')}</h3>
 <div class="lab-table"><table><thead><tr><th rowspan="2">${bi('Görüş','View')}</th><th colspan="3">${bi('Arşiv','Archive')}</th><th colspan="3">${bi('Kontrol','Control')}</th></tr><tr>${`<th class="num">${bi('Karar','Decisions')}</th><th class="num">${bi('Ortalama','Average')}</th><th class="num">${bi('Grubuna göre','Versus group')}</th>`.repeat(2)}</tr></thead><tbody>${gor}</tbody></table></div>
 <details><summary>${bi('Yıl yıl sonuçlar','Results by year')}</summary><div class="lab-table"><table><thead><tr><th rowspan="2">${bi('Dönem','Period')}</th><th colspan="4">${bi('Arşiv','Archive')}</th><th colspan="4">${bi('Kontrol','Control')}</th></tr><tr>${`<th class="num">${bi('Karar','Decisions')}</th><th class="num">${bi('Medyan hata','Median error')}</th><th class="num">${bi('Fiyat değişmezse','No change')}</th><th class="num">${bi('Sıra kor.','Rank corr.')}</th>`.repeat(2)}</tr></thead><tbody>${yil}</tbody></table></div></details></section>
-<section class="lab-card"><h2>${bi('Her rapora beş test','Five tests for every report')}</h2>
+<section class="lab-card"><h2>${bi('Hesap denetimi: rapor kendi içinde doğru mu?','Calculation audit: is the report right on its own terms?')}</h2>
+<p>${bi(`Raporun basılı sayılarını bir veri kartına aldık ve hesabı baştan kurduk. ${d.kart.length} raporla başladık; diğerleri revizyonlarıyla birlikte eklenecek. Bu testler hesabın doğruluğunu gösterir, tahminin tutacağını göstermez.`,`We put each report’s printed figures into a data card and rebuilt the calculation. We started with ${d.kart.length} reports; the rest will follow with their revisions. These tests show that the arithmetic is right, not that the forecast will come true.`)}</p>
+<div id="k-tablo" class="lab-table" tabindex="0"></div>
+<h3>${bi('Testler hatayı yakalıyor mu?','Do the tests catch errors?')}</h3><p id="k-mut-p"></p><details><summary>${bi('Sayı türüne göre','By type of figure')}</summary><div id="k-mut" class="lab-table"></div></details></section>
+<section class="lab-card"><h2>${bi('Karne: tahmin tuttu mu?','Scorecard: did the forecast work?')}</h2>
+<p>${bi('Her rapor 1, 3, 6 ve 12 ay sonunda ölçülür. İlk 12 aylık sonuçlar Temmuz 2027 sonunda gelir. Getiriye temettü dahildir.','Each report is measured after 1, 3, 6 and 12 months. The first 12-month results arrive at the end of July 2027. Returns include dividends.')}</p>
+<div id="k-karne" class="lab-table"></div><p class="lab-note">${bi('BIST raporları dışarıda. Raporlar birkaç aya sıkışık ve çoğu yarı iletken; bu kadar az gözlemden hüküm çıkmaz.','BIST reports are left out. The reports are bunched into a few months and most are semiconductors; this is too little to judge by.')}</p></section>
+<section class="lab-card"><h2>${bi('Her rapora beş piyasa testi','Five market tests for every report')}</h2>
 <p>${bi('Aynı günün revizyonlarından yalnız sonuncusu sayılır. “Kaldı” rapor yanlış demek değildir, elle bakılması gerekir. Son test için 12 ay dolmadı; bugünkü ara durumdur.','Only the last revision of a given day counts. “Failed” does not mean the report is wrong; it needs a manual look. For the last test, 12 months have not passed yet; it is today’s interim state.')}</p>
 <div id="r-ozet"></div><div class="lab-controls"><label>${bi('Şirket ara','Find a company')}<input id="r-ara" type="search" autocomplete="off"></label><label>${bi('Sonuç','Result')}<select id="r-suz"></select></label></div><p id="r-say" class="lab-note" role="status"></p><div id="r-tablo" class="lab-table report-list" tabindex="0"></div></section>
 <section class="lab-card"><h2>${bi('Risk ve histogram','Risk and histogram')}</h2>

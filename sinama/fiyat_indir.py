@@ -22,6 +22,6 @@ def al(a):
 if __name__=='__main__':
     import sec_indir
     R=json.load(open('dist/data/market-reports.json'))
-    L={r['ticker']:r['ticker']+('.IS' if r['market']=='BIST' else '') for r in R}|{t:t for t in sec_indir.CIK}|{'SPY':'SPY'}
+    L={r['ticker']:r['ticker']+('.IS' if r['market']=='BIST' else '') for r in R}|{t:t for t in sec_indir.CIK}|{t:t for t in 'SPY SOXX XLK IGV XLC XLY XLF XLP XLV ITA XLU'.split()}
     with ThreadPoolExecutor(3) as e:
         for k,m in e.map(al,L.items()):print(k,m,end=' | ')

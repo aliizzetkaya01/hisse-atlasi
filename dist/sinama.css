@@ -8,3 +8,6 @@
 .sn-l{padding-left:20px;max-width:78ch}.sn-l li{margin-bottom:8px}.market-lab details{margin-top:18px}.market-lab summary{cursor:pointer;font-weight:bold;font-size:15px;margin-bottom:10px}
 #r-tablo{max-height:520px}#r-tablo td{vertical-align:top;min-width:105px}#r-tablo small{display:block;color:var(--mute);font-size:14px}
 @media(max-width:760px){.sn-two{grid-template-columns:minmax(0,1fr)}}
+#k-tablo th,#k-tablo td{white-space:normal;vertical-align:top}#k-tablo small{display:block;color:var(--mute);font-size:14px}#k-tablo td.w{min-width:250px}
+.lab-table th.c,.lab-table td.c{text-align:center}
+#k-tablo th small{white-space:nowrap}#k-tablo td.num{min-width:180px}

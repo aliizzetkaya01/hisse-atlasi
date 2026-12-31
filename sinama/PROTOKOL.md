@@ -58,3 +58,30 @@ Son 3 yılın günlük getirileri (temettü dahil): yıllık oynaklık, 1 günl�
   Geçen ve kalan testler düzeltmeden sonra da aynı.
 - Spot testinin bandına rapor günü ve ondan önceki 5 seans girer.
 - 12 aylık risk dağılımında günlük logaritmik getirilerin ortalaması sıfıra çekilir; dağılımın ortası yaklaşık sıfırdır.
+
+# Hesap denetimi (31.12.2026, 8 raporluk deneme)
+
+Her rapora bir veri kartı: `sinama/kart/<HİSSE>_<tarih>.json`. Kart yalnız raporda basılı sayıları, basıldıkları gibi ve sayfasıyla tutar.
+Raporda basılı olmayan değer "olculemez" listesine yazılır; tahmin edilmez. Kartta ilk ve son hedef birlikte durur, ikisi ayrı ölçülür.
+
+## Sekiz hesap testi
+1. **Kart:** karttaki her sayı PDF'in gösterilen sayfasında aynen geçer.
+2. **Hedef:** hedef, raporun kendi formülünden çıkar (sapma en çok %0,5).
+3. **DCF:** basılı nakit akışı, iskonto, uç büyüme, net borç ve paydan hisse değeri çıkar (en çok %0,5).
+4. **Duyarlılık:** baz hücre baz DCF'ye, bütün hücreler yeniden hesaba uyar (en çok 1 birim veya %1).
+5. **Emsal:** basılı medyanlar basılı emsallerin medyanıdır (son basamağın yarısı kadar yuvarlama payı).
+6. **SEC:** beş yıllık gelir, kâr ve nakit rakamları rapor gününe kadar SEC'e verilmiş bir değerle tutar (en çok %1 veya son basamağın yarısı).
+   Yan yana iki yıl arasında 50 kattan büyük fark birim hatası sayılır.
+7. **Yan hesaplar:** metindeki oran ve köprüler (en çok %1 veya son basamağın yarısı).
+8. **Görüş:** rapor testindeki görüş–hedef uyumu.
+
+Yayın kuralı: hesap testinden kalan rapor, nedeni raporda açıklanmadıkça yayınlanmaz. Tahmin testleri yayını engellemez.
+**Testlerin sınanması:** aynı testler ilk raporun rakamlarıyla da çalışır; elle bulunan hataları yakalamazsa test yetersizdir.
+
+# Karne
+Her rapor 1, 3, 6 ve 12 ay sonunda ölçülür (ilk işlem günü): fiyat değişimi, S&P 500 fonuna ve sektör fonuna göre fark, hedef yönü.
+Vadesi gelmeyen boş kalır. BIST raporlarında ABD fonlarıyla karşılaştırma yapılmaz. Aynı günün son revizyonu bir kez sayılır.
+Aralık testi: 12. ay sonundaki fiyat kötümser ile iyimser değer arasında mı; o güne kadar yalnız ara durum gösterilir.
+
+Not (31.12.2026): Bozma sınamasının ilk turunda (2.109 bozma, %74 yakalama) nakit akışı hatalarının yalnız %43'ü yakalandı.
+DCF testine yıl yıl bugünkü değer kontrolü eklendi. Borç satırı SEC ile karşılaştırılmaz (şirket tanımları farklı); yalnız birim hatası aranır.
