@@ -40,3 +40,21 @@ Eksik veri "kaldı" değil "ölçülemez" sayılır.
 ## Risk
 Son 3 yılın günlük getirileri (temettü dahil): yıllık oynaklık, 1 günlük %95 riske maruz değer ve beklenen kayıp, en büyük düşüş, SPY'ye beta.
 12 aylık dağılım: 21 günlük bloklarla 5.000 yeniden örnekleme (tohum 42); ortalama getiri sıfıra çekilir, yani geçmiş yükseliş geleceğe taşınmaz.
+
+## Notlar (31.12.2026, sonuçlar hesaplanmadan önce)
+- Çarpan yöntemleri motorun `anchor_from_history` işleviyle kurulur: şirketin son 12 aylık kârı ve satışı × kendi geçmiş çarpanı.
+  Geçmişe ait analist tahmini elde olmadığı için ileri kâr kullanılmaz.
+- Bütün şirketlerde sektör "genel"; çevrim düzeltmesi yok.
+- Gelir büyümesi negatifse kötümser çarpanı 1,3, iyimser 0,5 olur (sıra bozulmasın diye).
+- Yatırım harcaması veya hisse bazlı ödeme verisi yoksa DCF kurulmaz; başlangıç nakdi negatifse yine kurulmaz.
+- Son 400 günde hiç borç etiketi yoksa şirket borçsuz sayılır; önceden varsa ve son bilançoda yoksa firma değeri yöntemleri atlanır.
+- 2025 kararının sonucu 30.12.2026 kapanışıyla ölçülür (31.12 seansı bitmedi).
+- WBA (Walgreens) borsadan çıktı, fiyatı bulunamadı; kontrol grubunda "ölçülemeyen" olarak yazılır. Kötü giden bir hissenin eksikliği sonucu iyimser etkiler.
+
+## Düzeltme (31.12.2026, ilk sonuçtan sonra)
+- İlk çalıştırmada MCD, SYNA, UCTT ve TER'in bazı pay sayıları SEC dosyasında bin veya milyon biriminde çıktı ve hedefler anlamsızlaştı.
+  Kural: pay başına satış 10.000 USD'yi aşıyorsa pay sayısı 1.000 ile çarpılır. Fiyata ve sonuca bakmaz; başka varsayım değişmedi.
+- İlk sonuç (kayıt için): arşiv 373 karar, medyan hata %40, yön %51, sıra korelasyonu −0,08; kontrol 113 karar, %27, %46, 0,04.
+  Geçen ve kalan testler düzeltmeden sonra da aynı.
+- Spot testinin bandına rapor günü ve ondan önceki 5 seans girer.
+- 12 aylık risk dağılımında günlük logaritmik getirilerin ortalaması sıfıra çekilir; dağılımın ortası yaklaşık sıfırdır.

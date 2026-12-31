@@ -146,3 +146,7 @@ Geçmiş raporlar yayın için yeniden finansal denetime tabi tutulmamıştır.
 
 Resmî kurulum açıklaması:
 https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+## Yöntem sınaması
+
+`sinama/` motorun geçmiş testini, her rapora beş testi ve risk ölçümünü üretir; kurallar `sinama/PROTOKOL.md` dosyasında. Tek komut: `SINAMA_MOTOR=<motor deposu>/engine bash sinama/calistir.sh`. Motor deposu özeldir; sonuçlar `dist/data/sinama.json` içindedir.
