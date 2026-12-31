@@ -2065,6 +2065,223 @@
     "page": 1,
     "quote": "308 USD\nbugünkü DCF değeri"
    }
+  },
+  "f16bfec1b6509829": {
+   "spot": {
+    "value": 146.25,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: GILD), 24 Ağustos 2026 seans içi 146,25 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 183.58,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "183,58 USD\n12 aylık baz hedef (DCF);"
+   },
+   "dcf": {
+    "value": 171.57,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "171,57 USD\nbugünkü DCF değeri"
+   }
+  },
+  "a22188bd819964cc": {
+   "spot": {
+    "value": 26.85,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: CMCSA), 21 Ağustos 2026 kapanışı 26,85 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 46.94,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "46,94 USD\n12 aylık baz hedef (DCF);"
+   },
+   "dcf": {
+    "value": 43.66,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "43,66 USD\nbugünkü DCF değeri"
+   }
+  },
+  "3a527111ed1f3018": {
+   "spot": {
+    "value": 357.87,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: PANW), 21 Ağustos 2026 kapanışı 357,87 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 153.67,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "153,67 USD\n12 aylık baz hedef (DCF);"
+   },
+   "dcf": {
+    "value": 140.85,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "140,85 USD\nbugünkü DCF değeri"
+   }
+  },
+  "70b90eb1ba4e44e4": {
+   "spot": {
+    "value": 265.6,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: TXN), 20 Ağustos 2026 kapanışı 265,60 USD."
+   },
+   "outlook": {
+    "value": "Temkinli",
+    "page": 1,
+    "quote": "Görüş: TEMKİNLİ"
+   },
+   "target": {
+    "value": 176,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "176 USD\n12 aylık baz hedef; DCF %70,"
+   },
+   "dcf": {
+    "value": 131,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "131 USD\nbugünkü DCF değeri"
+   }
+  },
+  "6229dbee95908972": {
+   "spot": {
+    "value": 157.78,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: SKHY), 19 Ağustos 2026 seans içi 157,78 USD."
+   },
+   "outlook": {
+    "value": "Olumlu",
+    "page": 1,
+    "quote": "Görüş: OLUMLU"
+   },
+   "target": {
+    "value": 211.82,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "211,82 USD\n12 aylık baz hedef (DCF);"
+   }
+  },
+  "aa763a3e02e7996d": {
+   "spot": {
+    "value": 939.99,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: MU), 18 Ağustos 2026 seans içi 939,99 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 1035,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "1.035 USD\n12 aylık baz hedef; ağırlıklı"
+   },
+   "dcf": {
+    "value": 709.6,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "709,60 USD\nbugünkü DCF değeri"
+   }
+  },
+  "f527521ae6c70664": {
+   "spot": {
+    "value": 213.34,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: BKNG), 13 Ağustos 2026 kapanışı 213,34 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 225.23,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "225,23 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 221.14,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "221,14 USD\nbugünkü DCF değeri"
+   }
+  },
+  "4f9f81941396850e": {
+   "spot": {
+    "value": 140.62,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "(NASDAQ: PEP), 13 Ağustos 2026 kapanışı 140,62 USD."
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Görüş: NÖTR"
+   },
+   "target": {
+    "value": 158.33,
+    "currency": "USD",
+    "status": "DCF temelli 12A baz hedef",
+    "page": 1,
+    "quote": "158,33 USD\n12 aylık baz hedef (DCF),"
+   },
+   "dcf": {
+    "value": 157.07,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "157,07 USD\nbugünkü DCF değeri"
+   }
   }
  },
  "catalog": {

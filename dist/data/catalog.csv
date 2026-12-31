@@ -123,11 +123,17 @@ acbde363a0426f41,ADP,Automatic Data Processing,2026-08-26,Yazılım & güvenlik,
 b28aec31448b198b,ADP,Automatic Data Processing,2026-08-26,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,14,14,50,b28aec31448b198bc09ebe195df94aa027a51f2435de5a6a4806b0c30c8ed824,reports/b28aec31448b198b.pdf
 4e3e7ffbb8443517,ISRG,Intuitive Surgical,2026-08-25,Sağlık,NASDAQ / ABD,Tam rapor,17,17,79,4e3e7ffbb8443517faee4a7f0ec133c496ea23428e3487b65e2de16b9c6ef047,reports/4e3e7ffbb8443517.pdf
 482ab148a56f22fe,ISRG,Intuitive Surgical,2026-08-25,Sağlık,NASDAQ / ABD,Tam rapor,14,14,66,482ab148a56f22fe573352445b7fcf2d847eff17ad426403b61af7938b44175b,reports/482ab148a56f22fe.pdf
+f16bfec1b6509829,GILD,Gilead Sciences,2026-08-24,Sağlık,NASDAQ / ABD,Tam rapor,16,16,66,f16bfec1b65098297a02977f90c2ffdec2b19e750b9fdee1690cfa5dcc9adfd8,reports/f16bfec1b6509829.pdf
 1ce0f5973dd5495d,GILD,Gilead Sciences,2026-08-24,Sağlık,NASDAQ / ABD,Tam rapor,12,12,59,1ce0f5973dd5495d5dc52e19b845d6907e85a8c2d788572befe19fa9b536bcdc,reports/1ce0f5973dd5495d.pdf
+a22188bd819964cc,CMCSA,Comcast,2026-08-23,İnternet & medya,NASDAQ / ABD,Tam rapor,15,15,60,a22188bd819964ccb9f98c884a89d05afd8b55d0c012a0f2630726880b8e39f1,reports/a22188bd819964cc.pdf
 3e828e01f83f9061,CMCSA,Comcast,2026-08-23,İnternet & medya,NASDAQ / ABD,Tam rapor,11,11,47,3e828e01f83f90618c1a851829f46aa99b0f0dcdf2cbe5294985e9961b325659,reports/3e828e01f83f9061.pdf
+3a527111ed1f3018,PANW,Palo Alto Networks,2026-08-22,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,18,18,84,3a527111ed1f3018e7e74474c44465651dcb5064cff3ff6d00d20ffab2d27870,reports/3a527111ed1f3018.pdf
 6dfdf1d6b753e247,PANW,Palo Alto Networks,2026-08-22,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,15,15,95,6dfdf1d6b753e24762a18e071005d506069ba646e8a63f79dc71d869671b8409,reports/6dfdf1d6b753e247.pdf
+70b90eb1ba4e44e4,TXN,Texas Instruments,2026-08-21,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,68,70b90eb1ba4e44e439f9971d39dff92c53d9a3e7a00498b45069fcb745c0fb3f,reports/70b90eb1ba4e44e4.pdf
 c58ec32673ab14f5,TXN,Texas Instruments,2026-08-21,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,49,c58ec32673ab14f55e5cf92be0523c95bc26a57fe2d59080f207154f0033b6fe,reports/c58ec32673ab14f5.pdf
+6229dbee95908972,SKHY,SK hynix,2026-08-19,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,16,16,89,6229dbee959089729a3991d21b48b4c6ec5406e5a8e84a25488bcde7e5826204,reports/6229dbee95908972.pdf
 2c96f48847e82881,SKHY,SK hynix,2026-08-19,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,78,2c96f48847e82881a8cf3960017c910e74e4c0009b2a3e0654c50657a84abab1,reports/2c96f48847e82881.pdf
+aa763a3e02e7996d,MU,Micron Technology,2026-08-18,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,16,16,82,aa763a3e02e7996d6d36ff401440b17f82508e5e58a1019162cccb76ae410060,reports/aa763a3e02e7996d.pdf
 ee9cd1f3be47b98c,MU,Micron Technology,2026-08-18,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,14,14,65,ee9cd1f3be47b98c26f6675a512c45e83386209585b546fa3b7a05d956a90cb8,reports/ee9cd1f3be47b98c.pdf
 b2c3af3cc393fd61,PYPL,PayPal,2026-08-17,Finansal teknoloji,NASDAQ / ABD,Tam rapor,15,15,55,b2c3af3cc393fd61af285f49f4a8bf3483515970b98f31d319f2a07c5a6ab951,reports/b2c3af3cc393fd61.pdf
 9f1aed230d81b51b,PYPL,PayPal,2026-08-17,Finansal teknoloji,NASDAQ / ABD,Tam rapor,13,13,44,9f1aed230d81b51b471c09022e448ce695d3fc8501a6b13e2ea313f0dc090b17,reports/9f1aed230d81b51b.pdf
@@ -135,7 +141,9 @@ b2c3af3cc393fd61,PYPL,PayPal,2026-08-17,Finansal teknoloji,NASDAQ / ABD,Tam rapo
 8d9d8ca8e04de539,INTU,Intuit,2026-08-16,Yazılım & güvenlik,NASDAQ / ABD,Tam rapor,13,13,45,8d9d8ca8e04de5395420862f5b61e1e2ccb96a871109ef96c4d62fe398aa69c0,reports/8d9d8ca8e04de539.pdf
 b0adacba9a56dda8,SBUX,Starbucks,2026-08-15,Tüketim & diğer,NASDAQ / ABD,Tam rapor,15,15,59,b0adacba9a56dda8dcfe07942248c476ad374c00577f68c7f44a49b84db7420b,reports/b0adacba9a56dda8.pdf
 3c953d4ab5078002,SBUX,Starbucks,2026-08-15,Tüketim & diğer,NASDAQ / ABD,Tam rapor,13,13,54,3c953d4ab507800297f632148a9b7608972acf5afa6e8deb637bfb109a802c27,reports/3c953d4ab5078002.pdf
+f527521ae6c70664,BKNG,Booking Holdings,2026-08-14,E-ticaret & seyahat,NASDAQ / ABD,Tam rapor,17,17,70,f527521ae6c7066456cfb3919b022d543d51d07d290a2d085892206dae56920b,reports/f527521ae6c70664.pdf
 cffd97b66d9b8f3e,BKNG,Booking Holdings,2026-08-14,E-ticaret & seyahat,NASDAQ / ABD,Tam rapor,12,12,69,cffd97b66d9b8f3ed0f739550a24345dc34a6f3bbd6c272253dc3c5ee8376eec,reports/cffd97b66d9b8f3e.pdf
+4f9f81941396850e,PEP,PepsiCo,2026-08-14,Tüketim & diğer,NASDAQ / ABD,Tam rapor,17,17,77,4f9f81941396850e7d3b249172b3f2e0efa9f404fd19b36d017108faf1bf7cff,reports/4f9f81941396850e.pdf
 61d2f8862fc8b704,PEP,PepsiCo,2026-08-14,Tüketim & diğer,NASDAQ / ABD,Tam rapor,12,12,59,61d2f8862fc8b70418f0a232d4228180885290775956052feced252115775a6a,reports/61d2f8862fc8b704.pdf
 04b9719087c187f5,NFLX,Netflix,2026-08-12,İnternet & medya,NASDAQ / ABD,Tam rapor,16,16,48,04b9719087c187f586ad54cdc9292feb9cf6072fbc08cec884f4e9156e5b9f42,reports/04b9719087c187f5.pdf
 a3d55c7fb8097911,NFLX,Netflix,2026-08-12,İnternet & medya,NASDAQ / ABD,Tam rapor,10,10,34,a3d55c7fb80979114a8046c2f2841d3c507e1dbf8d3dc90be8bbe249e4ec34a3,reports/a3d55c7fb8097911.pdf

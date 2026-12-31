@@ -1902,6 +1902,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "f16bfec1b6509829",
+      "ticker": "GILD",
+      "company": "Gilead Sciences",
+      "date": "2026-08-24",
+      "sector": "Sağlık",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "GILD_Gunluk_Hisse_Analizi_2026-08-24_rev1.pdf",
+      "bytes": 2289739,
+      "sha256": "f16bfec1b65098297a02977f90c2ffdec2b19e750b9fdee1690cfa5dcc9adfd8",
+      "file": "reports/f16bfec1b6509829.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "1ce0f5973dd5495d",
       "ticker": "GILD",
       "company": "Gilead Sciences",
@@ -1914,6 +1929,21 @@
       "bytes": 110020,
       "sha256": "1ce0f5973dd5495d5dc52e19b845d6907e85a8c2d788572befe19fa9b536bcdc",
       "file": "reports/1ce0f5973dd5495d.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "a22188bd819964cc",
+      "ticker": "CMCSA",
+      "company": "Comcast",
+      "date": "2026-08-23",
+      "sector": "İnternet & medya",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "CMCSA_Gunluk_Hisse_Analizi_2026-08-23_rev1.pdf",
+      "bytes": 2362875,
+      "sha256": "a22188bd819964ccb9f98c884a89d05afd8b55d0c012a0f2630726880b8e39f1",
+      "file": "reports/a22188bd819964cc.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1932,6 +1962,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "3a527111ed1f3018",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "date": "2026-08-22",
+      "sector": "Yazılım & güvenlik",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "PANW_Gunluk_Hisse_Analizi_2026-08-22_rev1.pdf",
+      "bytes": 2403941,
+      "sha256": "3a527111ed1f3018e7e74474c44465651dcb5064cff3ff6d00d20ffab2d27870",
+      "file": "reports/3a527111ed1f3018.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "6dfdf1d6b753e247",
       "ticker": "PANW",
       "company": "Palo Alto Networks",
@@ -1944,6 +1989,21 @@
       "bytes": 121462,
       "sha256": "6dfdf1d6b753e24762a18e071005d506069ba646e8a63f79dc71d869671b8409",
       "file": "reports/6dfdf1d6b753e247.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "70b90eb1ba4e44e4",
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "date": "2026-08-21",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "TXN_Gunluk_Hisse_Analizi_2026-08-21_rev1.pdf",
+      "bytes": 2342753,
+      "sha256": "70b90eb1ba4e44e439f9971d39dff92c53d9a3e7a00498b45069fcb745c0fb3f",
+      "file": "reports/70b90eb1ba4e44e4.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -1962,6 +2022,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "6229dbee95908972",
+      "ticker": "SKHY",
+      "company": "SK hynix",
+      "date": "2026-08-19",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "SKHY_Gunluk_Hisse_Analizi_2026-08-19_rev1.pdf",
+      "bytes": 2343970,
+      "sha256": "6229dbee959089729a3991d21b48b4c6ec5406e5a8e84a25488bcde7e5826204",
+      "file": "reports/6229dbee95908972.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "2c96f48847e82881",
       "ticker": "SKHY",
       "company": "SK hynix",
@@ -1974,6 +2049,21 @@
       "bytes": 130249,
       "sha256": "2c96f48847e82881a8cf3960017c910e74e4c0009b2a3e0654c50657a84abab1",
       "file": "reports/2c96f48847e82881.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "aa763a3e02e7996d",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "date": "2026-08-18",
+      "sector": "Yarı iletken & IP",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MU_Gunluk_Hisse_Analizi_2026-08-18_rev1.pdf",
+      "bytes": 2187426,
+      "sha256": "aa763a3e02e7996d6d36ff401440b17f82508e5e58a1019162cccb76ae410060",
+      "file": "reports/aa763a3e02e7996d.pdf",
       "origin": "Şirket araştırması"
     },
     {
@@ -2082,6 +2172,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "f527521ae6c70664",
+      "ticker": "BKNG",
+      "company": "Booking Holdings",
+      "date": "2026-08-14",
+      "sector": "E-ticaret & seyahat",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "BKNG_Gunluk_Hisse_Analizi_2026-08-14_rev1.pdf",
+      "bytes": 2554749,
+      "sha256": "f527521ae6c7066456cfb3919b022d543d51d07d290a2d085892206dae56920b",
+      "file": "reports/f527521ae6c70664.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "cffd97b66d9b8f3e",
       "ticker": "BKNG",
       "company": "Booking Holdings",
@@ -2094,6 +2199,21 @@
       "bytes": 135581,
       "sha256": "cffd97b66d9b8f3ed0f739550a24345dc34a6f3bbd6c272253dc3c5ee8376eec",
       "file": "reports/cffd97b66d9b8f3e.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
+      "id": "4f9f81941396850e",
+      "ticker": "PEP",
+      "company": "PepsiCo",
+      "date": "2026-08-14",
+      "sector": "Tüketim & diğer",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "PEP_Gunluk_Hisse_Analizi_2026-08-14_rev1.pdf",
+      "bytes": 2573978,
+      "sha256": "4f9f81941396850e7d3b249172b3f2e0efa9f404fd19b36d017108faf1bf7cff",
+      "file": "reports/4f9f81941396850e.pdf",
       "origin": "Şirket araştırması"
     },
     {
