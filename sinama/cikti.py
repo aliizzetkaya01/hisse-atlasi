@@ -11,13 +11,13 @@ def hist(k):
     return h
 J={x['ticker'] for x in json.load(open('dist/data/market-reports.json'))}
 for a,k in(('arsiv',J),('kontrol',set(M.DOW))):g['ozet'][a]['hist']=hist(k)
-U={}
-for x in r['rapor']:U.setdefault((x['t'],x['d']),x)      # aynı günün son revizyonu
+U={};ILK={}
+for x in r['rapor']:U.setdefault((x['t'],x['d']),x);ILK[x['t'],x['d']]=x['g']      # U: aynı günün son revizyonu, ILK: ilk sürümün görüşü
 B=collections.defaultdict(list)
 for x in U.values():
     t=x['test'][4]
     if t[0]!='ölçülemez':
-        f=float(t[1].split('%')[1])/100;B[{'Sabit tut':'Nötr'}.get(x['g'],x['g'])].append((f,f-(P[-1][1]/P[bisect.bisect_right(G,x['d'])-1][1]-1),t[0]=='geçti'))
+        f=float(t[1].split('%')[1])/100;B[(lambda v:{'Sabit tut':'Nötr'}.get(v,v))(ILK[x['t'],x['d']])].append((f,f-(P[-1][1]/P[bisect.bisect_right(G,x['d'])-1][1]-1),t[0]=='geçti'))
 say=[dict(collections.Counter(x['test'][i][0] for x in U.values())) for i in range(5)]
 R=lambda o:{k:R(v) for k,v in o.items()} if isinstance(o,dict) else [R(v) for v in o] if isinstance(o,list) else round(o,4) if isinstance(o,float) else o
 o=dict(tarih=P[-1][0],arsiv=g['ozet']['arsiv'],kontrol=g['ozet']['kontrol'],

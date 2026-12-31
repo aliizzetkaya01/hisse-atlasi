@@ -2,12 +2,12 @@
  "hisse": "MKSI",
  "tarih": "2026-10-06",
  "ilk_id": "c0d0f6e5a3ff815a",
- "rev_id": "367a5f3d6adbddcd",
- "rev_sha256": "367a5f3d6adbddcd9690b0cf5f44ba696b6a54159cf6f7ccc7a60abd8b9b926e",
- "rev": 1,
+ "rev_id": "9b3d7ec9ee5c114e",
+ "rev_sha256": "9b3d7ec9ee5c114e8b0fd43bdb9e6edf543e11c31558452a580c5a63ebb506f6",
+ "rev": 2,
  "para": "USD",
  "birim": "mn",
- "gorus": "Temkinli",
+ "gorus": "Nötr",
  "spot": [
   "279,46",
   1
@@ -104,7 +104,9 @@
   ]
  },
  "yan": [],
- "ilk": {},
+ "ilk": {
+  "gorus": "Temkinli"
+ },
  "olculemez": [],
  "not": null
 }

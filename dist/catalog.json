@@ -2193,6 +2193,21 @@
       "origin": "Şirket araştırması"
     },
     {
+      "id": "9b3d7ec9ee5c114e",
+      "ticker": "MKSI",
+      "company": "MKS Instruments",
+      "date": "2026-10-06",
+      "sector": "Ekipman & malzeme",
+      "market": "NASDAQ / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "MKSI_Gunluk_Hisse_Analizi_2026-10-06_rev2.pdf",
+      "bytes": 4812409,
+      "sha256": "9b3d7ec9ee5c114e8b0fd43bdb9e6edf543e11c31558452a580c5a63ebb506f6",
+      "file": "reports/9b3d7ec9ee5c114e.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "367a5f3d6adbddcd",
       "ticker": "MKSI",
       "company": "MKS Instruments",

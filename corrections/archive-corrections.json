@@ -5030,6 +5030,34 @@
     "page": 1,
     "quote": "Araştırma görüşü\nNötr"
    }
+  },
+  "9b3d7ec9ee5c114e": {
+   "spot": {
+    "value": 279.46,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Spot\n279,46 USD"
+   },
+   "target": {
+    "value": 400,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "12 ay baz hedef\n400,00 USD"
+   },
+   "dcf": {
+    "value": 205.6,
+    "currency": "USD",
+    "status": "rapor değeri",
+    "page": 1,
+    "quote": "Uzun vadeli DCF\n205,60 USD"
+   },
+   "outlook": {
+    "value": "Nötr",
+    "page": 1,
+    "quote": "Araştırma görüşü\nNötr"
+   }
   }
  },
  "catalog": {
