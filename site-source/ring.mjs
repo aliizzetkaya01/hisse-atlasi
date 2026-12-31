@@ -1,9 +1,4 @@
-// Site simgesi: özgün çizim altın yüzük. Küçük boyda (menü, sekme) yazısız, ana sayfada ve uygulama simgesinde yazılı.
+// Site simgesi: üç boyutlu altın yüzük. Görselleri scripts/ring/make-ring.cjs üretir.
 export const MOTTO={tr:'Hepsine yatırım yapacak tek yüzük',en:'One ring to invest them all'};
-const gold=id=>`<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset=".22" stop-color="#e9b93a"/><stop offset=".48" stop-color="#b8820f"/><stop offset=".62" stop-color="#f7d871"/><stop offset=".82" stop-color="#d19a22"/><stop offset="1" stop-color="#8d5f08"/></linearGradient>`;
-export const ringMark=(id='yuzuk-altin',attrs='')=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"${attrs}><defs>${gold(id)}</defs><circle cx="24" cy="24" r="17" fill="none" stroke="url(#${id})" stroke-width="10"/><circle cx="24" cy="24" r="22" fill="none" stroke="#7a5206" stroke-width="1"/><circle cx="24" cy="24" r="12" fill="none" stroke="#7a5206" stroke-width="1"/><circle cx="24" cy="24" r="17" fill="none" stroke="#5a3400" stroke-width="2.4" stroke-dasharray="3.2 1.6 1.2 1.6 4.4 1.8" opacity=".75"/></svg>`;
-export function ringBig(lang){
- const id='yuzuk-'+lang,text='\u00a0'+MOTTO[lang]+'\u00a0✦',r=84,len=(2*Math.PI*r).toFixed(1),size=lang==='tr'?25:28;
- const word=(dy,fill,op)=>`<text transform="translate(0 ${dy})" font-family="'Liberation Serif','Times New Roman',Georgia,serif" font-weight="bold" font-size="${size}" fill="${fill}" opacity="${op}"><textPath href="#${id}-yol" textLength="${len}" lengthAdjust="spacing">${text}</textPath></text>`;
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="${MOTTO[lang]}"><defs>${gold(id+'-altin')}<path id="${id}-yol" d="M120 ${120+r}a${r} ${r} 0 1 1 .01 0"/></defs><circle cx="120" cy="120" r="91" fill="none" stroke="url(#${id}-altin)" stroke-width="44"/><circle cx="120" cy="120" r="108" fill="none" stroke="#fff6c9" stroke-width="3" opacity=".55"/><circle cx="120" cy="120" r="73" fill="none" stroke="#fff6c9" stroke-width="2.5" opacity=".4"/><circle cx="120" cy="120" r="113" fill="none" stroke="#7a5206" stroke-width="1.6"/><circle cx="120" cy="120" r="69" fill="none" stroke="#7a5206" stroke-width="1.6"/>${word(1,'#fff3b8',.85)}${word(0,'#db0011',1)}</svg>`;
-}
+export const ringMark=(root,v)=>`<img src="${root}ring-mark.png?v=${v}" width="40" height="40" alt="">`;
+export const ringBig=(lang,v)=>`<img src="ring-${lang}.webp?v=${v}" width="640" height="557" alt="${MOTTO[lang]}" loading="lazy">`;

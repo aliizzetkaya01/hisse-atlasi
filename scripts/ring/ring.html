@@ -1,0 +1,40 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script><body style="margin:0;background:transparent"><script type="module">
+import * as T from 'three';
+// Yüzük: bandın kesiti yuvarlatılmış dikdörtgen; yazı dış ve iç yüzeye ayrı katman olarak oturur.
+window.draw=async o=>{
+ const {text,size=1400,half=.33,thick=.15,elev=36,roll=-24,font='Great Vibes',weight=400,fs=.62,arc=.335,dist=6.2,line=false}=o;
+ if(text)await Promise.all(['latin','latin-ext'].map(async s=>{for(const [f,p,w]of[['Great Vibes','great-vibes',400],['Italianno','italianno',400]]){const r=new FontFace(f,`url(/node_modules/@fontsource/${p}/files/${p}-${s}-${w}-normal.woff2)`,{weight:w,unicodeRange:s==='latin'?'U+0-FF,U+131':'U+100-130,U+132-24F'});document.fonts.add(await r.load())}}));
+ const n=2.7,pw=(v)=>Math.sign(v)*Math.abs(v)**(2/n),prof=(a,e=0)=>[1+(thick/2+e)*pw(Math.cos(a)),(half+e)*pw(Math.sin(a))];
+ const surf=(as,N,uv,e)=>{const P=[],U=[],I=[],M=as.length;for(let i=0;i<=N;i++)for(let j=0;j<M;j++){const t=i/N*2*Math.PI,[r,y]=prof(as[j],e);P.push(r*Math.sin(t),y,r*Math.cos(t));U.push(...uv(i/N,y))}
+  for(let i=0;i<N;i++)for(let j=0;j<M-1;j++){const a=i*M+j,b=a+M;I.push(a,b,a+1,b,b+1,a+1)}
+  const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('uv',new T.Float32BufferAttribute(U,2));g.setIndex(I);g.computeVertexNormals();return g};
+ const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setSize(size,size);R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.3;
+ // stüdyo ışığı: koyu sıcak oda ve yumuşak ışık panelleri
+ const env=new T.Scene();let sd=7;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647;env.background=new T.Color(.15,.115,.05);const pan=(w,h,x,y,z,c,k)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);env.add(m)};
+ pan(9,2.2,0,8,1,'#fff3d0',9);pan(2,7,-8,3,3,'#ffe2a0',5);pan(1.4,6,8,2,4,'#fff0cc',6);pan(8,1,0,-7,4,'#ff9a3c',1.6);pan(12,1.3,0,4.6,8,'#fff0c4',3.2);pan(14,1.6,0,-3.5,8,'#2a1c08',.6);pan(3,2,5,.5,8,'#ffe6b0',2);pan(9,2,1,2,-9,'#ffe0a0',2.6);pan(10,1.5,0,-2.5,-9,'#33220a',.6);
+ for(let i=0;i<150;i++){const a=rn()*6.283,y=rn()*2-1,q=Math.sqrt(1-y*y),k=rn();pan(.5+rn()*2.6,.3+rn()*1.1,11*q*Math.sin(a),11*y,11*q*Math.cos(a),k>.5?'#ffd98c':'#a8a04a',.05+rn()*rn()*(y>0?1.5:.55))}
+ const pm=new T.PMREMGenerator(R);const E=pm.fromScene(env,.03).texture;
+ const sc=new T.Scene();sc.environment=E;const g=new T.Group();sc.add(g);
+ const A=[...Array(97)].map((_,i)=>i/96*2*Math.PI);const body=new T.Mesh(surf(A,360,(u,v)=>[u,v]),new T.MeshStandardMaterial({color:'#e0ac48',metalness:1,roughness:.17,side:2}));g.add(body);
+ const H=half*.86,W=8192,h=Math.round(W*2*H/(2*Math.PI));const cv=(center)=>{const c=document.createElement('canvas');c.width=W;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';
+  if(line){for(let k=0;k<34;k++){x.beginPath();x.ellipse((k+.5)*W/34,h/2,W/34*.2,h*.22,.3,0,7);x.fill()}}
+  else{x.font=`${weight} ${h*fs}px "${font}"`;const w=x.measureText(text).width,s=W*arc/w;for(const p of[center,center+.5,center-.5,center+1]){x.save();x.translate(p*W,h*.5);x.scale(Math.min(s,1.6),1);x.fillText(text,0,0);x.restore();x.save();x.translate((p+.25)*W,h*.5);x.font=`${h*.3}px "Liberation Serif"`;x.fillText('✦',0,0);x.restore()}}
+  const t=new T.CanvasTexture(c);t.anisotropy=16;t.wrapS=T.RepeatWrapping;t.colorSpace=T.NoColorSpace;return t};
+ const seg=(c)=>[...Array(41)].map((_,i)=>c+(i/40-.5)*Math.PI*.98),V=y=>.5+y/(2*H);
+ const mat=t=>new T.MeshBasicMaterial({alphaMap:t,transparent:true,color:'#ffd98a',toneMapped:false,side:2,polygonOffset:true,polygonOffsetFactor:-2});
+ const dec=[new T.Mesh(surf(seg(0),360,(u,y)=>[u+.5,V(y)],.0015),mat(cv(.5))),new T.Mesh(surf(seg(Math.PI),360,(u,y)=>[1-u,V(y)],.0015),mat(cv(.5)))];g.add(...dec);
+ const cam=new T.PerspectiveCamera(26,1,.1,50),e=elev*Math.PI/180;cam.position.set(0,dist*Math.sin(e),dist*Math.cos(e));cam.up.set(Math.sin(-roll*Math.PI/180)*1,Math.cos(roll*Math.PI/180),0);cam.lookAt(0,0,0);cam.updateMatrixWorld();
+ const snap=()=>{R.render(sc,cam);const c=document.createElement('canvas');c.width=c.height=size;c.getContext('2d').drawImage(R.domElement,0,0);return c};
+ const full=snap();const bm=body.material;body.material=new T.MeshBasicMaterial({color:'#000',side:2});const em=snap();body.material=bm;
+ // yazının parlaması: bulanık kırmızı-turuncu hâle, yalnız yüzüğün üstüne
+ const out=document.createElement('canvas');out.width=out.height=size;const x=out.getContext('2d');x.drawImage(full,0,0);
+ const tint=(col)=>{const c=document.createElement('canvas');c.width=c.height=size;const y=c.getContext('2d');y.fillStyle='#000';y.fillRect(0,0,size,size);y.drawImage(em,0,0);y.globalCompositeOperation='multiply';y.fillStyle=col;y.fillRect(0,0,size,size);return c};
+ const G=document.createElement('canvas');G.width=G.height=size;const q=G.getContext('2d');q.fillStyle='#000';q.fillRect(0,0,size,size);q.globalCompositeOperation='lighter';
+ for(const [c,b,k]of[['#ff1a00',.022,1],['#ff3000',.022,1],['#ff3a08',.01,1],['#ff3a08',.007,1],['#ff6a18',.004,1]]){q.filter=`blur(${b*size}px)`;q.globalAlpha=k;q.drawImage(tint(c),0,0)}
+ // screen karışımı, alfa korunur
+ const a=x.getImageData(0,0,size,size),d=q.getImageData(0,0,size,size);for(let i=0;i<a.data.length;i+=4)if(a.data[i+3])for(let j=0;j<3;j++)a.data[i+j]=255-(255-a.data[i+j])*(255-d.data[i+j])/255;x.putImageData(a,0,0);
+ // boşluğu kırp, istenen boy ve biçime indir
+ const z=a.data;let l=size,t=size,rr=0,b=0;for(let y=0;y<size;y++)for(let i=0;i<size;i++)if(z[(y*size+i)*4+3]>8){l=Math.min(l,i);rr=Math.max(rr,i);t=Math.min(t,y);b=Math.max(b,y)}
+ const w=rr-l+1,hh=b-t+1;return o.out.map(({px,square,bg,pad=0,type='image/png'})=>{const c=document.createElement('canvas'),k=(px-2*pad)/w;c.width=px;c.height=square?px:Math.round(hh*k)+2*pad;const y=c.getContext('2d');if(bg){y.fillStyle=bg;y.fillRect(0,0,c.width,c.height)}y.imageSmoothingQuality='high';y.drawImage(out,l,t,w,hh,pad,(c.height-hh*k)/2,w*k,hh*k);return{url:c.toDataURL(type,.88),w:c.width,h:c.height}})};
+window.hazir=1;
+</script>
