@@ -3,7 +3,7 @@ import {financialRows} from './market-financials.mjs';
 const $=s=>document.querySelector(s), lab=$('.market-lab'), controls=$('#lab-controls'), view=$('#lab-view');
 const home=lab.dataset.market==='yurt-ici';
 const requestedTicker=new URLSearchParams(location.search).get('ticker')?.toUpperCase()||'';
-let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare='all', debt='government', cb='repo', year='all', isin='all';
+let lang=getLanguage(), section='bist', ticker=requestedTicker, reportId='', range='12M', compare='spot', debt='government', cb='repo', year='all', isin='all';
 const t=(tr,en)=>lang==='en'?en:tr;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n=x=>Number.isFinite(x)?new Intl.NumberFormat(lang==='en'?'en-US':'tr-TR',{maximumFractionDigits:2}).format(x):'—';
@@ -47,7 +47,8 @@ function plot(rows,unit,mode){
 const sourceLabel=()=>t('Kaynak','Source'), dateLabel=()=>t('Tarih','Date');
 const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.revisionNo:r.type==='Karar özeti'?t(' · özet',' · summary'):'');
 let selectedFrame='';
-const compareSymbols={dxy:'CAPITALCOM:DXY',cpi:'ECONOMICS:USCPI',ppi:'ECONOMICS:USPPI'};
+// Görünüm: hisse fiyatı seçilen seriye bölünür (oran); 'spot' fiyatın kendisidir.
+const baseSymbols={dxy:'CAPITALCOM:DXY',cpi:'ECONOMICS:USCPI',ppi:'ECONOMICS:USPPI'};
 const marketSymbols={MCD:'NYSE:MCD',VST:'NYSE:VST',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
 function stockView(all){
  const stocks=all.filter(r=>(r.market==='BIST')===home);
@@ -57,9 +58,10 @@ function stockView(all){
  const r=reports.find(r=>r.id===reportId)||reports[0];
  if(!r){view.innerHTML=note(t('Rapor bulunamadı.','No report found.'));return;}
  reportId=r.id;
- controls.innerHTML=`<div class="lab-controls">${select('ticker',t('Hisse','Ticker'),choices.map(([k,v])=>opt(k,k+' · '+v,ticker)).join(''))}${select('report',t('Arşiv raporu','Archived report'),reports.map(q=>opt(q.id,reportLabel(q),reportId)).join(''))}${home?'':select('range',t('Grafik dönemi','Chart range'),[['1M','1 ay','1 month'],['3M','3 ay','3 months'],['12M','1 yıl','1 year'],['60M','5 yıl','5 years']].map(([id,a,b])=>opt(id,t(a,b),range)).join(''))+`<label><span>${t('Karşılaştırma','Compare with')}</span><select id="compare">${[['all',t('DXY + ABD CPI + ABD PPI','DXY + US CPI + US PPI')],['dxy','DXY'],['cpi',t('ABD CPI (tüketici fiyatları)','US CPI (consumer prices)')],['ppi',t('ABD PPI (üretici fiyatları)','US PPI (producer prices)')],['no',t('Yalnız hisse','Stock only')]].map(([v,l])=>opt(v,l,compare)).join('')}</select></label>`}</div>`;
- const symbol=home?'BIST:'+ticker:marketSymbols[ticker]||'NASDAQ:'+ticker, benchmarks=compare==='no'?[]:compare==='all'?Object.values(compareSymbols):[compareSymbols[compare]];
- const cfg={symbol,range,interval:'D',theme:'dark',backgroundColor:'#000000',gridColor:'rgba(255,255,255,0.08)',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:false,withdateranges:true,percentage:benchmarks.length>0,compareSymbols:benchmarks.map(symbol=>({symbol,position:'SameScale'}))};
+ controls.innerHTML=`<div class="lab-controls">${select('ticker',t('Hisse','Ticker'),choices.map(([k,v])=>opt(k,k+' · '+v,ticker)).join(''))}${select('report',t('Arşiv raporu','Archived report'),reports.map(q=>opt(q.id,reportLabel(q),reportId)).join(''))}${home?'':select('range',t('Grafik dönemi','Chart range'),[['1M','1 ay','1 month'],['3M','3 ay','3 months'],['12M','1 yıl','1 year'],['60M','5 yıl','5 years']].map(([id,a,b])=>opt(id,t(a,b),range)).join(''))+`<label><span>${t('Görünüm','View')}</span><select id="compare">${[['spot',t('Spot fiyat','Spot price')],['cpi',t('ABD CPI’a göre getiri','Return relative to US CPI')],['ppi',t('ABD PPI’a göre getiri','Return relative to US PPI')],['dxy',t('DXY’ye göre getiri','Return relative to DXY')]].map(([v,l])=>opt(v,l,compare)).join('')}</select></label>`}</div>`;
+ const symbol=home?'BIST:'+ticker:marketSymbols[ticker]||'NASDAQ:'+ticker, base=baseSymbols[compare], shown=base?symbol+'/'+base:symbol;
+ // TradingView gün içi oran vermez: kısa dönemler işlem günüyle istenir, gün içi düğmeleri gizlenir. Yüzde ölçeği için oran kendisiyle karşılaştırılır.
+ const cfg={symbol:shown,range:base?{'1M':'22D','3M':'64D'}[range]||range:range,interval:'D',theme:'dark',backgroundColor:'#000000',gridColor:'rgba(255,255,255,0.08)',style:'2',locale:lang,autosize:true,allow_symbol_change:true,hide_side_toolbar:true,hide_top_toolbar:!!base,withdateranges:!base,percentage:!!base,compareSymbols:base?[{symbol:shown,position:'SameScale'}]:[]};
  const frame='https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale='+lang+'#'+encodeURIComponent(JSON.stringify(cfg));
  const prev=view.querySelector('iframe');
  const selected=['spot','target','dcf','outlook'].filter(k=>r.kpis?.[k]&&!(k==='target'&&r.kpis.target.value==null&&r.kpis.target.status==='koşullu aralık')).map(k=>{
@@ -77,7 +79,7 @@ function stockView(all){
  const headers=[t('Gösterge','Metric'),t('Rapor değeri','Report value'),dateLabel(),sourceLabel()];
  const links=href('../'+r.file,'PDF')+(r.interactive?' · '+href('../'+r.interactive,t('İnteraktif analiz','Interactive analysis')):'')+' · '+href('../explore/?report='+r.id,t('Rapor metnini oku ve ara','Read and search the report'))+(band?.conditionalCurrency?' · '+href('#financial-workbench',t('Finansal grafiklere git','Go to financial charts')):'');
  const local=home?'':
- `<div id="market-frame"></div>`+note(t('Piyasa grafiği TradingView tarafından sağlanır; gecikme ve kapsam sağlayıcıya bağlıdır.','Market chart from TradingView; coverage and delays depend on the provider.')+(compare==='no'?'':' '+t('Çizgiler seçili dönemin başına göre yüzde değişimdir.','Lines show percentage change from the start of the selected range.'))+(['all','cpi','ppi'].includes(compare)?' '+t('ABD CPI ve PPI aylık endekslerdir; gösterilen değişim yıllık enflasyon oranı değildir.','US CPI and PPI are monthly indexes; the change shown is not the annual inflation rate.'):''))+href('https://www.tradingview.com/chart/?symbol='+encodeURIComponent(symbol),t('Grafiği TradingView’da aç','Open on TradingView'));
+ `<div id="market-frame"></div>`+note(t('Piyasa grafiği TradingView tarafından sağlanır; gecikme ve kapsam sağlayıcıya bağlıdır.','Market chart from TradingView; coverage and delays depend on the provider.')+(base?' '+{cpi:t('Çizgi, hisse fiyatının ABD tüketici fiyat endeksine (CPI) bölünmüş halidir: grafikte görünen ilk güne göre enflasyondan arındırılmış getiri. CPI aylık açıklanır; yeni veri gelene kadar son değer kullanılır.','The line is the stock price divided by the US consumer price index (CPI): inflation-adjusted return from the first day shown on the chart. CPI is monthly; the latest value is carried forward.'),ppi:t('Çizgi, hisse fiyatının ABD üretici fiyat endeksine (PPI) bölünmüş halidir: grafikte görünen ilk güne göre getiri. PPI aylık açıklanır; yeni veri gelene kadar son değer kullanılır.','The line is the stock price divided by the US producer price index (PPI): return from the first day shown on the chart. PPI is monthly; the latest value is carried forward.'),dxy:t('Çizgi, hisse fiyatının dolar endeksine (DXY) bölünmüş halidir: grafikte görünen ilk güne göre getiri.','The line is the stock price divided by the US dollar index (DXY): return from the first day shown on the chart.')}[compare]:''))+href('https://www.tradingview.com/chart/?symbol='+encodeURIComponent(shown),t('Grafiği TradingView’da aç','Open on TradingView'));
  view.innerHTML=card(esc(ticker+' · '+r.company),`<div class="lab-links">${links}</div>`+local)+card(t('Raporda yayımlanan göstergeler','Metrics published in the report'),note(t('Tarihli rapor değerleridir; canlı kotasyon veya gerçekleşmiş getiri değildir.','Dated report values, not live quotes or realised returns.'))+tabular(headers,selected.map(([a,b,c,d])=>[esc(a),esc(b),esc(c),href(d,'PDF')]),selected));
  exportRows=[['metric','value','currency','status','report_date','source'],...selected.map(([label,,date,url,value,currency,status])=>[label,value,currency,status,date,new URL(url,location.href).href])];
  if(home)return;

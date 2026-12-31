@@ -17,11 +17,12 @@ Fiyat ve hedefler tarihlidir; hedef/spot farkı gerçekleşmiş getiri değildir
 
 ## Grafikler ve DXY
 
-Veri laboratuvarındaki Grafikler ve DXY alanı seçilen hisseyi TradingView'in
-ücretsiz gömülü grafiğinde, siyah arka planda CAPITALCOM:DXY, ABD CPI
-(ECONOMICS:USCPI) ve ABD PPI (ECONOMICS:USPPI) ile karşılaştırır. Piyasa serileri sitede
+Veri laboratuvarındaki fiyat grafiği seçilen hisseyi TradingView'in ücretsiz
+gömülü grafiğinde, siyah arka planda gösterir. Görünüm seçenekleri: spot fiyat
+veya fiyatın ABD CPI (ECONOMICS:USCPI), ABD PPI (ECONOMICS:USPPI) ya da
+CAPITALCOM:DXY'ye bölünmüş halinin görünen ilk güne göre getirisi. Piyasa serileri sitede
 yeniden dağıtılmaz; JSON/CSV arşiv ihracına dahil değildir. Sağlayıcının gecikme,
-sembol kapsamı ve kullanım şartları geçerlidir. Fiyat karşılaştırması yüzde
+sembol kapsamı ve kullanım şartları geçerlidir. Göreli getiri yüzde
 ölçeğindedir; arşiv fiyatlarıyla aynı veri kesimi değildir.
 
 NVDA, SITM, OLED, MXL, CEVA, TSEM, ALGM, KLIC, COHU ve UCTT'nin eşleşen
