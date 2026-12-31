@@ -18,7 +18,8 @@ Fiyat ve hedefler tarihlidir; hedef/spot farkı gerçekleşmiş getiri değildir
 ## Grafikler ve DXY
 
 Veri laboratuvarındaki Grafikler ve DXY alanı seçilen hisseyi TradingView'in
-ücretsiz gömülü grafiğinde CAPITALCOM:DXY ile karşılaştırır. Piyasa serileri sitede
+ücretsiz gömülü grafiğinde, siyah arka planda CAPITALCOM:DXY, ABD CPI
+(ECONOMICS:USCPI) ve ABD PPI (ECONOMICS:USPPI) ile karşılaştırır. Piyasa serileri sitede
 yeniden dağıtılmaz; JSON/CSV arşiv ihracına dahil değildir. Sağlayıcının gecikme,
 sembol kapsamı ve kullanım şartları geçerlidir. Fiyat karşılaştırması yüzde
 ölçeğindedir; arşiv fiyatlarıyla aynı veri kesimi değildir.
