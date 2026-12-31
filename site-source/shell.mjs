@@ -1,7 +1,7 @@
 import {ringMark} from './ring.mjs';
 // Bütün sayfaların ortak üst menüsü ve alt bilgisi. root: sayfadan site köküne göreli yol.
 export const bi=(tr,en)=>`<span class="tr" lang="tr">${tr}</span><span class="en" lang="en">${en}</span>`;
-export const CSS_VERSION='20270101-1';
+export const CSS_VERSION='20270101-2';
 export const styles=root=>`<script src="${root}theme.js?v=${CSS_VERSION}"></script><link rel="icon" href="${root}icon.svg?v=${CSS_VERSION}" type="image/svg+xml"><link rel="icon" href="${root}icon-48.png?v=${CSS_VERSION}" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="${root}icon-180.png?v=${CSS_VERSION}"><link rel="stylesheet" href="${root}style.css?v=${CSS_VERSION}">`;
 const mark=(key,active)=>key===active?' aria-current="page"':'';
 export const header=(root,active)=>`<header class="site-head"><div class="wrap"><a class="brand" href="${root||'./'}" aria-label="Tek Yüzük ana sayfa"><span class="logo" aria-hidden="true">${ringMark()}</span><span class="brand-name">${bi('TEK YÜZÜK','ONE RING')}</span></a>`+
