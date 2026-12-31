@@ -106,3 +106,23 @@ okunabildi. AVGO 04.08, BKNG, PEP ve SKHY'de bazı katsayılar son hanede bir bi
 AMZN'de asıl neden katsayının her yıl bir önceki yuvarlanmış katsayıdan türetilmesiydi; AMZN'yi katsayı değil bugünkü değer testi yakaladı.
 
 AMZN, SBUX ve NFLX kartları ikinci revizyona bağlandı. Yeni sonuç: 36 raporda 288 testin 278'i geçti, 2'si kaldı (MELI ve SKHY, raporda açıklamalı), 8'i ölçülemedi.
+
+## Kalan 97 rapor için ek kurallar (31.12.2026, sonuçlar hesaplanmadan önce)
+- Bu raporların kartları tablolardan programla çıkarıldı. Hisse değerine köprü (net nakit/borç, pay, g) raporda basılı satırdan elle girildi.
+- Sekiz testin sınırları değişmedi. Program bir bölümü okuyamazsa o bölüm "ölçülemez" yazar; geçmiş sayılmaz.
+- Basılı WACC yuvarlanmışsa (ör. %9,7) yıllık bugünkü değerlerin tamamını birlikte tutturan tek bir WACC aranır. Bulunan değer basılı WACC'ye
+  yuvarlanmalıdır; yuvarlanmıyorsa DCF testi kalır.
+- Köprü okunamıyorsa DCF testi yalnız yıllık bugünkü değerleri ve katsayıları ölçer; sonuç satırında bu yazılır.
+- Metinde basılı eşitlikler (ör. "12 × 3,5 = 42") yan hesap sayılır (en çok %1 veya son basamağın yarısı).
+- 12 aylık hedefi olmayan raporda Hedef ve Görüş testi "ölçülemez" yazar.
+
+### İlk sonuçlar görüldükten sonra eklenen okuma kuralları (31.12.2026)
+Bunlar raporu değil, testin raporu yanlış okumasını düzeltir. Hepsi 133 karta aynı biçimde uygulanır.
+- Raporda net nakit ayrı basılı değilse köprü "basılı özsermaye − basılı firma değeri" olarak girilir. Bu adımın kendisi sınanmış sayılmaz.
+- Terminal değer, raporda basılı olan girdiyle kurulur: terminal nakit akışı, terminal bugünkü değer, terminal payı ya da terminal ROIC.
+- Kur ve pay oranı (ör. 1 ADS = 20 pay) ayrı bölen olarak girilir.
+- WACC satırı yuvarlanmış basılmışsa duyarlılık satırı, o yuvarlamanın içindeki tek bir WACC ile tutmalıdır.
+- Birbirini izleyen iki yıl arasında 50 kattan büyük sıçrama birim hatası sayılır; iki yıl da SEC ile tutuyorsa sıçrama gerçektir.
+- Mali yıl değişen şirkette 11 aylık dönem de yıl sayılır (en az 320 gün).
+- SEC farkının nedeni SEC dosyasında doğrulandıysa satıra açıklama yazılır; sonuç yine "kaldı" görünür.
+- Raporda hedefin yalnız yuvarlanmamış hâli basılıysa Hedef testi yalnız yuvarlamayı sınar; çapaların doğruluğunu göstermez.

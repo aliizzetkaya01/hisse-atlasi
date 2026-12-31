@@ -1,6 +1,6 @@
 export function financialRows(data,reports,config){
  const {ticker,reportId,metric,from,to,scale}=config, valuation=metric==='dcf';
- const rows=(valuation?reports.filter(x=>x.ticker===ticker&&x.kpis?.dcf?.value!=null).map(x=>({
+ const rows=(valuation?reports.filter(x=>x.ticker===ticker&&x.kpis?.dcf?.value!=null).filter((x,i,a)=>a.findIndex(y=>y.date===x.date)===i).map(x=>({
   period:x.date,value:x.kpis.dcf.value,unit:x.kpis.dcf.currency,reportDate:x.date,pdfUrl:'../'+x.file+'#page='+x.kpis.dcf.page,status:x.kpis.dcf.status||''
  })):data.filter(x=>x.ticker===ticker&&x.reportId===reportId&&x.metric===metric))
  .filter(x=>(!from||x.period>=from)&&(!to||x.period<=to)).sort((a,b)=>a.period.localeCompare(b.period));

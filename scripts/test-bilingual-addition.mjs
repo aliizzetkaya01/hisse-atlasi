@@ -15,7 +15,7 @@ for(const r of old.reports){
 }
 const manifest=read('dist/data/manifest.json');
 for(const r of previous('dist/data/manifest.json').reports)assert.deepEqual(manifest.reports.find(x=>x.id===r.id).kpis,correctKpis(r.id,r.kpis));
-const aosl=manifest.reports.find(r=>r.ticker==='AOSL');
+const aosl=manifest.reports.find(r=>!r.revision&&r.ticker==='AOSL');
 assert.equal(aosl.bytes,1788214);assert.equal(aosl.sha256,'1619f9e308d3547fbb6454d3a3e8b66a75b9817887662ccbfe6f781b5127fe72');
 assert.equal(aosl.kpis.target.value,null);assert.equal(aosl.kpis.target.status,'kurulamadı');assert.equal(aosl.kpis.dcf.value,22.8);
 assert.equal(aosl.kpis.spot.value,25.47);assert.equal(aosl.pageCount,47);

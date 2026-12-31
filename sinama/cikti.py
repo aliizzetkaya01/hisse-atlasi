@@ -26,9 +26,10 @@ o=dict(tarih=P[-1][0],arsiv=g['ozet']['arsiv'],kontrol=g['ozet']['kontrol'],
 kt=json.load(open(S+'/kart.json'));mu=json.load(open(S+'/mutasyon.json'))
 for x in kt:
     x['yayin']=os.path.exists(f"dist/reports/{x['rev_id']}.pdf")
-    x['simdi']=json.load(open(f"{F}/{x['t']}.json"))['s'][-1][1]     # karttan sonra bölünme olursa cikti yeniden kurulmalı
-    b=[y for y in json.load(open(f"{F}/{x['t']}.json"))['bol'] if y[0]>x['d']]
-    for _,k in b:x['simdi']*=k
+    try:f=json.load(open(f"{F}/{x['t']}.json"))
+    except FileNotFoundError:x['simdi']=None;continue      # borsadan çıkan hisse: güncel fiyat yok
+    x['simdi']=f['s'][-1][1]     # karttan sonra bölünme olursa cikti yeniden kurulmalı
+    for _,k in [y for y in f['bol'] if y[0]>x['d']]:x['simdi']*=k
 o['kart']=kt;o['mutasyon']=mu;o['karne']=json.load(open(S+'/karne.json'))['ozet']
 json.dump(R(o),open('dist/data/sinama.json','w'),ensure_ascii=False,separators=(',',':'))
 print(os.path.getsize('dist/data/sinama.json'),len(o['rapor']),say,R(o['gorus']))

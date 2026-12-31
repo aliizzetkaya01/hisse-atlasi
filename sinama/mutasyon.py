@@ -12,12 +12,12 @@ def takas(s):
                 break
     return None
 def yollar(d):
-    yield 'Hedef',('hedef',0)
+    if d['hedef']:yield 'Hedef',('hedef',0)
     if d['dcf']:
         for i in range(len(d['dcf']['fcff'])):yield 'Nakit akışı',('dcf','fcff',i)
         for i in range(len(d['dcf'].get('faktor',[]))):yield 'İskonto katsayısı',('dcf','faktor',i)
-        for a in('wacc','g','sonuc'):yield 'DCF girdisi',('dcf',a)
-        yield 'DCF girdisi',('dcf','pay',0)
+        for a in('wacc','g','sonuc') if d['dcf']['sonuc'] else ('wacc',):yield 'DCF girdisi',('dcf',a)
+        if d['dcf']['sonuc']:yield 'DCF girdisi',('dcf','pay',0)
         for i in range(len(d['dcf']['net'])):yield 'DCF girdisi',('dcf','net',i,0)
     for i,e in enumerate(d['emsal'] or []):
         yield 'Emsal medyanı',('emsal',i,'m')
@@ -32,7 +32,7 @@ def al(d,p):
 def koy(d,p,v):al(d,p[:-1])[p[-1]]=v
 def say():
     C=collections.defaultdict(lambda:[0,0])
-    for f in sorted(glob.glob('sinama/kart/*.json')):
+    for f in sorted(glob.glob(os.environ.get('SINAMA_KART','sinama/kart')+'/*.json')):
         d=json.load(open(f));taban=[t(d,None)[:2] for t in TEST[1:]]
         L=[(g,p,al(d,p)) for g,p in yollar(d)]+[('Duyarlılık hücresi',(i,j),v) for i,r in enumerate(d['grid']['h'] if d['grid'] else []) for j,v in enumerate(r.split())]
         for g,p,s in L:

@@ -20,7 +20,7 @@ assert.equal(digest(fs.readFileSync(snapshotPath)),build.snapshot.sha256);
 assert.deepEqual(snapshot.queries.financials.rows,fin.rows);
 const coverage=[];
 for(const [ticker,date] of batch){
- const r=manifest.reports.find(x=>x.ticker===ticker&&x.date===date);
+ const r=manifest.reports.find(x=>!x.revision&&x.ticker===ticker&&x.date===date);
  const raw=fs.readFileSync('dist/'+r.file);
  assert.equal(digest(raw),r.sha256);assert.equal(raw.length,r.bytes);
  const page=read('dist/'+r.dataFile);
