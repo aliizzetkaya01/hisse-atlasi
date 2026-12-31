@@ -1,0 +1,79 @@
+{
+ "hisse": "ALMU",
+ "tarih": "2026-12-24",
+ "ilk_id": "076bb905ae7363e8",
+ "rev_id": "a8c1c599dc7573a8",
+ "rev_sha256": "a8c1c599dc7573a8c7eb284449b8d8aacfb7daee17c21cfc4f92203f3f5bc34b",
+ "rev": 1,
+ "para": "USD",
+ "birim": "mlr",
+ "gorus": "Temkinli",
+ "spot": [
+  "4,89",
+  1
+ ],
+ "hedef": null,
+ "formul": null,
+ "senaryo": null,
+ "dcf": null,
+ "grid": null,
+ "emsal": null,
+ "sec": {
+  "s": 12,
+  "birim": "mn",
+  "yil": 2022,
+  "gelir": [
+   "0,000",
+   "0,193",
+   "0,919",
+   "4,665",
+   "4,461"
+  ],
+  "faal": [
+   "−3,734",
+   "−5,510",
+   "−4,563",
+   "−2,142",
+   "−10,186"
+  ],
+  "net": [
+   "−3,452",
+   "−5,380",
+   "−4,562",
+   "−3,022",
+   "−9,159"
+  ],
+  "cfo": [
+   "−2,253",
+   "−3,638",
+   "−3,455",
+   "−1,148",
+   "−3,266"
+  ],
+  "capex": [
+   "0,956",
+   "0,673",
+   "0,322",
+   "0,161",
+   "0,646"
+  ],
+  "fcf": [
+   "−3,208",
+   "−4,311",
+   "−3,777",
+   "−1,309",
+   "−3,912"
+  ],
+  "aciklama": "Rapor 0,590 mn tesis alımına 0,083 mn maddi olmayan varlık alımını da ekliyor; ikisi de SEC dosyasında var."
+ },
+ "yan": [
+  {
+   "ad": "(4,89 × 21,864 − 40,997) / 5,808 = 11,35",
+   "ifade": "(4,89 * 21,864-40,997) /5,808",
+   "sonuc": "11,35"
+  }
+ ],
+ "ilk": {},
+ "olculemez": [],
+ "not": null
+}
