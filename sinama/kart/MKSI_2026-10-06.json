@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Hedef spotun %43,1 üstünde, DCF %26,4 altında. İki yöntem ayrı yönü gösterdiği için yüksek hedefi tek başına yeterli saymıyoruz.",
+  "s": 1
+ },
  "spot": [
   "279,46",
   1

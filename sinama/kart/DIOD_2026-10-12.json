@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Uzun vadeli bağımsız DCF 72,4 USD; hedefle makas %87,3. Bu makas nedeniyle kısa vadeli alfa sinyali zayıftır.",
+  "s": 1
+ },
  "spot": [
   "94,94",
   1

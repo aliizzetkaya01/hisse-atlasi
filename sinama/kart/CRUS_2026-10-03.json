@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "PW 154,2 USD; bağımsız DCF 120,1 USD. Yöntem makası güçlü bir ortak alfa sinyali vermiyor.",
+  "s": 1
+ },
  "spot": [
   "121,17",
   1

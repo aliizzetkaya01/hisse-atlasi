@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Baz hedef yükseliş alanı sunsa da DCF bunu teyit etmiyor.",
+  "s": 1
+ },
  "spot": [
   "284,24",
   1

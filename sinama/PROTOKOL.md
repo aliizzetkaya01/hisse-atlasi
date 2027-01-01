@@ -126,3 +126,30 @@ Bunlar raporu değil, testin raporu yanlış okumasını düzeltir. Hepsi 133 ka
 - Mali yıl değişen şirkette 11 aylık dönem de yıl sayılır (en az 320 gün).
 - SEC farkının nedeni SEC dosyasında doğrulandıysa satıra açıklama yazılır; sonuç yine "kaldı" görünür.
 - Raporda hedefin yalnız yuvarlanmamış hâli basılıysa Hedef testi yalnız yuvarlamayı sınar; çapaların doğruluğunu göstermez.
+
+## Görüş testinde "açıklamalı" durumu (01.01.2027, yeni durum hesaplanmadan önce)
+Görüş testi yalnız hedef ile fiyat arasındaki farka bakıyordu; raporda yazan gerekçeyi okumuyordu. Eşikler **değişmedi**
+(olumlu > %0, temkinli ≤ %10, nötr ±%25). Eklenen kural:
+- Eşiği aşan raporun kartına `gerekce` alanı girilebilir: rapordan birebir alıntı (en az 40 karakter) ve sayfası.
+- Alıntı PDF'in o sayfasında aynen bulunursa sonuç **"açıklamalı"** olur. Bulunmazsa, sayfa yanlışsa, PDF yoksa veya gerekçe girilmemişse "kaldı" kalır.
+- "Açıklamalı" **"geçti" sayılmaz**; özette ayrı sayılır. Yalnız gerekçenin raporda yazılı olduğunu gösterir, gerekçenin haklı olduğunu göstermez.
+- Aynı kural rapor testlerinin 2.'sine (görüş uyumu) de uygulanır; kart o raporun son sürümüne aitse. 4. test (dayanıklılık) değişmedi, yalnız fark ölçer.
+- İlk sürüm de aynı alıntıyla sınanır; alıntı ilk sürümün hiçbir sayfasında yoksa "ilk raporda kalan" yazmaya devam eder.
+- `gerekce_testi.py` alıntıyı ve sayfayı bozar; bozulan her alıntı "kaldı" vermelidir.
+
+## VST 30.12, MU 29.12 ve SMCI 29.12 kartları (01.01.2027, sonuçlar hesaplanmadan önce)
+- Yayımlanan son sürüm esas alınır. Sekiz testin sınırları değişmedi.
+- SEC satırlarının sayfası raporda farklıysa karta satır başına sayfa (`sec.sayfa`) girilir.
+- VST raporunda pay sayısı basılı değil: DCF'nin hisse değerine köprüsü ve duyarlılık tablosu "ölçülemez" yazılır, pay sayısı geriye doğru türetilmez.
+- SMCI raporunda nakit akışının yıl ortası mı yıl sonu mu sayıldığı yazmıyor. Yıl ortası, basılı baz değerle uyuşan seçenek olduğu için girildi; test bu seçimi doğrulamaz.
+- SMCI FY2026 net kârında 2.195,8 mn USD adi paylara düşen, 2.230,5 mn USD toplam kârdır; ikisi de SEC'te var, hata sayılmaz.
+- MU'nun geçmiş çarpan medyanları Emsal testinde ölçülür; raporun dışarıda bıraktığı değerler (elenen ve FY26) karta da girmez.
+
+### İlk çalıştırmadan sonra (01.01.2027)
+Üç kartta ilk sonuç hatalı kart girişini gösterdi; raporlar değişmedi.
+- Cümle sonundaki nokta sayıya yapışık okunuyordu ("365."); Kart testi artık sondaki noktayı ayırır.
+- MU'da uç değerin payı önce firma değerine bölündü (%55,6). Basılı %43, net nakit dahil özsermaye değerine göredir (%42,6).
+- MU'da kalan tek fark: piyasa değeri 846 mlr USD dış kaynaktan alınmış; sayfadaki fiyat × pay 855 mlr USD (%1,1). Hedefe girmiyor, "kaldı" olarak duruyor.
+
+Sonuç (01.01.2027): 136 raporda 1.088 testin 813'ü geçti, 11'i açıklamalı, 5'i kaldı (ALMU, MELI, MU 29.12, SKHY, SNPS; her birinin notu tabloda), 259'u ölçülemedi.
+Önceki kayıt: 133 raporda 1.064 testin 795'i geçti, 14'ü kaldı, 255'i ölçülemedi. MKSI, NVDA ve PYPL'nin gerekçesi ilk sürümde yoktu, revizyonda eklendi.

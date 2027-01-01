@@ -1,0 +1,243 @@
+{
+ "hisse": "SMCI",
+ "tarih": "2026-12-29",
+ "ilk_id": "9bd33545ad12687a",
+ "rev_id": "9bd33545ad12687a",
+ "rev_sha256": "9bd33545ad12687a01998dd72b8c864fff4a268a684c7aeb69c0719f1b08c578",
+ "rev": 0,
+ "para": "USD",
+ "birim": "mlr",
+ "gorus": "Sabit tut",
+ "gerekce": {
+  "alinti": "Hedef %29 yukarıda, ancak görüş senaryo ağırlığına duyarlı ve nakit dönüşümü kanıtlanmadı.",
+  "s": 1
+ },
+ "spot": [
+  "26,73",
+  1
+ ],
+ "hedef": [
+  "34,50",
+  1
+ ],
+ "formul": {
+  "ifade": "27,5/100 * (25/100 * 10,44 + 50/100 * 32,51 + 25/100 * 62,33) + 27,5/100 * (25/100 * 10,42 + 50/100 * 33,60 + 25/100 * 63,88) + 45,0/100 * (25/100 * 10,19 + 50/100 * 32,53 + 25/100 * 61,25)",
+  "s": 5
+ },
+ "senaryo": {
+  "s": 5,
+  "deger": [
+   "10,32",
+   "32,82",
+   "62,27"
+  ],
+  "olasilik": [
+   "25",
+   "50",
+   "25"
+  ],
+  "agirlikli": "34,56"
+ },
+ "dcf": {
+  "s": 8,
+  "fcff": [
+   "1,7",
+   "3,9",
+   "4,3",
+   "4,5",
+   "4,7",
+   "4,9",
+   "5,0",
+   "5,1",
+   "5,2",
+   "5,5"
+  ],
+  "pv": [],
+  "wacc": "12,5",
+  "g": "2,5",
+  "donem": "orta",
+  "net": [
+   [
+    "6,90",
+    "+"
+   ],
+   [
+    "8,65",
+    "-"
+   ]
+  ],
+  "net_s": 1,
+  "pay": [
+   "833",
+   "mn"
+  ],
+  "pay_s": 4,
+  "sonuc": "48,07"
+ },
+ "grid": {
+  "s": 8,
+  "wacc": [
+   "11,0",
+   "12,5",
+   "14,0"
+  ],
+  "g": [
+   "1,5",
+   "2,5",
+   "3,5"
+  ],
+  "h": [
+   "53,98 57,16 61,18",
+   "46,00 48,07 50,59",
+   "39,97 41,38 43,05"
+  ]
+ },
+ "emsal": null,
+ "sec": {
+  "s": 3,
+  "birim": "mlr",
+  "yil": 2022,
+  "sayfa": {
+   "net": 1,
+   "cfo": 8
+  },
+  "gelir": [
+   "5,2",
+   "7,1",
+   "15,0",
+   "22,0",
+   "39,1"
+  ],
+  "net": [
+   null,
+   "0,64",
+   "1,15",
+   "1,05",
+   "2,20"
+  ],
+  "cfo": [
+   null,
+   null,
+   null,
+   null,
+   "−6,81"
+  ]
+ },
+ "yan": [
+  {
+   "ad": "Olasılık ağırlıklı hedef",
+   "ifade": "(25/100 * 10,32 + 50/100 * 32,82 + 25/100 * 62,27)",
+   "sonuc": "34,56",
+   "pay": 0.001
+  },
+  {
+   "ad": "Hedefin fiyata farkı, %",
+   "ifade": "(34,50 / 26,73 - 1) * 100",
+   "sonuc": "29,1"
+  },
+  {
+   "ad": "İleri F/K katkısı",
+   "ifade": "27,5/100 * (25/100 * 10,44 + 50/100 * 32,51 + 25/100 * 62,33)",
+   "sonuc": "9,47"
+  },
+  {
+   "ad": "FD/FAVÖK katkısı",
+   "ifade": "27,5/100 * (25/100 * 10,42 + 50/100 * 33,60 + 25/100 * 63,88)",
+   "sonuc": "9,73"
+  },
+  {
+   "ad": "FD/Satış katkısı",
+   "ifade": "45,0/100 * (25/100 * 10,19 + 50/100 * 32,53 + 25/100 * 61,25)",
+   "sonuc": "15,36"
+  },
+  {
+   "ad": "İleri F/K",
+   "ifade": "26,73 / 6,52",
+   "sonuc": "4,1"
+  },
+  {
+   "ad": "Son 12 ay F/K",
+   "ifade": "26,73 / 3,26",
+   "sonuc": "8,2"
+  },
+  {
+   "ad": "Piyasa değeri",
+   "ifade": "26,73 * 659 / 1000",
+   "sonuc": "17,6"
+  },
+  {
+   "ad": "Beş yıllık satış katı",
+   "ifade": "39,1 / 5,2",
+   "sonuc": "7,5"
+  },
+  {
+   "ad": "Zayıf senaryonun fiyata farkı, %",
+   "ifade": "(10,32 / 26,73 - 1) * 100",
+   "sonuc": "−61,4"
+  },
+  {
+   "ad": "Baz senaryonun fiyata farkı, %",
+   "ifade": "(32,82 / 26,73 - 1) * 100",
+   "sonuc": "22,8"
+  },
+  {
+   "ad": "Güçlü senaryonun fiyata farkı, %",
+   "ifade": "(62,27 / 26,73 - 1) * 100",
+   "sonuc": "133,0"
+  },
+  {
+   "ad": "DCF dahil edilseydi hedef",
+   "ifade": "34,56 * (1 - 46/100) + 48,07 * 46/100",
+   "sonuc": "40,75"
+  },
+  {
+   "ad": "Senaryo ağırlığı %30",
+   "ifade": "(30 * 10,32 + 40 * 32,82 + 30 * 62,27) / 100",
+   "sonuc": "34,90"
+  },
+  {
+   "ad": "Senaryo ağırlığı %33",
+   "ifade": "(33 * 10,32 + 33 * 32,82 + 33 * 62,27) / (33 + 33 + 33)",
+   "sonuc": "35,14"
+  },
+  {
+   "ad": "Senaryo ağırlığı %20",
+   "ifade": "(20 * 10,32 + 60 * 32,82 + 20 * 62,27) / 100",
+   "sonuc": "34,21"
+  },
+  {
+   "ad": "F/K tablosu 4,0x, baz marj",
+   "ifade": "4,0 * 5,42",
+   "sonuc": "21,67"
+  },
+  {
+   "ad": "F/K tablosu 5,0x, baz marj",
+   "ifade": "5,0 * 5,42",
+   "sonuc": "27,09"
+  },
+  {
+   "ad": "F/K tablosu 6,0x, baz marj",
+   "ifade": "6,0 * 5,42",
+   "sonuc": "32,51"
+  },
+  {
+   "ad": "F/K tablosu 7,0x, baz marj",
+   "ifade": "7,0 * 5,42",
+   "sonuc": "37,92"
+  },
+  {
+   "ad": "F/K tablosu 8,3x, baz marj",
+   "ifade": "8,3 * 5,42",
+   "sonuc": "44,97"
+  }
+ ],
+ "ilk": {},
+ "olculemez": [
+  "Emsal medyanı basılı değil",
+  "Nakit akışının yıl içindeki zamanı raporda yazmıyor; yıl ortası kabul edildi"
+ ],
+ "not": [
+  "FY26 net kârı (2,20) adi paylara düşen 2.195,8 mn USD’dir; toplam kâr 2.230,5 mn USD. İkisi de SEC’te var, hata değil.",
+  "FY26 net income (2.20) is the USD 2,195.8m attributable to common shares; total profit is USD 2,230.5m. Both are in SEC filings; not an error."
+ ]
+}

@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Ortak sonuca yaklaşmadıkları için alfa sinyali zayıf; Nötr / Düşük güven korunur.",
+  "s": 20
+ },
  "spot": [
   "89,29",
   1

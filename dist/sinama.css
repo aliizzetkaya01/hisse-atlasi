@@ -1,4 +1,4 @@
-.sn-d{font-weight:bold;white-space:nowrap}.sn-d.no{color:var(--red-dark)}.sn-d.ok{color:var(--ink)}.sn-d.na{color:var(--mute);font-weight:400}
+.sn-d{font-weight:bold;white-space:nowrap}.sn-d.no{color:var(--red-dark)}.sn-d.ok{color:var(--ink)}.sn-d.ac{color:var(--ink);border-bottom:2px dotted var(--red)}.sn-d.na{color:var(--mute);font-weight:400}
 .sn-t td,.sn-t th{white-space:normal!important;vertical-align:top;min-width:110px}.sn-t td small{display:block;font-size:15px;color:var(--mute);margin-top:2px}
 .sn-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:22px}.market-lab h3{font-size:19px;margin:22px 0 8px}
 .sn-h{position:relative}.sn-h svg{display:block;width:100%;height:auto;font-family:var(--narrow);overflow:visible}.sn-h text{font-size:14px;fill:var(--mute)}.sn-h text.k{fill:var(--ink);font-weight:bold}

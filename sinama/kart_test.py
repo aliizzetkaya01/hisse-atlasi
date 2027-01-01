@@ -3,7 +3,7 @@ import os,sys,json,re,ast,copy,glob,statistics as st
 from datetime import date
 SEC=os.environ.get('SINAMA_SEC','sinama/ham/sec')
 AD=['Kart','Hedef','DCF','Duyarlılık','Emsal','SEC','Yan hesaplar','Görüş']
-OK,KO,NA='geçti','kaldı','ölçülemez'
+OK,KO,NA,AC='geçti','kaldı','ölçülemez','açıklamalı'
 SAYI=r'\d[\d.]*(?:,\d+)?'
 def n(s):return float(s.replace('−','-').replace('.','').replace(',','.'))
 def yari(s):return .5*10**-(len(s.split(',')[1]) if ',' in s else 0)
@@ -23,7 +23,7 @@ def sayfalar(pdf):
     return [' '.join(w[4] for w in p.get_text('words')) for p in pymupdf.open(pdf)]
 def kart(d,S):
     if S is None:return NA,'PDF yok'
-    T=[set(re.findall(r'[-−]?'+SAYI,s))|set(re.findall(SAYI,s)) for s in S];hep=set().union(*T);G=[]
+    T=[{y for x in re.findall(r'[-−]?'+SAYI,s)+re.findall(SAYI,s) for y in(x,x.rstrip('.'))} for s in S];hep=set().union(*T);G=[]
     G+=[d['spot']]+([d['hedef']] if d['hedef'] else [])
     s=d['senaryo']
     if s:G+=[(x,s['s']) for x in s['deger']+s['olasilik']+[s['agirlikli']]]
@@ -32,7 +32,7 @@ def kart(d,S):
     if g:G+=[(x,g['s']) for x in g['wacc']+g.get('g_basili',g['g'])+' '.join(g['h']).split()]
     for e in d['emsal'] or []:G+=[(x,e['s']) for x in e['v']]+[(e['m'],e.get('sm',e['s']))]
     if d['sec']:
-        G+=[(x,d['sec']['s']) for k,v in d['sec'].items() if isinstance(v,list) for x in v if x]
+        G+=[(x,d['sec'].get('sayfa',{}).get(k,d['sec']['s'])) for k,v in d['sec'].items() if isinstance(v,list) for x in v if x]
         if d['sec'].get('ttm_fcf'):G.append((d['sec']['ttm_fcf'],d['sec']['s']))
     ser={'0','1','2','100','1000'};Y=[]
     for y in d['yan']+[d['formul'] or {'ifade':''}]:
@@ -140,10 +140,20 @@ def yan(d,S):
         x=hesap(y['ifade'])
         if not yakin(x,y['sonuc'],y.get('pay',.01)):k.append(f"{y['ad']}: {tr(x)}, rapor {y['sonuc']}");a.append(y.get('aciklama'))
     return (KO if k else OK),('; '.join(k)+(' — '+' '.join(filter(None,a)) if any(a) else '') if k else f"{m} hesap tuttu"),bool(k) and all(a)
-def gorus(d,S):
+def gerekce(d,S,her=False):
+    """Karttaki alıntı gösterilen sayfada aynen geçiyorsa sayfa numarası. her: sayfa düzeni farklı ilk sürüm için bütün sayfalara bakar."""
+    g=d.get('gerekce')
+    if not g or not S:return None
+    a=' '.join(g['alinti'].split())
+    if len(a)<40:return None
+    return next((p for p in(range(1,len(S)+1) if her else [g['s']]) if 1<=p<=len(S) and a in ' '.join(S[p-1].split())),None)
+def gorus(d,S,her=False):
     if not d['hedef']:return NA,'raporda 12 aylık hedef yok'
     from rapor_test import uyum
-    s,h=n(d['spot'][0]),n(d['hedef'][0]);return (OK if uyum(d['gorus'],h,s) else KO),f"{d['gorus']}; hedef farkı %{tr((h/s-1)*100,1)}"
+    s,h=n(d['spot'][0]),n(d['hedef'][0]);y=f"{d['gorus']}; hedef farkı %{tr((h/s-1)*100,1)}"
+    if uyum(d['gorus'],h,s):return OK,y
+    p=gerekce(d,S,her)
+    return (AC,f'{y}; gerekçe s.{p}') if p else (KO,y+(f"; gerekçe s.{d['gerekce']['s']} içinde bulunamadı" if S and d.get('gerekce') else ''))
 TEST=[kart,hedef,dcf,duyarlilik,emsal,sec,yan,gorus]
 def ilkhal(d):
     d=copy.deepcopy(d)
@@ -157,10 +167,11 @@ def calis(pdfbul):
     for f in sorted(glob.glob(os.environ.get('SINAMA_KART','sinama/kart')+'/*.json')):
         d=json.load(open(f));p=pdfbul(d);S=sayfalar(p) if p else None
         r=[t(d,S) for t in TEST];i=ilkhal(d);q=[t(i,None) for t in TEST[1:]]
+        if q[-1][0]==KO and d.get('gerekce') and os.path.exists(x:=f"dist/reports/{d['ilk_id']}.pdf"):q[-1]=gorus(i,sayfalar(x),True)   # ilk sürümde de aynı gerekçe yazıyor mu
         R.append(dict(t=d['hisse'],d=d['tarih'],ilk_id=d['ilk_id'],rev_id=d['rev_id'],rev=d.get('rev',1),g=d['gorus'],sp=n(d['spot'][0]),h=n(d['hedef'][0]) if d['hedef'] else None,ilk_h=n(i['hedef'][0]) if i['hedef'] else None,
           alt=n(d['senaryo']['deger'][0]) if d['senaryo'] else None,ust=n(d['senaryo']['deger'][2]) if d['senaryo'] else None,test=[x[:2] for x in r],
           engel=any(x[0]==KO and not(len(x)>2 and x[2]) for x in r[:7]),ilk_kalan=[[AD[j+1],x[1]] for j,x in enumerate(q) if x[0]==KO],
-          olculemez=d['olculemez'],nt=d['not'],bulgu=d.get('bulgu')))
+          gerekce=d['gerekce'] if r[7][0]==AC else None,olculemez=d['olculemez'],nt=d['not'],bulgu=d.get('bulgu')))
     return R
 if __name__=='__main__':
     P=os.environ.get('SINAMA_PDF')     # taslak PDF klasörü; yoksa yayımlanmış dosya

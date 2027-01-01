@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mlr",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Fakat markalı ödeme hacmi 2Ç26’da yalnız %2, işlem marjı tutarı %1 büyüdü. Bu iki ölçü toparlanmadan yüksek DCF’yi zayıf sinyal sayıyoruz.",
+  "s": 1
+ },
  "spot": [
   "55,04",
   1

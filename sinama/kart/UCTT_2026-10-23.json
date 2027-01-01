@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mlr",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Baz potansiyel %118,2 olsa da DCF yalnız 61,9 USD. Nakit dönüşümü ve sermaye tabanı doğrulanmadan bu makas güçlü alfa sayılmaz.",
+  "s": 1
+ },
  "spot": [
   "44,46",
   1

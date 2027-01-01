@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Yukarı potansiyele rağmen baz DCF spotun altında. Yöntemler ortak sonuca yaklaşmadığı için güçlü alfa sinyali yok; hedef tek başına karar değildir.",
+  "s": 1
+ },
  "spot": [
   "75,96",
   1

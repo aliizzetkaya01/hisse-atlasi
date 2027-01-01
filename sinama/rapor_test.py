@@ -1,5 +1,5 @@
 """Her rapora beş test ve her hisseye risk ölçümü. Kurallar PROTOKOL.md."""
-import os,sys,json,math,bisect,collections
+import os,sys,json,math,bisect,collections,glob
 import numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from concurrent.futures import ProcessPoolExecutor
@@ -31,6 +31,12 @@ def risk(t,kes=None,dag=True):
 def uyum(g,t,s):
     u=t/s-1
     return u>0 if g in OLUMLU else u<=.10 if g in TEM else abs(u)<=.25
+def aciklama(r):
+    """Raporun kartındaki gerekçe PDF'te doğrulanıyorsa sayfası. Kart bu sürüme ait olmalı."""
+    from kart_test import gerekce,sayfalar
+    for f in glob.glob(f"{os.environ.get('SINAMA_KART','sinama/kart')}/{r['ticker']}_{r['date']}.json"):
+        d=json.load(open(f))
+        if d['rev_id']==r['id'] and d.get('gerekce'):return gerekce(d,sayfalar('dist/'+r['file']))
 def test(r):
     k=r['kpis'];sp=(k.get('spot') or {}).get('value');h=(k.get('target') or {}).get('value');g=(k.get('outlook') or {}).get('value')
     d=yukle(r['ticker']);T=[];O='ölçülemez'
@@ -45,7 +51,7 @@ def test(r):
         T.append(('geçti' if ok else 'kaldı',f'{sp:g}; bant {lo:.2f}–{hi:.2f}'))
     else:T.append((O,'fiyat veya spot yok'))
     if h and sp and g:
-        T.append(('geçti' if uyum(g,h,sp) else 'kaldı',f'{g}; hedef farkı %{(h/sp-1)*100:.1f}'))
+        u=uyum(g,h,sp);p=None if u else aciklama(r);T.append(('geçti' if u else 'açıklamalı' if p else 'kaldı',f'{g}; hedef farkı %{(h/sp-1)*100:.1f}'+(f'; gerekçe s.{p}' if p else '')))
         v=risk(r['ticker'],r['date'],False)
         if v and 'oyn' in v:
             z=abs(math.log(h/sp))/v['oyn'];T.append(('geçti' if z<=1.28 else 'kaldı',f"{z:.2f} yıllık oynaklık (%{v['oyn']*100:.0f})"))

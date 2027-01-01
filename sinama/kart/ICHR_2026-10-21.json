@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Nötr",
+ "gerekce": {
+  "alinti": "Baz hedefte %32,6 potansiyel var; fakat DCF 34,3 USD ile aynı sonuca ulaşmıyor.",
+  "s": 1
+ },
  "spot": [
   "42,23",
   1

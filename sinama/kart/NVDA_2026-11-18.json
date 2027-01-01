@@ -8,6 +8,10 @@
  "para": "USD",
  "birim": "mn",
  "gorus": "Temkinli",
+ "gerekce": {
+  "alinti": "Hedef spotun %62,4, DCF %22,3 üstünde. Fakat soruşturma, lisans ve karşı taraf riskinde kanıt eksik.",
+  "s": 1
+ },
  "spot": [
   "150,87",
   1
