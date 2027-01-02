@@ -1,5 +1,5 @@
 ﻿id,ticker,company,date,sector,market,type,pageCount,textPages,tableRows,sha256,file
-52a4a127b34e6cb6,KO,The Coca-Cola Company,2027-01-02,Temel tüketim,NYSE / ABD,Tam rapor,16,16,92,52a4a127b34e6cb6ac4568c862ff8a0b46cc1fb5f65832045206997ff5595b9f,reports/52a4a127b34e6cb6.pdf
+52a4a127b34e6cb6,KO,The Coca-Cola Company,2027-01-02,Tüketim & diğer,NYSE / ABD,Tam rapor,16,16,92,52a4a127b34e6cb6ac4568c862ff8a0b46cc1fb5f65832045206997ff5595b9f,reports/52a4a127b34e6cb6.pdf
 95ba24afe5da3d80,VST,Vistra,2026-12-30,Güç & altyapı,NYSE / ABD,Tam rapor,10,10,32,95ba24afe5da3d80bf82e02bce08cc8f24ee9de70b15bb30e9a2f82b9be524f8,reports/95ba24afe5da3d80.pdf
 58420fd1dcbdadd1,VST,Vistra,2026-12-30,Güç & altyapı,NYSE / ABD,Tam rapor,10,10,32,58420fd1dcbdadd19505761e71a6fcf06c4f13e10d252f5057ec4698a54346cd,reports/58420fd1dcbdadd1.pdf
 f22f3282c6e1046a,MU,Micron Technology,2026-12-29,Yarı iletken & IP,NASDAQ / ABD,Tam rapor,9,9,35,f22f3282c6e1046a8ef74c38111193ee67a054717510ae8bdd27e855ea0b8f0d,reports/f22f3282c6e1046a.pdf
