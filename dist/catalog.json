@@ -3,6 +3,22 @@
   "catalogDate": "2027-01-02",
   "reports": [
     {
+      "id": "e2950ad919bab2d7",
+      "ticker": "KO",
+      "company": "The Coca-Cola Company",
+      "date": "2027-01-02",
+      "sector": "Tüketim & diğer",
+      "sectorDetail": "Temel tüketim • Alkolsüz içecekler",
+      "market": "NYSE / ABD",
+      "type": "Tam rapor",
+      "revision": true,
+      "filename": "KO_Gunluk_Hisse_Analizi_2027-01-02_rev1.pdf",
+      "bytes": 15202538,
+      "sha256": "e2950ad919bab2d70c230f46169ed4594c4ffe3f678da724966705f852ac5241",
+      "file": "reports/e2950ad919bab2d7.pdf",
+      "origin": "Şirket araştırması"
+    },
+    {
       "id": "52a4a127b34e6cb6",
       "ticker": "KO",
       "company": "The Coca-Cola Company",

@@ -9,7 +9,7 @@ def hist(k):
     for x in g['kayit']:
         if x['t'] in k:h[min(29,max(0,int((x['hata']+1)/.1)))]+=1
     return h
-J={x['ticker'] for x in json.load(open('dist/data/market-reports.json'))}
+J={x['ticker'] for x in json.load(open('dist/data/market-reports.json'))}-{'KO'}   # KO arşive 02.01.2027'de girdi; geçmiş testi ondan önce kuruldu, orada yalnız Dow kontrolünde
 for a,k in(('arsiv',J),('kontrol',set(M.DOW))):g['ozet'][a]['hist']=hist(k)
 U={};ILK={}
 for x in r['rapor']:U.setdefault((x['t'],x['d']),x);ILK[x['t'],x['d']]=x['g']      # U: aynı günün son revizyonu, ILK: ilk sürümün görüşü

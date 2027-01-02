@@ -153,3 +153,9 @@ Görüş testi yalnız hedef ile fiyat arasındaki farka bakıyordu; raporda yaz
 
 Sonuç (01.01.2027): 136 raporda 1.088 testin 813'ü geçti, 11'i açıklamalı, 5'i kaldı (ALMU, MELI, MU 29.12, SKHY, SNPS; her birinin notu tabloda), 259'u ölçülemedi.
 Önceki kayıt: 133 raporda 1.064 testin 795'i geçti, 14'ü kaldı, 255'i ölçülemedi. MKSI, NVDA ve PYPL'nin gerekçesi ilk sürümde yoktu, revizyonda eklendi.
+
+## Not, 02.01.2027: Coca-Cola kartı
+
+KO (02.01.2027) revizyon 1 ile tabloya eklendi. Kurallar ve eşikler değişmedi. Kart, likiditenin parçalarını (nakit, kısa vadeli yatırım, menkul kıymet) ayrı ayrı toplar; ilk raporda iki kez eklenen 2.910 mn USD menkul kıymet bu satırda yakalanır. Geçmiş testi yeniden kurulmadı; KO orada yalnız Dow kontrol grubunda kalır.
+
+Sonuç (02.01.2027): 137 raporda 1.096 testin 821'i geçti, 11'i açıklamalı, 5'i kaldı, 259'u ölçülemedi.
