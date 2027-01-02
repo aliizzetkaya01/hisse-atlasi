@@ -50,7 +50,7 @@ const reportLabel=r=>r.date+(r.revision?t(' · revizyon ',' · revision ')+r.rev
 let selectedFrame='';
 // Görünüm: hisse fiyatı seçilen seriye bölünür (oran); 'spot' fiyatın kendisidir.
 const baseSymbols={dxy:'CAPITALCOM:DXY',cpi:'ECONOMICS:USCPI',ppi:'ECONOMICS:USPPI'};
-const marketSymbols={MCD:'NYSE:MCD',VST:'NYSE:VST',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
+const marketSymbols={KO:'NYSE:KO',MCD:'NYSE:MCD',VST:'NYSE:VST',SKHY:'KRX:000660',CLMT:'NASDAQ:CLMT',MXL:'NASDAQ:MXL',TER:'NASDAQ:TER'};
 function stockView(all){
  const stocks=all.filter(r=>(r.market==='BIST')===home);
  const choices=[...new Map(stocks.map(r=>[r.ticker,r.company])).entries()].sort((a,b)=>a[0].localeCompare(b[0]));

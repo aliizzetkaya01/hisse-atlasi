@@ -2,9 +2,9 @@
   "version": 1,
   "kind": "separate-data-v1",
   "snapshot": {
-    "path": "snapshot.974b7feba171551956867a73cf483ea16dc74a5be630889aafdffaf37bc19678.json",
-    "sha256": "974b7feba171551956867a73cf483ea16dc74a5be630889aafdffaf37bc19678",
-    "bytes": 3734282
+    "path": "snapshot.242affc2708300b590fc1f84e347a36278d05c9a00f3bb371307bf08a8accf4b.json",
+    "sha256": "242affc2708300b590fc1f84e347a36278d05c9a00f3bb371307bf08a8accf4b",
+    "bytes": 3772708
   },
-  "sourceSnapshotSha256": "974b7feba171551956867a73cf483ea16dc74a5be630889aafdffaf37bc19678"
+  "sourceSnapshotSha256": "242affc2708300b590fc1f84e347a36278d05c9a00f3bb371307bf08a8accf4b"
 }

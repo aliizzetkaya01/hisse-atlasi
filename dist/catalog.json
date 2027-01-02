@@ -1,7 +1,23 @@
 {
   "title": "Tek Yüzük",
-  "catalogDate": "2026-12-31",
+  "catalogDate": "2027-01-02",
   "reports": [
+    {
+      "id": "52a4a127b34e6cb6",
+      "ticker": "KO",
+      "company": "The Coca-Cola Company",
+      "date": "2027-01-02",
+      "sector": "Temel tüketim",
+      "sectorDetail": "Alkolsüz içecekler",
+      "market": "NYSE / ABD",
+      "type": "Tam rapor",
+      "revision": false,
+      "filename": "KO_Gunluk_Hisse_Analizi_2027-01-02.pdf",
+      "bytes": 4907768,
+      "sha256": "52a4a127b34e6cb6ac4568c862ff8a0b46cc1fb5f65832045206997ff5595b9f",
+      "file": "reports/52a4a127b34e6cb6.pdf",
+      "origin": "Şirket araştırması"
+    },
     {
       "id": "95ba24afe5da3d80",
       "ticker": "VST",
